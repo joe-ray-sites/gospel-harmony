@@ -210,7 +210,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       },
     ],
     facts: [
-      "The name “Dives” for the rich man comes from the Latin Vulgate, where dives simply means “rich man”; medieval English readers took it for a name. An early papyrus of Luke (P75, usually dated about AD 200) gives him the name Neuēs, probably a shortened form of Nineuēs, “Nineveh.”",
+      "The name “Dives” for the rich man comes from the Latin Vulgate, where dives simply means “rich man”; medieval English readers took it for a name. An early papyrus of Luke (P75, usually dated about AD 200) gives him the name Neuēs, perhaps a shortened form of Nineuēs, a name for him found in other early sources and often linked with “Nineveh.”",
       "“Abraham’s side” (in older translations “Abraham’s bosom”) pictures a feast in which the guest of honor reclines next to the host, as the beloved disciple reclined next to Jesus at the Last Supper (John 13:23).",
       "The rich man’s plea is the source of the old English carol and folk ballad “Dives and Lazarus,” whose tune Ralph Vaughan Williams arranged as Five Variants of Dives and Lazarus (1939).",
       "In the Middle Ages Lazarus the beggar became the patron of lepers, and from his name came the words “lazar” for a leper and “lazaretto” for a leper hospital or quarantine station.",

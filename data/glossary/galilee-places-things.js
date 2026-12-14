@@ -361,13 +361,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Luke tells the scene differently. Jesus spent the night praying on a mountain and there chose [[the-twelve|the Twelve]]; then he “came down with them and stood on a level place,” where a great crowd from [[judea|Judea]], [[jerusalem|Jerusalem]] and the coast of Tyre and Sidon had gathered to be healed (Luke 6:12–19). A level shelf or plateau on a hillside would satisfy both descriptions, and many harmonies read them that way. Matthew also closes with a descent: “When Jesus came down from the mountain, large crowds followed Him” (Matthew 8:1).",
       ]},
       { h: "Today", p: [
-        "The tradition linking the sermon to this hill is old. A description of the holy places compiled in the twelfth century by Peter the Deacon, which scholars think draws on the late-fourth-century pilgrim Egeria, mentions near the seven springs of Tabgha a mountain with a cave, from which the Lord spoke the Beatitudes. Remains of a small Byzantine chapel and monastery, apparently from the late fourth century, were excavated lower down the slope in the 1930s. In the Middle Ages some pilgrims were shown instead the Horns of Hattin, a twin-peaked hill west of the lake.",
+        "The tradition linking the sermon to this hill is old. A description of the holy places compiled in the twelfth century by Peter the Deacon, which scholars think draws on the late-fourth-century pilgrim Egeria, mentions near the seven springs of Tabgha a mountain with a cave, from which the Lord spoke the Beatitudes. Remains of a small Byzantine chapel and monastery, dated by their excavator, Bellarmino Bagatti, to the fourth century (some scholars date them later), were excavated lower down the slope in the 1930s. In the Middle Ages some pilgrims were shown instead the Horns of Hattin, a twin-peaked hill west of the lake.",
         "The present Church of the Beatitudes, on the top of the hill, was designed by the Italian architect Antonio Barluzzi and completed in 1938, with money from the Italian government of the day. It is octagonal, one side for each of the eight Beatitudes, with a dome and a cloister looking out over the lake, and it is cared for by Franciscan sisters. Pope John Paul II celebrated Mass for a large crowd on the hill in March 2000.",
       ]},
     ],
     facts: [
       "Antonio Barluzzi also designed the Church of All Nations at Gethsemane and the Church of the Transfiguration on Mount Tabor.",
-      "The church’s windows carry the words of the Beatitudes in Latin.",
+      "The church’s windows are inscribed with the words of the Beatitudes.",
       "Tabgha, at the foot of the hill, is a shortening of the Greek Heptapegon, “seven springs.”",
       "Luke places Jesus’ choosing of the Twelve on the mountain just before the sermon (Luke 6:12–16).",
     ],

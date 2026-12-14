@@ -354,7 +354,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       }
     ],
     facts: [
-      "Philo of Alexandria records a strikingly similar mockery in AD 38: a crowd dressed a simple-minded man named Carabas as a king, with a papyrus crown, a mat for a robe, and a reed scepter, to ridicule a Jewish king.",
+      "Philo of Alexandria records a strikingly similar mockery in AD 38: a crowd dressed a simple-minded man named Carabas as a king, with a papyrus crown, a mat for a robe, and a papyrus stalk for a scepter, to ridicule a Jewish king.",
       "A circlet of bound rushes venerated as the crown of thorns was acquired by King Louis IX of France in 1239; he built the Sainte-Chapelle to house it. It was rescued from the Notre-Dame fire in 2019, though its origin cannot be verified."
     ],
     connections: [

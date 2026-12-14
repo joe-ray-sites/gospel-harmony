@@ -192,7 +192,7 @@ window.STORIES = (window.STORIES || []).concat([{
       id: "woman-at-well", day: "samaria", title: "The Woman at the Well",
       jn: "4:5-42",
       notes: [
-        "Jews and Samaritans had been divided for centuries over worship, scripture, and descent; the Samaritans' temple on Mount Gerizim had been destroyed by a Jewish ruler about 150 years earlier. That a Jewish teacher would ask a Samaritan woman for a drink is what surprises her.",
+        "Jews and Samaritans had been divided for centuries over worship, scripture, and descent; the Samaritans' temple on Mount Gerizim had been destroyed by a Jewish ruler well over a century earlier. That a Jewish teacher would ask a Samaritan woman for a drink is what surprises her.",
         "This is the longest conversation Jesus has with anyone in the Gospels, and the first time in John that He plainly says He is the Messiah.",
       ],
     },

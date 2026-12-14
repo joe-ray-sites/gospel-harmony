@@ -114,7 +114,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Back in Capernaum after the Transfiguration, collectors of the [[temple-tax|temple tax]] asked Peter whether his Teacher paid it (Matthew 17:24). In “the house,” probably Peter’s, Jesus asked the disciples what they had been arguing about on the road; they had been discussing who was the greatest. He sat down, called the Twelve, and set a child among them (Mark 9:33–37). Capernaum’s basalt was also the stone of the town’s [[millstone|millstones]], an image Jesus used in the same conversation.",
       ]},
       { h: "Today", p: [
-        "The site, called Tell Hum, was identified in the nineteenth century, and the Franciscans have owned and excavated its western part since 1894. Its best-known ruin is a white limestone synagogue, partly reconstructed, which most archaeologists date by coins found beneath its floor to the late fourth or fifth century; under it lie the black basalt foundations of an earlier building that its excavators believe was the synagogue of Jesus’ day.",
+        "The site, called Tell Hum, was identified in the nineteenth century, and the Franciscans have owned its western part since 1894, with excavations there from 1905 on. Its best-known ruin is a white limestone synagogue, partly reconstructed, which most archaeologists date by coins found beneath its floor to the late fourth or fifth century; under it lie the black basalt foundations of an earlier building that its excavators believe was the synagogue of Jesus’ day.",
         "A few yards away, a fifth-century octagonal church was built over a house that had been honored by Christians since at least the fourth century, and pilgrims identified it as Peter’s house. A modern church, raised on pillars above the remains, was dedicated in 1990. The eastern part of the site belongs to a Greek Orthodox monastery with red-domed church.",
       ]},
     ],
@@ -240,7 +240,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Driven from Jerusalem at the Feast of Dedication, Jesus “went back across the Jordan to the place where John had first been baptizing, and He stayed there” (John 10:40). The ministry that began here returns here near its end. Many came to him and said, “Although John never performed a sign, everything he said about this man was true,” and many believed (John 10:41–42). It was here, in John’s account, that word came from Martha and Mary that Lazarus was ill, and from here that Jesus set out for [[bethany|Bethany]] near Jerusalem (John 11:1–7). The place lay in [[perea|Perea]], outside the reach of the Jerusalem authorities.",
       ]},
       { h: "Today", p: [
-        "Al-Maghtas (“the place of immersion”) lies on the Jordanian bank of the river, about 5 miles (9 km) north of the Dead Sea, opposite Jericho. Excavations since the late 1990s, along the Wadi al-Kharrar that runs down to the river, have uncovered churches, baptismal pools, hermit caves and a monastery from the Byzantine period, gathered around a mound known as Elijah’s Hill, where tradition says [[elijah|Elijah]] was taken up to heaven. In 2015 UNESCO listed the site as a World Heritage Site under the name “Baptism Site ‘Bethany Beyond the Jordan’ (Al-Maghtas).”",
+        "Al-Maghtas (“the place of immersion”) lies on the Jordanian bank of the river, about 5½ miles (9 km) north of the Dead Sea, opposite Jericho. Excavations since the late 1990s, along the Wadi al-Kharrar that runs down to the river, have uncovered churches, baptismal pools, hermit caves and a monastery from the Byzantine period, gathered around a mound known as Elijah’s Hill, where tradition says [[elijah|Elijah]] was taken up to heaven. In 2015 UNESCO listed the site as a World Heritage Site under the name “Baptism Site ‘Bethany Beyond the Jordan’ (Al-Maghtas).”",
         "Directly across the river, on the western bank, is Qasr al-Yahud, named after the nearby Greek Orthodox Monastery of St. John the Baptist. Under Israeli control since 1967 and long closed as a military zone, it reopened to the public in 2011. The sixth-century Madaba mosaic map marks the baptism place on the west bank at “Bethabara.” Many churches now have chapels at Al-Maghtas, and several popes have visited it.",
       ]},
     ],
@@ -279,7 +279,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "Today", p: [
         "The well is at Bir Ya‘qub on the eastern edge of Nablus, close to the mound of ancient Shechem (Tell Balata) and below [[mount-gerizim|Mount Gerizim]]. Jews, Samaritans, Christians and Muslims all agree on its identity, and the Bordeaux Pilgrim saw it in AD 333. A cross-shaped church was built over it in the late fourth century; later churches rose and fell over the same spot.",
-        "Today the well lies in a crypt beneath a large Greek Orthodox church, finished in recent decades on the old foundations. Visitors can still let down a bucket on a rope and drink. The shaft is more than 100 feet (30 m) deep, with figures of about 40 yards (35–40 m) often given.",
+        "Today the well lies in a crypt beneath a large Greek Orthodox church, finished in recent decades on the old foundations. Visitors can still let down a bucket on a rope and drink. The shaft was measured at more than 130 feet (40 m) deep in 1935, though fallen debris has since made it much shallower.",
       ]},
     ],
     facts: [
@@ -336,7 +336,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     summary: "The mountain above Shechem where the Samaritans worshiped, as Jews worshiped in Jerusalem. When the woman at the well pointed to it, Jesus said a time was coming when true worship would belong to neither mountain.",
     sections: [
       { h: "Then", p: [
-        "Gerizim (about 2,850 feet, 880 m) and Mount Ebal face each other across the narrow valley of Shechem. [[moses|Moses]] commanded that when Israel entered the land, the blessings of the covenant be pronounced from Gerizim and the curses from Ebal (Deuteronomy 11:29; 27:12–13). The [[samaritans|Samaritans]] held Gerizim to be the place God had chosen, and in their version of the Law of Moses the Ten Commandments end with a command to build an altar there.",
+        "Gerizim (about 2,890 feet, 881 m) and Mount Ebal face each other across the narrow valley of Shechem. [[moses|Moses]] commanded that when Israel entered the land, the blessings of the covenant be pronounced from Gerizim and the curses from Ebal (Deuteronomy 11:29; 27:12–13). The [[samaritans|Samaritans]] held Gerizim to be the place God had chosen, and in their version of the Law of Moses the Ten Commandments end with a command to build an altar there.",
         "Excavations on the summit have uncovered a large Samaritan sacred precinct begun around the fifth century BC. The Hasmonean ruler John Hyrcanus destroyed it, around 110 BC, and the Samaritans never rebuilt their temple, but they went on worshiping on the mountain.",
       ]},
       { h: "At the start of Jesus’ ministry", p: [
@@ -388,7 +388,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     ],
     facts: [
       "John calls it “Bethsaida in Galilee,” though it lay just across the Jordan from Galilee proper.",
-      "Philip the tetrarch was buried at Julias, according to Josephus.",
+      "Philip the tetrarch died at Julias, according to Josephus.",
     ],
     connections: [
       { id: "philip", label: "His hometown" },
@@ -882,7 +882,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       {
         h: "What it was",
         p: [
-          "Every Jewish man paid a half-shekel each year for the upkeep of the [[temple]] (Exodus 30:13; Matthew 17:24). According to the Mishnah it had to be paid in the silver of Tyre, the purest and most stable coin in the region, even though Tyrian shekels bore the head of the god Melqart, or Heracles, and an eagle. The Mishnah says changers set up tables in the provinces a month before Passover and in the temple itself shortly after, and that they charged a small fee.",
+          "Every Jewish man paid a half-shekel each year for the upkeep of the [[temple]] (Exodus 30:13; Matthew 17:24). According to rabbinic sources it had to be paid in the silver of Tyre, the purest and most stable coin in the region, even though Tyrian shekels bore the head of the god Melqart, or Heracles, and an eagle. The Mishnah says changers set up tables in the provinces a month before Passover and in the temple itself shortly after, and that they charged a small fee.",
           "Pilgrims also needed animals and birds without blemish for their offerings: cattle and sheep, and doves for the poor (Leviticus 12:8). Buying them on the spot saved a long journey with livestock and the risk that an animal would fail inspection. The trade was useful, but it was big business, under the control of the [[chief-priests|chief priests]], and it was carried on inside the sacred precinct, probably in the great Royal Stoa along the south side of the outer court.",
         ]
       },

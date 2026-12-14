@@ -712,7 +712,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       },
     ],
     facts: [
-      "Nineveh’s ruins, the mounds of Kuyunjik and Nebi Yunus (“the prophet Jonah”), were excavated from the 1840s; finds included the library of King Ashurbanipal and Sennacherib’s reliefs of his siege of Lachish, now in the British Museum.",
+      "Nineveh’s ruins, the mounds of Kuyunjik and Nebi Yunus (“the prophet Jonah”), have been excavated since the 1840s, chiefly at Kuyunjik; finds included the library of King Ashurbanipal and Sennacherib’s reliefs of his siege of Lachish, now in the British Museum.",
       "The shrine on Nebi Yunus traditionally called Jonah’s tomb was blown up by the Islamic State in 2014; tunnels dug beneath it exposed parts of an Assyrian palace.",
     ],
     connections: [

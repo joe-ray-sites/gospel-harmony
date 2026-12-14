@@ -762,7 +762,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
     ],
     facts: [
-      "The Didache, an early Christian manual, says a traveling prophet who stays more than two days, or asks for money, is a false prophet (Didache 11).",
+      "The Didache, an early Christian manual, says a traveling apostle who stays three days, or asks for money, is a false prophet (Didache 11).",
       "1 John 4:1 urges readers to test the spirits, “because many false prophets have gone out into the world.”",
     ],
     connections: [

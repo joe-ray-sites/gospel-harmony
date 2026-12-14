@@ -30,7 +30,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "It is one of three raisings from the dead in the Gospels, with Jairus’ daughter and Lazarus; only Luke tells this one.",
       "Luke calls Jesus “the Lord” in the narrative here (Luke 7:13), one of the first times he does so.",
       "Whether a village as small as Nain had a wall is doubtful; the “gate” may simply mean the way into the town.",
-      "Josephus mentions a place called Nain, but it was in Idumea, far to the south, and is a different town.",
+      "Josephus mentions a place called Nain, but it lay far to the south, toward Idumea, and is a different town.",
     ],
     connections: [
       { id: "widow-of-nain", label: "Her son was raised at its gate" },
@@ -60,7 +60,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "The people of the district came out, found the man “sitting there, clothed and in his right mind,” and were afraid. They begged Jesus to leave. The healed [[gerasene-demoniac|man]] asked to go with him, but Jesus sent him home to tell “how much the Lord has done for you,” and he proclaimed it “throughout the Decapolis” (Mark 5:19–20). It is the first mission to Gentiles in Mark’s Gospel, and it is entrusted to a former demoniac.",
       ]},
       { h: "Today", p: [
-        "Most visitors are shown Kursi, on the eastern shore below the Golan Heights, where a road crew uncovered the ruins of a large fifth-century Byzantine monastery and church in 1970. It was excavated in the 1970s, chiefly by Vassilios Tzaferis. Partway up the slope behind it stands a small chapel built against a great boulder, apparently marking the spot where pilgrims remembered the miracle. The monastery was damaged during the Persian invasion of 614 and later abandoned. Nearby the hills come close to the water, the kind of steep bank the Gospels describe, and caves and tombs are found in the area. Kursi is now a national park.",
+        "Most visitors are shown Kursi, on the eastern shore below the Golan Heights, where a road crew uncovered the ruins of a large fifth-century Byzantine monastery and church in 1970. It was excavated in the 1970s, chiefly by Vassilios Tzaferis and Dan Urman. Partway up the slope behind it stands a small chapel built against a great boulder, apparently marking the spot where pilgrims remembered the miracle. The monastery was damaged during the Persian invasion of 614 and later abandoned. Nearby the hills come close to the water, the kind of steep bank the Gospels describe, and caves and tombs are found in the area. Kursi is now a national park.",
       ]},
     ],
     facts: [
@@ -263,7 +263,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "lamp", label: "Nothing hidden that will not be disclosed" },
     ],
     refs: ["Mark 4:1–34", "Matthew 13:1–53", "Luke 8:4–18", "Isaiah 6:9–10", "Psalm 78:2", "2 Samuel 12:1–7"],
-    debated: "Did Jesus tell parables to conceal his meaning? Mark’s “so that” sounds like it, and some scholars take it at face value: the parables both reveal and harden, as Isaiah’s preaching did. Others read Mark’s Greek as expressing result rather than purpose, or point to Matthew’s “because” and to Mark’s own note that Jesus spoke “to the extent that they could understand.” A further debate concerns interpretation: the early church often read every detail allegorically; Adolf Jülicher (1888) argued each parable makes only one point; C. H. Dodd and Joachim Jeremias set them in Jesus’ own ministry; recent scholars accept that some allegory is original, since Jesus himself explains the sower and the weeds.",
+    debated: "Did Jesus tell parables to conceal his meaning? Mark’s “so that” sounds like it, and some scholars take it at face value: the parables both reveal and harden, as Isaiah’s preaching did. Others read Mark’s Greek as expressing result rather than purpose, or point to Matthew’s “because” and to Mark’s own note that Jesus spoke “to the extent that they could understand.” A further debate concerns interpretation: the early church often read every detail allegorically; Adolf Jülicher, in the 1880s and 1890s, argued each parable makes only one point; C. H. Dodd and Joachim Jeremias set them in Jesus’ own ministry; recent scholars accept that some allegory is original, since Jesus himself explains the sower and the weeds.",
   },
   {
     id: "sowing",
@@ -315,7 +315,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     summary: "Black mustard grows wild around the Sea of Galilee, from a seed about a millimeter across to a bushy plant taller than a man. Jesus compared the kingdom of God to it: the smallest beginning, the largest result, with birds nesting in its branches.",
     sections: [
       { h: "What it was", p: [
-        "The plant Jesus meant is almost certainly black mustard (Brassica nigra), an annual that grows quickly in spring and can reach 6 to 10 feet (2 to 3 m) in good soil near the lake. Its seeds were ground for seasoning and medicine. Jewish sayings used “a mustard seed” for the smallest amount one could speak of, and Jesus uses it that way too: faith as small as a mustard seed can move mountains (Matthew 17:20).",
+        "The plant Jesus meant is almost certainly black mustard (Brassica nigra), an annual that grows quickly in spring and can reach 6 to 8 feet (about 2 to 2.5 m) in good soil near the lake. Its seeds were ground for seasoning and medicine. Jewish sayings used “a mustard seed” for the smallest amount one could speak of, and Jesus uses it that way too: faith as small as a mustard seed can move mountains (Matthew 17:20).",
         "Mustard was cultivated as well as wild, and it spread readily. Pliny the Elder remarks that once sown it is hard to get rid of, because the seed sprouts wherever it falls, and the Mishnah regulates where it may be planted so that it does not mix with other crops.",
       ]},
       { h: "Why it matters here", p: [

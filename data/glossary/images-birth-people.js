@@ -44,7 +44,7 @@ window.GLOSSARY_IMAGES = Object.assign(window.GLOSSARY_IMAGES || {}, {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Three_Magi_mosaic_-_Sant%27Apollinare_Nuovo_-_Ravenna_2016.jpg/960px-Three_Magi_mosaic_-_Sant%27Apollinare_Nuovo_-_Ravenna_2016.jpg",
     page: "https://commons.wikimedia.org/wiki/File:Three_Magi_mosaic_-_Sant%27Apollinare_Nuovo_-_Ravenna_2016.jpg",
     alt: "Mosaic of three magi in Persian dress and Phrygian caps striding forward with gifts",
-    caption: "The magi in Persian dress, labeled Balthassar, Melchior and Gaspar, in a sixth-century mosaic at Sant'Apollinare Nuovo, Ravenna.",
+    caption: "The magi in Persian dress, labeled Balthassar, Melchior and Gaspar (the labels perhaps added later), in a sixth-century mosaic at Sant'Apollinare Nuovo, Ravenna.",
     credit: "José Luiz",
     license: "CC BY-SA 4.0",
   },

@@ -1290,7 +1290,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       },
     ],
     facts: [
-      "The Great Isaiah Scroll, found among the Dead Sea Scrolls in 1947, is a complete copy of the book made more than a century before Jesus.",
+      "The Great Isaiah Scroll, found among the Dead Sea Scrolls in 1947, is a nearly complete copy of the book, usually dated more than a century before Jesus.",
       "Mark 1:2–3 joins Malachi 3:1 (“I will send My messenger ahead of You”) to Isaiah 40:3 but credits both to Isaiah, the more famous prophet; many later manuscripts read “in the prophets” instead.",
     ],
     connections: [

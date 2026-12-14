@@ -208,7 +208,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "galilee", label: "The scene of John’s first two signs" },
     ],
     refs: ["John 4:46–54", "John 2:11", "Matthew 8:5–13", "Luke 7:1–10", "Mark 6:14"],
-    debated: "Many scholars think John’s story and the healing of the centurion’s servant in Matthew 8 and Luke 7 are two forms of one memory: both are set at Capernaum, both men are officials, both healings happen at a distance by a word, and Matthew’s word for the servant (pais) can also mean “child.” Others, from Irenaeus onward, have kept them apart: the centurion is a Gentile soldier who says Jesus need not come, while the official is apparently a Jew who begs Him to come, and the sick person is a son rather than a servant.",
+    debated: "Many scholars think John’s story and the healing of the centurion’s servant in Matthew 8 and Luke 7 are two forms of one memory: both are set at Capernaum, both men are officials, both healings happen at a distance by a word, and Matthew’s word for the servant (pais) can also mean “child.” Irenaeus already blended them, calling the healed boy “the son of the centurion.” Others, such as John Chrysostom, have kept them apart: the centurion is a Gentile soldier who says Jesus need not come, while the official is apparently a Jew who begs Him to come, and the sick person is a son rather than a servant.",
   },
   {
     id: "lame-man-bethesda",

@@ -33,7 +33,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ] }
     ],
     facts: [
-      "The “Pilate Stone,” found in the Roman theater at Caesarea Maritima in 1961, records his title and a building he dedicated to Tiberius.",
+      "The “Pilate Stone,” found in the Roman theater at Caesarea Maritima in 1961, records his title and a building honoring Tiberius, the Tiberieum, that he dedicated or restored.",
       "He minted small bronze coins in Judea decorated with Roman religious implements, symbols many Jews would have found offensive.",
       "Apart from Jesus and Mary, he is the only person named in the Apostles’ and Nicene Creeds: Jesus “suffered under Pontius Pilate.”",
       "Later legends diverge widely: Eusebius says he took his own life, while the Ethiopian Orthodox Church honors him as a saint."

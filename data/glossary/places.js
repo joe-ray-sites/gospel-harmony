@@ -296,7 +296,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
     ],
     facts: [
-      "Radiocarbon tests published in 2012 dated some of Gethsemane’s oldest olive trees to the 12th century; Josephus says the Romans cut down the trees around Jerusalem in AD 70.",
+      "Radiocarbon tests announced in 2012 dated some of Gethsemane’s oldest olive trees to the 12th century; Josephus says the Romans cut down the trees around Jerusalem in AD 70.",
       "The Church of All Nations is named for the many countries that helped pay for it.",
       "Gethsemane lies only a few hundred yards from the Temple platform, across the valley.",
     ],

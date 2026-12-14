@@ -242,7 +242,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       {
         h: "What kind of man he was",
         p: [
-          "Josephus, our main source, paints Herod as able, generous in famine, and pathologically suspicious. He had his beloved wife Mariamne executed in 29 BC, two of their sons, Alexander and Aristobulus, strangled around 7 BC, and his eldest son Antipater killed five days before his own death. A saying attributed to Augustus, recorded by Macrobius about AD 400, ran that it was better to be Herod’s pig than his son. No other source mentions the massacre at Bethlehem, but it fits the man.",
+          "Josephus, our main source, paints Herod as able, generous in famine, and pathologically suspicious. He had his beloved wife Mariamne executed in 29 BC, two of their sons, Alexander and Aristobulus, strangled around 7 BC, and his eldest son Antipater killed five days before his own death. A saying attributed to Augustus, recorded by Macrobius in the fifth century, ran that it was better to be Herod’s pig than his son. No other source mentions the massacre at Bethlehem, but it fits the man.",
         ],
       },
       {
@@ -302,7 +302,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       {
         h: "Tradition and text",
         p: [
-          "Their number grew out of the three gifts; by the third century Origen already assumes there were three. Psalm 72 (“may the kings of Sheba and Seba offer gifts”) and Isaiah 60 (“kings to the brightness of your dawn… bearing gold and frankincense”) helped turn them into kings. The names Caspar, Melchior and Balthasar appear in the sixth century, including on the mosaic in Sant’Apollinare Nuovo in Ravenna. The Western church celebrates their visit at Epiphany, January 6.",
+          "Their number grew out of the three gifts; Origen, in the third century, is often cited as the first to number them three. Psalm 72 (“may the kings of Sheba and Seba offer gifts”) and Isaiah 60 (“kings to the brightness of your dawn… bearing gold and frankincense”) helped turn them into kings. The names Caspar, Melchior and Balthasar appear by about the sixth century; the magi in the mosaic at Sant’Apollinare Nuovo in Ravenna carry them, though the labels may be a later addition. The Western church celebrates their visit at Epiphany, January 6.",
         ],
       },
     ],

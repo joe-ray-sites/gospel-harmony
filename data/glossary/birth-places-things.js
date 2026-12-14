@@ -252,7 +252,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     ],
     facts: [
       "The Greek translation of the Old Testament uses kataluma for lodging places and guest chambers, as in 1 Samuel 9:22.",
-      "The guest-room reading was popularized by Kenneth Bailey, drawing on Middle Eastern village houses, and argued in detail by Stephen Carlson (2010)."
+      "The guest-room reading was popularized by Kenneth Bailey, drawing on Middle Eastern village houses, and refined by Stephen Carlson (2010), who argues the kataluma was the family space where the couple stayed, too small for the birth."
     ],
     connections: [
       { id: "upper-room", label: "The same Greek word: “guest room”" },
@@ -398,7 +398,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       }
     ],
     facts: [
-      "A marble inscription found at Caesarea in 1962 listed the 24 divisions and the Galilean towns where they later lived; it gives the earliest non-Christian mention of Nazareth.",
+      "A marble inscription found at Caesarea in 1962 listed the 24 divisions and the Galilean towns where they later lived; it is one of the earliest non-Christian mentions of Nazareth.",
       "Some Dead Sea Scrolls track the rotation of the priestly courses through a calendar of many years.",
       "Attempts to date Jesus’ birth from the week of Abijah’s service depend on uncertain assumptions about when the cycle began."
     ],
