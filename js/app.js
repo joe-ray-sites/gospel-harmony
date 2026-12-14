@@ -646,11 +646,74 @@
         <p class="lede">Matthew, Mark, Luke, and John each tell the story of Jesus in their own way. Here their accounts are woven into a single narrative,
           with every account side by side and deep dives on the people, places, and customs along the way. Choose a story to begin.</p>
         <div class="lib-key">${GOS.map((g) => `<span class="g-${g}"><i></i>${GN[g].name}</span>`).join("")}<span class="lib-key-note">${STORIES.length} stories · ${events} events</span></div>
+        <a class="btn lib-tl" href="#/timeline">See the whole timeline <span aria-hidden="true">→</span></a>
       </section>
       <ol class="lib-list">${list}</ol>
       <footer class="colophon">Scripture text: ${esc(TRANSLATION)}. In the small maps, each column is one event and each row is a Gospel: a colored mark means that Gospel tells it.</footer>
     </div>`;
   }
+
+  /* ───────────────────────── Timeline (all stories, one vertical track per Gospel) ───────────────────────── */
+  const viewTimeline = $("#view-timeline");
+  function timelineHTML() {
+    const stories = STORIES.slice().sort((a, b) => (a.order || 0) - (b.order || 0));
+    const all = [].concat(...stories.map((st) => st.pericopes));
+    const tip = (p) => `${p.title} — ${GOS.filter((g) => p[g]).map((g) => GN[g].abbr + " " + fmtRef(p[g])).join(" · ")}`;
+    let html = "";
+    stories.forEach((st) => {
+      const counts = GOS.map((g) => st.pericopes.filter((p) => p[g]).length);
+      const parts = st.days.map((d) => {
+        const evs = st.pericopes.filter((p) => p.day === d.id);
+        if (!evs.length) return "";
+        const rows = evs.map((p) => `<a class="tl-ev" href="${url("story", p.id, st)}" title="${esc(tip(p))}" aria-label="${esc(p.title)}">${GOS.map((g) => `<i class="g-${g}${p[g] ? " on" : ""}"></i>`).join("")}</a>`).join("");
+        return `<div class="tl-part"><div class="tl-cells">${rows}</div><span class="tl-plabel" title="${esc(d.label)}">${esc(d.short || d.label)}</span></div>`;
+      }).join("");
+      html += `<section class="tl-story" id="tl-${st.id}" data-story="${st.id}">
+        <div class="tl-parts">${parts}</div>
+        <div class="tl-info">
+          <div class="tl-era">${esc(st.era)}</div>
+          <h3><a href="#/${st.id}">${esc(st.title)}</a></h3>
+          <p class="tl-sub">${esc(st.blurb || st.sub || "")}</p>
+          <div class="tl-meta"><b>${st.pericopes.length} events</b>${GOS.map((g, k) => `<span class="g-${g}${counts[k] ? "" : " none"}"><i></i>${GN[g].abbr} ${counts[k] || "—"}</span>`).join("")}</div>
+          <a class="tl-read" href="#/${st.id}">Read the story <span aria-hidden="true">→</span></a>
+        </div>
+      </section>`;
+    });
+    const totals = GOS.map((g) => all.filter((p) => p[g]).length);
+    const nav = stories.map((st) => `<a href="#/timeline/${st.id}" data-tl="${st.id}">${esc(st.short || st.title)}</a>`).join("");
+    return `<div class="timeline">
+      <section class="tl-hero">
+        <a class="crumb" href="#/" data-nav="library"><span aria-hidden="true">←</span> All stories</a>
+        <h1>Timeline</h1>
+        <p class="sub">All ${all.length} events in the four Gospels, from beginning to end.</p>
+        <div class="lib-key">${GOS.map((g, k) => `<span class="g-${g}"><i></i>${GN[g].name} <small>${totals[k]}</small></span>`).join("")}</div>
+        <p class="tl-how">Each row is one event and each column a Gospel: a colored block means that Gospel tells it. Select any row to read it.</p>
+      </section>
+      <div class="tl-layout">
+        <nav class="tl-nav" aria-label="Stories">${nav}</nav>
+        <div class="tl-main">
+          <div class="tl-sticky"><span class="tl-head">${GOS.map((g) => `<b class="g-${g}">${GN[g].abbr}</b>`).join("")}</span><span class="tl-now"></span></div>
+          ${html}
+        </div>
+      </div>
+    </div>`;
+  }
+  let tlTick = 0;
+  function timelineSpy() {
+    if (mode !== "timeline" || tlTick) return;
+    tlTick = requestAnimationFrame(() => {
+      tlTick = 0;
+      const secs = $$(".tl-story", viewTimeline);
+      let cur = null;
+      for (const s of secs) { if (s.getBoundingClientRect().top < 160) cur = s; else break; }
+      const id = cur && cur.dataset.story;
+      const st = id && storyById.get(id);
+      const now = $(".tl-now", viewTimeline);
+      if (now) now.textContent = st ? st.title : "";
+      $$(".tl-nav a", viewTimeline).forEach((a) => a.classList.toggle("active", a.dataset.tl === id));
+    });
+  }
+  window.addEventListener("scroll", timelineSpy, { passive: true });
 
   /* ───────────────────────── Router ───────────────────────── */
   // #/                         the library
@@ -668,6 +731,7 @@
     const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
     if (!parts.length) return { view: "library" };
     const [a, b, c] = parts;
+    if (a === "timeline") return { view: "timeline", id: b || null };
     if (a === "story" || a === "compare" || a === "guide") {
       const p = pById.get(b);
       const story = p ? p.story : (H && H.id) || "passion";
@@ -704,6 +768,15 @@
   }
   function route() {
     const r = parseHash();
+    if (r.view === "timeline") {
+      setMode("timeline");
+      if (!viewTimeline.firstChild) viewTimeline.innerHTML = timelineHTML();
+      document.title = "Timeline — Gospel Harmony";
+      $(".brand-text small").textContent = "The whole story";
+      const sec = r.id && document.getElementById("tl-" + r.id);
+      requestAnimationFrame(() => { window.scrollTo(0, sec ? sec.getBoundingClientRect().top + window.scrollY - 100 : 0); timelineSpy(); });
+      return;
+    }
     if (r.view === "library") {
       setMode("library");
       if (!viewLibrary.firstChild || viewLibrary.dataset.stale) { viewLibrary.innerHTML = libraryHTML(); delete viewLibrary.dataset.stale; }
@@ -738,8 +811,10 @@
     mode = view;
     document.body.classList.toggle("mode-compare", view === "compare");
     document.body.classList.toggle("mode-guide", view === "guide");
-    document.body.classList.toggle("mode-library", view === "library");
+    document.body.classList.toggle("mode-library", view === "library" || view === "timeline");
+    document.body.classList.toggle("mode-timeline", view === "timeline");
     viewLibrary.hidden = view !== "library";
+    viewTimeline.hidden = view !== "timeline";
     viewStory.hidden = view !== "story";
     viewCompare.hidden = view !== "compare";
     viewGuide.hidden = view !== "guide";
@@ -788,7 +863,7 @@
       location.hash = url(nav, id);
       return;
     }
-    if (t.id === "btn-contents" || t.matches("[data-open-contents]")) return mode === "library" ? null : openDrawer();
+    if (t.id === "btn-contents" || t.matches("[data-open-contents]")) return mode === "library" || mode === "timeline" ? null : openDrawer();
     if (t.id === "btn-settings") {
       const show = settings.hidden;
       closeOverlays();

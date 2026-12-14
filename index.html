@@ -23,7 +23,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://joe-ray-sites.github.io/gospel-harmony/">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="css/styles.css?v=27">
+  <link rel="stylesheet" href="css/styles.css?v=32">
 </head>
 <body>
   <header class="topbar">
@@ -49,6 +49,7 @@
 
   <main>
     <div id="view-library" class="view" hidden></div>
+    <div id="view-timeline" class="view" hidden></div>
     <div id="view-story" class="view" hidden></div>
     <div id="view-compare" class="view" hidden></div>
     <div id="view-guide" class="view" hidden></div>
@@ -88,54 +89,54 @@
     <label class="set-row toggle"><span>Highlight unique wording<small>in side-by-side comparisons</small></span><input type="checkbox" data-set="highlight"><i></i></label>
   </div>
 
-  <script src="data/text.js?v=27"></script>
-  <script src="data/stories/birth.js?v=27"></script>
-  <script src="data/stories/forerunner.js?v=27"></script>
-  <script src="data/stories/galilee.js?v=27"></script>
-  <script src="data/stories/sermon.js?v=27"></script>
-  <script src="data/stories/parables.js?v=27"></script>
-  <script src="data/stories/confession.js?v=27"></script>
-  <script src="data/stories/feasts.js?v=27"></script>
-  <script src="data/stories/road.js?v=27"></script>
-  <script src="data/stories/passion.js?v=27"></script>
-  <script src="data/stories/risen.js?v=27"></script>
-  <script src="data/glossary/authorities.js?v=27"></script>
-  <script src="data/glossary/followers.js?v=27"></script>
-  <script src="data/glossary/places.js?v=27"></script>
-  <script src="data/glossary/things.js?v=27"></script>
-  <script src="data/glossary/birth-people.js?v=27"></script>
-  <script src="data/glossary/birth-places-things.js?v=27"></script>
-  <script src="data/glossary/forerunner-people.js?v=27"></script>
-  <script src="data/glossary/forerunner-places-things.js?v=27"></script>
-  <script src="data/glossary/galilee-people.js?v=27"></script>
-  <script src="data/glossary/galilee-places-things.js?v=27"></script>
-  <script src="data/glossary/sermon.js?v=27"></script>
-  <script src="data/glossary/parables-places-things.js?v=27"></script>
-  <script src="data/glossary/confession-places-things.js?v=27"></script>
-  <script src="data/glossary/feasts-places-things.js?v=27"></script>
-  <script src="data/glossary/road-places-things.js?v=27"></script>
-  <script src="data/glossary/parables-people.js?v=27"></script>
-  <script src="data/glossary/confession-people.js?v=27"></script>
-  <script src="data/glossary/feasts-people.js?v=27"></script>
-  <script src="data/glossary/road-people.js?v=27"></script>
-  <script src="data/glossary/images.js?v=27"></script>
-  <script src="data/glossary/images-birth-people.js?v=27"></script>
-  <script src="data/glossary/images-birth-places-things.js?v=27"></script>
-  <script src="data/glossary/images-forerunner-people.js?v=27"></script>
-  <script src="data/glossary/images-forerunner-places-things.js?v=27"></script>
-  <script src="data/glossary/images-galilee-people.js?v=27"></script>
-  <script src="data/glossary/images-galilee-places-things.js?v=27"></script>
-  <script src="data/glossary/images-sermon.js?v=27"></script>
-  <script src="data/glossary/images-parables-places-things.js?v=27"></script>
-  <script src="data/glossary/images-confession-places-things.js?v=27"></script>
-  <script src="data/glossary/images-feasts-places-things.js?v=27"></script>
-  <script src="data/glossary/images-road-places-things.js?v=27"></script>
-  <script src="data/glossary/images-parables-people.js?v=27"></script>
-  <script src="data/glossary/images-confession-people.js?v=27"></script>
-  <script src="data/glossary/images-feasts-people.js?v=27"></script>
-  <script src="data/glossary/images-road-people.js?v=27"></script>
-  <script src="js/atlas.js?v=27"></script>
-  <script src="js/deepdive.js?v=27"></script>
-  <script src="js/app.js?v=27"></script>
+  <script src="data/text.js?v=32"></script>
+  <script src="data/stories/birth.js?v=32"></script>
+  <script src="data/stories/forerunner.js?v=32"></script>
+  <script src="data/stories/galilee.js?v=32"></script>
+  <script src="data/stories/sermon.js?v=32"></script>
+  <script src="data/stories/parables.js?v=32"></script>
+  <script src="data/stories/confession.js?v=32"></script>
+  <script src="data/stories/feasts.js?v=32"></script>
+  <script src="data/stories/road.js?v=32"></script>
+  <script src="data/stories/passion.js?v=32"></script>
+  <script src="data/stories/risen.js?v=32"></script>
+  <script src="data/glossary/authorities.js?v=32"></script>
+  <script src="data/glossary/followers.js?v=32"></script>
+  <script src="data/glossary/places.js?v=32"></script>
+  <script src="data/glossary/things.js?v=32"></script>
+  <script src="data/glossary/birth-people.js?v=32"></script>
+  <script src="data/glossary/birth-places-things.js?v=32"></script>
+  <script src="data/glossary/forerunner-people.js?v=32"></script>
+  <script src="data/glossary/forerunner-places-things.js?v=32"></script>
+  <script src="data/glossary/galilee-people.js?v=32"></script>
+  <script src="data/glossary/galilee-places-things.js?v=32"></script>
+  <script src="data/glossary/sermon.js?v=32"></script>
+  <script src="data/glossary/parables-places-things.js?v=32"></script>
+  <script src="data/glossary/confession-places-things.js?v=32"></script>
+  <script src="data/glossary/feasts-places-things.js?v=32"></script>
+  <script src="data/glossary/road-places-things.js?v=32"></script>
+  <script src="data/glossary/parables-people.js?v=32"></script>
+  <script src="data/glossary/confession-people.js?v=32"></script>
+  <script src="data/glossary/feasts-people.js?v=32"></script>
+  <script src="data/glossary/road-people.js?v=32"></script>
+  <script src="data/glossary/images.js?v=32"></script>
+  <script src="data/glossary/images-birth-people.js?v=32"></script>
+  <script src="data/glossary/images-birth-places-things.js?v=32"></script>
+  <script src="data/glossary/images-forerunner-people.js?v=32"></script>
+  <script src="data/glossary/images-forerunner-places-things.js?v=32"></script>
+  <script src="data/glossary/images-galilee-people.js?v=32"></script>
+  <script src="data/glossary/images-galilee-places-things.js?v=32"></script>
+  <script src="data/glossary/images-sermon.js?v=32"></script>
+  <script src="data/glossary/images-parables-places-things.js?v=32"></script>
+  <script src="data/glossary/images-confession-places-things.js?v=32"></script>
+  <script src="data/glossary/images-feasts-places-things.js?v=32"></script>
+  <script src="data/glossary/images-road-places-things.js?v=32"></script>
+  <script src="data/glossary/images-parables-people.js?v=32"></script>
+  <script src="data/glossary/images-confession-people.js?v=32"></script>
+  <script src="data/glossary/images-feasts-people.js?v=32"></script>
+  <script src="data/glossary/images-road-people.js?v=32"></script>
+  <script src="js/atlas.js?v=32"></script>
+  <script src="js/deepdive.js?v=32"></script>
+  <script src="js/app.js?v=32"></script>
 </body>
 </html>
