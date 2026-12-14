@@ -415,7 +415,75 @@
       { a: "herod-antipas", b: "joanna", text: "Jesus’ support reached into Herod’s own household: Joanna’s husband managed it (Luke 8:3)." },
       { a: "centurion-capernaum", b: "jairus", text: "Two men of standing who came to Jesus for help: a Gentile officer who loved the nation and built its synagogue (Luke 7:5), and the leader of a synagogue." },
     ];
+    const POWER_CONFESSION = [
+      { key: "herod", title: "Herod Antipas’ Galilee", sub: "Where Jesus now spends less time", nodes: [
+        { id: "herod-antipas", note: "Had beheaded John; “Beware the leaven of Herod” (Mark 8:15)", key: true },
+      ] },
+      { key: "rome", title: "Philip’s tetrarchy", sub: "Northeast of the lake", nodes: [
+        { id: "philip-tetrarch", note: "Rebuilt Bethsaida as Julias and Paneas as Caesarea Philippi", key: true },
+        { arrow: "named his city for" },
+        { id: "caesar", note: "Caesarea Philippi honored the emperor" },
+      ] },
+      { key: "temple", title: "Jerusalem’s teachers", sub: "Coming north to test Him", nodes: [
+        { id: "pharisees", note: "Objected to unwashed hands; demanded a sign", key: true, also: ["scribes"] },
+        { arrow: "joined by" },
+        { id: "sadducees", note: "The priestly party, now appearing against Jesus" },
+      ] },
+    ];
+    const LINKS_CONFESSION = [
+      { a: "pharisees", b: "sadducees", text: "Rivals on almost everything — the resurrection, angels, the oral tradition — they came together to demand a sign from heaven (Matthew 16:1)." },
+      { a: "herod-antipas", b: "pharisees", text: "“Watch out! Beware of the leaven of the Pharisees and the leaven of Herod” (Mark 8:15)." },
+      { a: "philip-tetrarch", b: "caesar", text: "Philip enlarged Paneas at the source of the Jordan and named it Caesarea in Caesar’s honor; it was called Caesarea Philippi to tell it from the Caesarea on the coast." },
+    ];
+    const POWER_ROAD = [
+      { key: "herod", title: "The Herods", sub: "Rulers for Rome", nodes: [
+        { id: "herod-antipas", note: "Tetrarch of Galilee & Perea; Jesus calls him “that fox” (Luke 13:32)", key: true },
+        { arrow: "brother of" },
+        { id: "archelaus", note: "Went to Rome to be made king (4 BC); the parable of the minas echoes his story" },
+      ] },
+      { key: "temple", title: "The temple and the council", sub: "Jerusalem", nodes: [
+        { id: "caiaphas", note: "High priest c. AD 18–36: “one man should die for the people”", key: true },
+        { arrow: "convened" },
+        { id: "sanhedrin", note: "After Lazarus is raised, resolves to put Jesus to death", also: ["chief-priests", "pharisees"] },
+      ] },
+      { key: "rome", title: "Rome’s revenue", sub: "Jericho", nodes: [
+        { id: "zacchaeus", note: "Chief tax collector, rich from contracting tolls", key: true },
+        { arrow: "collected for" },
+        { id: "caesar", note: "Tiberius; the tolls served the Roman order" },
+      ] },
+    ];
+    const LINKS_ROAD = [
+      { a: "caiaphas", b: "sanhedrin", text: "Caiaphas turns the council’s fear of Rome into a decision: it is better that one man die for the people than that the whole nation perish (John 11:49–50)." },
+      { a: "herod-antipas", b: "pharisees", text: "Some Pharisees warn Jesus that Herod wants to kill Him; He sends word to “that fox” that a prophet cannot die outside Jerusalem (Luke 13:31–33)." },
+      { a: "zacchaeus", b: "caesar", text: "As chief tax collector, Zacchaeus grew rich collecting for the ruling power, which is why the crowd called him a sinner (Luke 19:7)." },
+    ];
+    const POWER_FEASTS = [
+      { key: "rome", title: "Rome", sub: "The occupying power", nodes: [
+        { id: "caesar", note: "Emperor Tiberius, AD 14–37" },
+        { arrow: "appointed" },
+        { id: "pilate", note: "Prefect of Judea, AD 26–36; killed Galileans as they sacrificed (Luke 13:1)", key: true },
+      ] },
+      { key: "temple", title: "Temple & council", sub: "Jewish self-rule, by Rome’s leave", nodes: [
+        { id: "chief-priests", note: "Controlled the temple and its police", key: true },
+        { arrow: "commanded" },
+        { id: "temple-police", note: "Sent to arrest Jesus; came back saying “Never has anyone spoken like this man”" },
+        { id: "sanhedrin", note: "The ruling council", also: ["nicodemus"] },
+      ] },
+      { key: "herod", title: "Teachers of the Law", sub: "Respected voices in synagogue and street", nodes: [
+        { id: "pharisees", note: "Divided over Jesus: “How can a sinner perform such signs?” (John 9:16)", key: true, also: ["the-jews"] },
+        { arrow: "alongside" },
+        { id: "scribes", note: "The “experts in the law” who test Jesus (Luke 10:25; 11:45–54)" },
+      ] },
+    ];
+    const LINKS_FEASTS = [
+      { a: "chief-priests", b: "pharisees", text: "Usually rivals, they act together here: they send officers to arrest Jesus at the feast (John 7:32) and turn on them when they come back without Him." },
+      { a: "nicodemus", b: "sanhedrin", text: "A member of the council, Nicodemus insists the Law gives a man a hearing before he is condemned, and is mocked as a Galilean for it (John 7:50–52)." },
+      { a: "pharisees", b: "the-jews", text: "The authorities had agreed that anyone who confessed Jesus as the Christ would be put out of the synagogue, so the blind man’s parents were afraid to speak (John 9:22)." },
+    ];
     const POWERS = {
+      feasts: { cols: POWER_FEASTS, links: LINKS_FEASTS },
+      road: { cols: POWER_ROAD, links: LINKS_ROAD },
+      confession: { cols: POWER_CONFESSION, links: LINKS_CONFESSION },
       parables: { cols: POWER_PARABLES, links: LINKS_PARABLES },
       galilee: { cols: POWER_GALILEE, links: LINKS_GALILEE },
       passion: { cols: POWER_PASSION, links: LINKS_PASSION },
@@ -578,6 +646,33 @@
         map: "region", journeys: ["risen"], points: ["jerusalem", "sea-of-tiberias", "bethany-r", "capernaum", "tiberias"], pad: 1.25, steps: "risen",
         label: "Map of the appearances after the resurrection",
       },
+    };
+    GUIDES.feasts = {
+      lede: "What did the Feasts of Tabernacles and Dedication celebrate, and why did water and light matter so much at the first? Who were the Samaritans, where was the Pool of Siloam, and what did Pilate do to the Galileans whose blood he mixed with their sacrifices?",
+      journeys: {
+        intro: "John places Jesus in Jerusalem at two feasts, two months apart. Luke’s teaching from the months between names almost no places, so the steps below follow the few clues there are: the Pool of Siloam and, by tradition, the Mount of Olives. The routes are approximate. Select a place to read more.",
+        map: "city", journeys: ["feasts"], points: ["temple", "siloam", "solomons-colonnade", "pater-noster", "mount-of-olives"], pad: 1.3, steps: "feasts", labs: { "pater-noster": "b", "solomons-colonnade": "b" },
+        label: "Map of Jerusalem at the feasts",
+      },
+      power: "In Jerusalem, power lay with the chief priests, who ran the temple and its police by Rome’s leave, and above them with the Roman governor Pontius Pilate, who could turn soldiers on worshipers in the temple courts. The Pharisees held no office but carried great weight with the people. At the feasts they and the chief priests join forces against Jesus, while one of their own, Nicodemus, asks for fair play.",
+    };
+    GUIDES.road = {
+      lede: "Who was Zacchaeus, and why did the crowd call him a sinner? Where was Ephraim, what was Perea, and why did the raising of Lazarus lead the council to plot Jesus’ death?",
+      journeys: {
+        intro: "In the last months before the Passover, Jesus moves between Perea, Bethany and the border country, teaching in villages and at Pharisees’ tables while the authorities in Jerusalem close in. Luke gives few place names, so the route can only be partly traced, but every road in this story ends at Jericho, a day’s climb from Jerusalem. Select a place to read more.",
+        map: "region", journeys: ["road"], points: ["jerusalem", "bethany-r", "bethany-beyond", "ephraim", "samaria-border", "jericho-r", "perea", "sea-of-tiberias"], pad: 1.2, steps: "road", labs: { "jericho-r": "t", "bethany-beyond": "b", jerusalem: "l", "bethany-r": "b" },
+        label: "Map of the road to Jerusalem",
+      },
+      power: "East of the Jordan Jesus is in the territory of Herod Antipas, the ruler who had already killed John the Baptist. In Jerusalem the high priest Caiaphas and the council, anxious to keep the peace with Rome, decide after the raising of Lazarus that Jesus must die. At Jericho He meets a different kind of power: a rich tax collector who works for the system and walks away from it.",
+    };
+    GUIDES.confession = {
+      lede: "Why did Jesus leave Galilee for the region of Tyre and the Decapolis? What was Caesarea Philippi, why did ritual hand-washing matter, and on which mountain was Jesus transfigured?",
+      journeys: {
+        intro: "In these months Jesus often withdraws with the Twelve beyond Herod Antipas’ Galilee: north to the Phoenician coast, around to the Decapolis, and up to Caesarea Philippi at the foot of Mount Hermon. Then He turns south toward Jerusalem. The routes are approximate. Select a place to read more.",
+        map: "region", journeys: ["confession"], points: ["capernaum", "bethsaida", "tyre", "sidon", "kursi", "caesarea-philippi", "hermon", "tabor", "jerusalem", "sea-of-tiberias"], pad: 1.1, steps: "confession",
+        label: "Map of Jesus’ journeys beyond Galilee",
+      },
+      power: "By now Jesus moves between territories. Galilee belongs to Herod Antipas, who has executed John; Bethsaida and Caesarea Philippi lie in the realm of his half-brother Philip, a quieter ruler; Tyre, Sidon and most of the Decapolis are Gentile cities under the Roman province of Syria. Meanwhile teachers come up from Jerusalem, and for the first time Pharisees and Sadducees confront Him together.",
     };
     GUIDES.parables = {
       lede: "Who was the centurion, and why did Jewish elders plead for him? What did it mean to be unclean, and why did pigs graze on the far shore? Where was John imprisoned, and who were the women who traveled with Jesus?",

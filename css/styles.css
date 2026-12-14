@@ -84,10 +84,7 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
 .icon-btn:hover { background: var(--line-2); }
 .aa { font-family: var(--serif); font-size: 18px; font-weight: 600; letter-spacing: -.02em; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; min-width: 0; }
-.mark { display: grid; grid-template-columns: repeat(4, 5px); gap: 2px; height: 22px; align-items: end; }
-.mark i { display: block; background: var(--g); border-radius: 1.5px; }
-.mark i:nth-child(1) { height: 22px; } .mark i:nth-child(2) { height: 15px; }
-.mark i:nth-child(3) { height: 19px; } .mark i:nth-child(4) { height: 12px; }
+.mark { display: block; width: 30px; height: 30px; flex: none; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; min-width: 0; }
 .brand-text b { font-family: var(--serif); font-size: 17px; font-weight: 600; letter-spacing: .01em; white-space: nowrap; }
 .brand-text small { font-size: 11px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
@@ -719,6 +716,7 @@ body.mode-library .brand { margin-left: 4px; }
 
 .library { max-width: 58rem; margin: 0 auto; padding: 0 24px 100px; }
 .lib-hero { text-align: center; padding: 72px 0 44px; max-width: 44rem; margin: 0 auto; }
+.lib-logo { display: block; width: 112px; height: 112px; margin: 0 auto 22px; }
 .lib-hero .eyebrow { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 .lib-hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1.02; margin: 14px 0 10px; letter-spacing: -.015em; }
 .lib-hero .sub { font-family: var(--serif); font-style: italic; font-size: 1.35rem; color: var(--ink-2); margin: 0 0 22px; }

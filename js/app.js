@@ -639,6 +639,7 @@
     const events = STORIES.reduce((n, st) => n + st.pericopes.length, 0);
     return `<div class="library">
       <section class="lib-hero">
+        <img class="lib-logo" src="img/logo-256.png" width="112" height="112" alt="">
         <div class="eyebrow">A Harmony of the Four Gospels</div>
         <h1>Gospel Harmony</h1>
         <p class="sub">Four Gospels, one story.</p>

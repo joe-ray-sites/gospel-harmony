@@ -8,7 +8,7 @@
   /* ───────────── Maps (projection bounds) ───────────── */
   const maps = {
     city: { n: 31.7872, s: 31.7655, w: 35.2245, e: 35.2650, minW: 820, unit: "m" },
-    region: { n: 33.02, s: 31.55, w: 34.55, e: 35.78, minW: 38000, unit: "km" },
+    region: { n: 33.60, s: 31.55, w: 34.55, e: 35.90, minW: 38000, unit: "km" },
     levant: { n: 33.35, s: 29.75, w: 29.75, e: 36.55, minW: 60000, unit: "km" },
   };
 
@@ -32,7 +32,9 @@
     tomb: { map: "city", lat: 31.7781, lng: 35.2293, name: "The Tomb", term: "tomb", lab: "b", minor: true },
     "field-of-blood": { map: "city", lat: 31.7683, lng: 35.2330, name: "Field of Blood", sub: "Akeldama", term: "field-of-blood", lab: "b" },
     bethesda: { map: "city", lat: 31.7814, lng: 35.2357, name: "Pool of Bethesda", term: "bethesda", lab: "t", minor: true },
-    siloam: { map: "city", lat: 31.7705, lng: 35.2353, name: "Pool of Siloam", lab: "r", minor: true },
+    siloam: { map: "city", lat: 31.7705, lng: 35.2353, name: "Pool of Siloam", term: "siloam", lab: "r", minor: true },
+    "solomons-colonnade": { map: "city", lat: 31.7781, lng: 35.2368, name: "Solomon’s Colonnade", term: "solomons-colonnade", lab: "r", minor: true },
+    "pater-noster": { map: "city", lat: 31.7784, lng: 35.2403, name: "Pater Noster", sub: "traditional site of the Lord’s Prayer", term: "lords-prayer", lab: "t", minor: true },
     bethphage: { map: "city", lat: 31.7801, lng: 35.2515, name: "Bethphage", term: "bethphage", lab: "t" },
     bethany: { map: "city", lat: 31.7712, lng: 35.2614, name: "Bethany", term: "bethany", lab: "b" },
 
@@ -49,6 +51,7 @@
     galilee: { map: "region", lat: 32.88, lng: 35.22, name: "GALILEE", term: "galilee", kind: "label" },
     samaria: { map: "region", lat: 32.26, lng: 35.18, name: "SAMARIA", kind: "label" },
     judea: { map: "region", lat: 31.66, lng: 35.00, name: "JUDEA", term: "judea", kind: "label" },
+    perea: { map: "region", lat: 32.05, lng: 35.70, name: "PEREA", term: "perea", kind: "label" },
     jordan: { map: "region", lat: 32.30, lng: 35.60, name: "Jordan R.", kind: "label", rot: 80 },
     "dead-sea": { map: "region", lat: 31.62, lng: 35.62, name: "Dead Sea", kind: "label" },
     "great-sea": { map: "region", lat: 32.15, lng: 34.62, name: "Mediterranean Sea", kind: "label", rot: -72 },
@@ -64,6 +67,14 @@
     magdala: { map: "region", lat: 32.825, lng: 35.517, name: "Magdala", term: "magdala", lab: "l", minor: true },
     chorazin: { map: "region", lat: 32.911, lng: 35.564, name: "Chorazin", term: "chorazin", lab: "t", minor: true },
     kursi: { map: "region", lat: 32.826, lng: 35.650, name: "Kursi", sub: "the Gerasenes", term: "gerasenes", lab: "r", minor: true },
+    tyre: { map: "region", lat: 33.271, lng: 35.196, name: "Tyre", term: "tyre-sidon", lab: "r", minor: true },
+    sidon: { map: "region", lat: 33.563, lng: 35.371, name: "Sidon", term: "tyre-sidon", lab: "r", minor: true },
+    "caesarea-philippi": { map: "region", lat: 33.248, lng: 35.694, name: "Caesarea Philippi", sub: "Banias", term: "caesarea-philippi", lab: "l", minor: true },
+    hermon: { map: "region", lat: 33.416, lng: 35.857, name: "Mount Hermon", term: "mount-hermon", lab: "l", minor: true },
+    "jericho-r": { map: "region", lat: 31.846, lng: 35.440, name: "Jericho", sub: "Herod’s winter palaces", term: "jericho", lab: "l", minor: true },
+    ephraim: { map: "region", lat: 31.955, lng: 35.300, name: "Ephraim", sub: "probably et-Taiyibeh", term: "ephraim", lab: "r", minor: true },
+    "samaria-border": { map: "region", lat: 32.50, lng: 35.42, name: "Border of Samaria & Galilee", sub: "village unnamed", lab: "r", minor: true },
+    tabor: { map: "region", lat: 32.687, lng: 35.390, name: "Mount Tabor", term: "mount-tabor", lab: "r", minor: true },
     machaerus: { map: "region", lat: 31.564, lng: 35.626, name: "Machaerus", sub: "Herod’s fortress", term: "machaerus", lab: "r", minor: true },
     "jacobs-well": { map: "region", lat: 32.209, lng: 35.285, name: "Jacob’s Well", sub: "Sychar", term: "jacobs-well", lab: "r", minor: true },
     gerizim: { map: "region", lat: 32.199, lng: 35.273, name: "Mount Gerizim", term: "mount-gerizim", lab: "l", minor: true },
@@ -167,6 +178,37 @@
       { from: "jerusalem", to: "capernaum", via: [[32.05, 35.25], [32.45, 35.30], [32.75, 35.47]], label: "Back in Galilee, the Sabbath controversies and the choice of the Twelve", scene: "grain-fields" },
     ],
   };
+  journeys.feasts = {
+    map: "city", name: "At the feasts",
+    steps: [
+      { from: "mount-of-olives", to: "temple", via: [[31.7790, 35.2400]], label: "After a night on the Mount of Olives, Jesus returns to the temple courts at dawn", scene: "woman-caught" },
+      { from: "temple", to: "siloam", via: [[31.7745, 35.2365]], label: "The man born blind goes down to wash in the Pool of Siloam", scene: "born-blind" },
+      { from: "temple", to: "pater-noster", via: [[31.7770, 35.2385]], label: "By tradition, on the Mount of Olives He teaches the disciples to pray", scene: "teach-us-pray" },
+      { from: "pater-noster", to: "solomons-colonnade", via: [[31.7795, 35.2390]], label: "In winter, at the Feast of Dedication, He walks in Solomon’s Colonnade", scene: "dedication" },
+    ],
+  };
+  journeys.road = {
+    map: "region", name: "The road to Jerusalem",
+    steps: [
+      { from: "jerusalem", to: "bethany-beyond", via: [[31.80, 35.36], [31.82, 35.47]], label: "After the Feast of Dedication, Jesus withdraws across the Jordan to where John had baptized", scene: "across-the-jordan" },
+      { from: "bethany-beyond", to: "bethany-r", via: [[31.86, 35.47], [31.85, 35.33]], label: "Word comes that Lazarus is ill; Jesus goes up to Bethany and calls him out of the tomb", scene: "lazarus-raised" },
+      { from: "bethany-r", to: "ephraim", via: [[31.86, 35.29]], label: "The council resolves to kill Him; Jesus withdraws to Ephraim, near the wilderness", scene: "caiaphas-counsel" },
+      { from: "ephraim", to: "samaria-border", via: [[32.15, 35.33], [32.35, 35.38]], label: "North to the border of Samaria and Galilee, where ten lepers are healed", scene: "ten-lepers" },
+      { from: "samaria-border", to: "jericho-r", via: [[32.45, 35.62], [32.10, 35.66], [31.90, 35.56]], label: "Across the Jordan and down through Perea, teaching on the way, to Jericho: Bartimaeus and Zacchaeus", scene: "divorce-question" },
+    ],
+  };
+  journeys.confession = {
+    map: "region", name: "Beyond Galilee",
+    steps: [
+      { from: "capernaum", to: "bethsaida", via: [[32.905, 35.60]], label: "By boat to a quiet place near Bethsaida: five thousand fed", scene: "feeding-5000" },
+      { from: "bethsaida", to: "capernaum", via: [[32.87, 35.615]], label: "Jesus walks to the disciples on the sea; the bread of life at Capernaum", scene: "walks-on-water" },
+      { from: "capernaum", to: "tyre", via: [[33.05, 35.45]], label: "North to the region of Tyre: the Syrophoenician woman", scene: "syrophoenician" },
+      { from: "tyre", to: "kursi", via: [[33.50, 35.36], [33.35, 35.60], [33.00, 35.72]], label: "Through Sidon and around to the Decapolis: a deaf man healed, four thousand fed", scene: "feeding-4000" },
+      { from: "bethsaida", to: "caesarea-philippi", via: [[33.08, 35.66]], label: "Up the Jordan valley to Caesarea Philippi: “You are the Christ”", scene: "peters-confession" },
+      { from: "caesarea-philippi", to: "capernaum", via: [[33.05, 35.57]], label: "Back through Galilee to Capernaum: who is the greatest?", scene: "who-is-greatest" },
+      { from: "capernaum", to: "jerusalem", via: [[32.62, 35.36], [32.20, 35.27], [31.95, 35.22]], label: "Through Samaria toward Jerusalem; a Samaritan village refuses Him", scene: "samaritan-village" },
+    ],
+  };
   journeys.parables = {
     map: "region", name: "Parables and power",
     steps: [
@@ -254,6 +296,20 @@
     "samaritan-woman": { map: "region", points: ["jacobs-well", "gerizim", "samaria"], journeys: ["forerunner"], steps: [F(5)] },
     "money-changers": { map: "city", points: ["temple", "antonia", "treasury"], journeys: [] },
 
+    // At the Feasts in Jerusalem
+    siloam: { map: "city", points: ["siloam", "temple", "antonia"], journeys: ["feasts"], steps: [["feasts", 1]] },
+    "solomons-colonnade": { map: "city", points: ["solomons-colonnade", "temple", "antonia", "mount-of-olives"], journeys: ["feasts"], steps: [["feasts", 4]] },
+
+    // The Road to Jerusalem
+    jericho: { map: "region", points: ["jericho-r", "jerusalem", "bethany-r", "bethany-beyond", "wilderness"], journeys: ["road"], steps: [["road", 4]] },
+    ephraim: { map: "region", points: ["ephraim", "jerusalem", "bethany-r", "wilderness"], journeys: ["road"], steps: [["road", 2]] },
+    perea: { map: "region", points: ["perea", "bethany-beyond", "jericho-r", "sea-of-tiberias"], journeys: ["road"], steps: [["road", 4]] },
+
+    // Who Do You Say I Am?
+    "caesarea-philippi": { map: "region", points: ["caesarea-philippi", "hermon", "bethsaida", "capernaum", "sea-of-tiberias"], journeys: ["confession"], steps: [["confession", 4]] },
+    "mount-hermon": { map: "region", points: ["hermon", "caesarea-philippi", "sea-of-tiberias"], journeys: [] },
+    "mount-tabor": { map: "region", points: ["tabor", "nazareth", "nain", "sea-of-tiberias"], journeys: [] },
+
     // Parables and Power
     nain: { map: "region", points: ["nain", "nazareth", "capernaum", "sea-of-tiberias"], journeys: ["parables"], steps: [["parables", 0]] },
     magdala: { map: "region", points: ["magdala", "capernaum", "tiberias", "sea-of-tiberias"], journeys: [] },
@@ -302,8 +358,9 @@
     olivesRidge: { lat: 31.7787, lng: 35.2446 },
   };
   const region = {
-    coast: [[33.10, 35.10], [32.92, 35.07], [32.83, 34.98], [32.80, 34.95], [32.70, 34.93], [32.50, 34.89], [32.32, 34.85], [32.08, 34.77], [31.95, 34.70], [31.80, 34.63], [31.65, 34.55], [31.50, 34.45]],
+    coast: [[33.60, 35.40], [33.56, 35.37], [33.40, 35.27], [33.27, 35.19], [33.10, 35.10], [32.92, 35.07], [32.83, 34.98], [32.80, 34.95], [32.70, 34.93], [32.50, 34.89], [32.32, 34.85], [32.08, 34.77], [31.95, 34.70], [31.80, 34.63], [31.65, 34.55], [31.50, 34.45]],
     galileeSea: [[32.89, 35.60], [32.88, 35.64], [32.84, 35.65], [32.78, 35.64], [32.72, 35.59], [32.70, 35.57], [32.75, 35.54], [32.81, 35.52], [32.86, 35.53], [32.88, 35.56]],
+    upperJordan: [[33.25, 35.65], [33.15, 35.62], [33.05, 35.61], [32.95, 35.61], [32.89, 35.615]],
     jordan: [[32.70, 35.57], [32.60, 35.56], [32.45, 35.575], [32.30, 35.55], [32.12, 35.535], [31.95, 35.52], [31.85, 35.545], [31.765, 35.56]],
     deadSea: [[31.765, 35.555], [31.745, 35.475], [31.60, 35.465], [31.50, 35.45], [31.50, 35.58], [31.70, 35.585], [31.765, 35.565]],
   };
@@ -426,7 +483,7 @@
       out.push(`<path d="${pathOf(pr, region.coast, false)}" fill="none" stroke="var(--water-line)" stroke-width="${f(1.5 * u)}"/>`);
       out.push(`<path d="${pathOf(pr, region.galileeSea, true)}" fill="var(--water)" stroke="var(--water-line)" stroke-width="${f(1.2 * u)}"/>`);
       out.push(`<path d="${pathOf(pr, region.deadSea, true)}" fill="var(--water)" stroke="var(--water-line)" stroke-width="${f(1.2 * u)}"/>`);
-      out.push(`<path d="${smoothPath(region.jordan.map(([a, b]) => pr.xy(a, b)))}" fill="none" stroke="var(--water-line)" stroke-width="${f(2 * u)}"/>`);
+      [region.jordan, region.upperJordan].forEach((line) => out.push(`<path d="${smoothPath(line.map(([a, b]) => pr.xy(a, b)))}" fill="none" stroke="var(--water-line)" stroke-width="${f(2 * u)}"/>`));
     }
 
     // Journeys
