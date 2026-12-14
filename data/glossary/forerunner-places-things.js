@@ -197,6 +197,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In “Who Do You Say I Am?”", p: [
         "When Jesus “resolutely set out for Jerusalem,” he sent messengers ahead “into a village of the Samaritans to make arrangements for Him,” but the villagers “refused to welcome Him, because He was heading for Jerusalem” (Luke 9:51–53). The quarrel over where God should be worshiped (compare John 4:20) made Samaritans unwilling to help pilgrims bound for the temple, and Josephus tells of Galileans on their way to a feast in Jerusalem being attacked at a Samaritan village some twenty years later (Jewish War 2.232). James and John asked whether to call down fire from heaven, as Elijah had in the same territory (2 Kings 1:10–12); Jesus rebuked them, and they went on to another village.",
       ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "“While Jesus was on His way to Jerusalem, He was passing between Samaria and Galilee” (Luke 17:11). The Greek can mean “through the middle of” or “along the border between,” and the order is odd, since Galilee lies north of Samaria. Many take it to mean that Jesus traveled east along the frontier toward the Jordan valley, to go down to Jerusalem by the Jordan road rather than through Samaria. At a village there he met ten lepers, and the only one who came back to thank him “was a Samaritan” (Luke 17:16). Jesus called him “this foreigner,” the one who gave glory to God (Luke 17:18).",
+      ]},
       { h: "Today", p: [
         "Samaria is the northern part of the West Bank, with the Palestinian city of Nablus at its center. The ruins of Herod’s Sebaste, with a colonnaded street, theater and the remains of a temple to Augustus, lie beside the village of Sebastia, where an old tradition places the tomb of John the Baptist.",
         "A small Samaritan community survives, fewer than a thousand people, living partly on Mount Gerizim above Nablus and partly in Holon near Tel Aviv. They still keep the Law of Moses in their own form of the Hebrew script.",
@@ -224,7 +227,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Bethany beyond the Jordan",
     role: "Where John was baptizing",
-    aliases: ["Bethany beyond the Jordan", { t: "beyond the Jordan", in: ["jn 3:26"] }],
+    aliases: ["Bethany beyond the Jordan", { t: "beyond the Jordan", in: ["jn 3:26"] }, { t: "the place where John had first been baptizing", in: ["jn 10:40"] }],
     summary: "The place on the east side of the Jordan where John was baptizing when Jesus came to him, according to John’s Gospel. It is a different place from Bethany near Jerusalem, and its site is uncertain; the leading candidate is Al-Maghtas in Jordan, opposite Jericho.",
     sections: [
       { h: "Then", p: [
@@ -232,6 +235,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "At the start of Jesus’ ministry", p: [
         "Here priests and [[levites|Levites]] from Jerusalem questioned [[john-baptist|John]] about who he was. Here John pointed out Jesus as “the [[lamb-of-god|Lamb of God]],” and here [[andrew|Andrew]] and another disciple left John to follow Jesus, beginning the circle of disciples (John 1:19–42). Later John’s disciples speak of “the One who was with you beyond the Jordan” (John 3:26), and near the end of his ministry Jesus went back “across the Jordan to the place where John had first been baptizing” and stayed there (John 10:40), a refuge before the last journey to Jerusalem.",
+      ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "Driven from Jerusalem at the Feast of Dedication, Jesus “went back across the Jordan to the place where John had first been baptizing, and He stayed there” (John 10:40). The ministry that began here returns here near its end. Many came to him and said, “Although John never performed a sign, everything he said about this man was true,” and many believed (John 10:41–42). It was here, in John’s account, that word came from Martha and Mary that Lazarus was ill, and from here that Jesus set out for [[bethany|Bethany]] near Jerusalem (John 11:1–7). The place lay in [[perea|Perea]], outside the reach of the Jerusalem authorities.",
       ]},
       { h: "Today", p: [
         "Al-Maghtas (“the place of immersion”) lies on the Jordanian bank of the river, about 5 miles (9 km) north of the Dead Sea, opposite Jericho. Excavations since the late 1990s, along the Wadi al-Kharrar that runs down to the river, have uncovered churches, baptismal pools, hermit caves and a monastery from the Byzantine period, gathered around a mound known as Elijah’s Hill, where tradition says [[elijah|Elijah]] was taken up to heaven. In 2015 UNESCO listed the site as a World Heritage Site under the name “Baptism Site ‘Bethany Beyond the Jordan’ (Al-Maghtas).”",
@@ -242,6 +248,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "The name Bethany may mean “house of the boat” or “ferry,” which would suit a river crossing, but this is only a guess.",
       "John 10:40–42 says many people came to Jesus at this place and believed, remembering John’s testimony.",
       "Both baptism sites sit by the ford traditionally linked with Joshua’s crossing into the promised land.",
+      "If Bethany beyond the Jordan was near Jericho, it was about a day’s walk from Bethany near Jerusalem, which fits John’s timing: the messenger’s journey, two days’ wait, Jesus’ journey, and Lazarus four days in the tomb (John 11:6, 17).",
     ],
     connections: [
       { id: "jordan-river", label: "The river it lay beyond" },
@@ -249,6 +256,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "bethany", label: "The other Bethany, near Jerusalem" },
       { id: "andrew", label: "First followed Jesus here" },
       { id: "lamb-of-god", label: "John’s words to Jesus here" },
+      { id: "lazarus", label: "News of his illness reached Jesus here" },
     ],
     refs: ["John 1:19–42", "John 3:26", "John 10:40–42"],
     debated: "The site is uncertain. Most scholars accept the area of Al-Maghtas and the Wadi al-Kharrar, opposite Jericho. Others take “Bethany” as a form of Batanea, the old Bashan, far to the northeast in Philip’s territory, which would bring John within a day or two of Cana and Bethsaida and suit the brisk timetable of John 1–2. Whether the reading was originally “Bethany” or “Bethabara” has also been argued, though the best manuscripts read Bethany.",
@@ -518,6 +526,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "bethany-beyond", label: "Where John was baptizing" },
       { id: "aenon", label: "Where John baptized later" },
       { id: "water-jars", label: "Another kind of Jewish washing" },
+      { id: "cup", label: "Jesus’ “baptism” of suffering" },
     ],
     refs: ["Matthew 3:1–17", "Mark 1:4–11", "Luke 3:3–22", "John 1:25–34", "John 3:22–26", "John 4:1–2", "Mark 11:29–33", "Acts 19:1–7"],
     debated: "Scholars debate where John’s practice came from: priestly purity washings, Qumran’s ritual baths, proselyte immersion, or John’s own prophetic creativity. The Gospels and Josephus also differ in emphasis: the Gospels link the baptism with forgiveness of sins, while Josephus says it did not itself remove sins.",
@@ -700,7 +709,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "“The Prophet”",
     role: "The prophet like Moses whom Israel awaited",
     aliases: [
-      { t: "the Prophet", in: ["jn 1", "jn 6:14"] },
+      { t: "the Prophet", in: ["jn 1", "jn 6:14", "jn 7:40"] },
     ],
     summary: "When the priests asked John, “Are you the Prophet?” they meant the prophet like Moses promised in Deuteronomy 18, one of several figures Jews expected at the end of the age. John said no.",
     sections: [
@@ -720,6 +729,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "In “Who Do You Say I Am?”",
         p: [
           "After the feeding of the five thousand, the people said, “Truly this is the Prophet who is to come into the world” (John 6:14). Moses had fed Israel with manna in the wilderness, and now a new Moses had fed them with bread. The next verse shows what they expected: they were about to come and “make Him king by force,” and Jesus withdrew to the mountain alone. In the Synoptic Gospels, people also told the disciples that Jesus was John the Baptist, Elijah, Jeremiah, or “one of the prophets” (Mark 8:28). At the Transfiguration the voice from the cloud said, “Listen to Him!”, echoing Moses’ words about the coming prophet (Deuteronomy 18:15).",
+        ]
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "On the last day of the Feast of Tabernacles, after Jesus’ cry, “If anyone is thirsty, let him come to Me and drink,” some said, “This is truly the Prophet,” and others, “This is the Christ” (John 7:40–41). Some interpreters think the promise of water recalled Moses, who gave Israel water from the rock. The Pharisees retorted that “no prophet comes out of Galilee” (John 7:52).",
         ]
       },
     ],
@@ -814,6 +829,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "Village wedding feasts of Jesus’ day",
     aliases: [
       { t: "wedding", in: ["jn 2", "mt 22"] },
+      { t: "wedding banquet", in: ["lk 12:36"] },
       "master of the banquet",
       { t: "bridegroom", in: ["jn 2-3", "mt 25", "mt 9:15", "mk 2:19-20", "lk 5:34-35"] },
     ],
@@ -850,6 +866,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "water-jars", label: "The water that became wine" },
       { id: "mary-mother", label: "Noticed the wine had run out" },
       { id: "john-baptist", label: "Called himself the bridegroom’s friend" },
+      { id: "banquet", label: "Feasts, guests and places of honor" },
     ],
     refs: ["John 2:1–11", "John 3:29–30", "Mark 2:18–20", "Isaiah 25:6–8", "Isaiah 62:4–5", "Matthew 22:1–14", "Matthew 25:1–13"],
   },
@@ -984,7 +1001,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "The conversation turns on the double meaning. The woman thinks of buckets and wells; Jesus speaks of a gift of God that satisfies thirst for good (John 4:10–14). Later, at the Feast of Tabernacles, he cries out, “If anyone is thirsty, let him come to Me and drink,” and John explains that he meant the Spirit (John 7:37–39).",
         ]
-      }
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "“On the last and greatest day of the feast, Jesus stood up and called out in a loud voice, ‘If anyone is thirsty, let him come to Me and drink. Whoever believes in Me, as the Scripture has said: “Streams of living water will flow from within him”’” (John 7:37–38). He said it at the Feast of [[tabernacles|Tabernacles]], when water from the Pool of [[siloam|Siloam]] was carried up in procession each day and poured out at the altar. John explains that he was speaking about the Spirit, “whom those who believed in Him were later to receive,” for the Spirit had not yet been given, because Jesus had not yet been glorified (John 7:39).",
+          "No single Old Testament verse says exactly this. Readers have pointed to the water from the rock in the wilderness (Exodus 17:6; Psalm 78:15–16), to Ezekiel’s river flowing out from under the temple (Ezekiel 47:1–12), to Zechariah’s living water going out from Jerusalem (Zechariah 14:8), and to Isaiah’s promise that God’s people will be like a spring that never fails (Isaiah 58:11).",
+        ]
+      },
     ],
     facts: [
       "Some Jewish ritual baths were fed by springs, and later rabbis ranked “living water” as the highest grade for purification.",
@@ -994,8 +1018,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "jacobs-well", label: "Where Jesus offered it" },
       { id: "samaritan-woman", label: "Asked for it" },
       { id: "water-jars", label: "Water transformed at Cana" },
+      { id: "tabernacles", label: "The feast of water-pouring" },
+      { id: "siloam", label: "Where the feast’s water was drawn" },
     ],
     refs: ["John 4:10–15", "John 7:37–39", "Jeremiah 2:13", "Zechariah 14:8", "Ezekiel 47:1–12"],
+    debated: "Whose “within” is meant in John 7:38? The Greek can be punctuated two ways. Most modern translations, including the BSB, make the believer the source: streams will flow from within whoever believes. Many scholars, following some early Latin writers, read instead, “If anyone is thirsty, let him come to Me; and let him drink who believes in Me,” so that the streams flow from Jesus himself, as water flowed from the rock in the wilderness and as blood and water later flowed from his side (John 19:34). The Greek word translated “within” is literally “belly.”",
   },
   {
     id: "messiah",
@@ -1005,9 +1032,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "God’s anointed king whom Israel awaited",
     aliases: [
       "Messiah",
-      { t: "the Christ", in: ["mt 3-4", "mk 1", "lk 3-4", "jn 1:19-51", "jn 2-4", "mt 16:16", "mt 16:20", "mk 8:29"] },
+      { t: "the Christ", in: ["mt 3-4", "mk 1", "lk 3-4", "jn 1:19-51", "jn 2-4", "mt 16:16", "mt 16:20", "mk 8:29", "jn 7:26-42", "jn 9:22", "jn 10:24", "jn 11:27"] },
       { t: "The Christ of God", in: ["lk 9:20"] },
       { t: "Christ", in: ["mk 9:41"] },
+      { t: "Son of David", in: ["mk 10:47-48", "mt 20:30-31", "lk 18:38-39"] },
     ],
     summary: "Messiah (Hebrew mashiach) and Christ (Greek christos) both mean “anointed one.” By Jesus’ day many Jews hoped for an anointed king from David’s line who would restore Israel. People wondered whether John was the Christ; John said he was not, and pointed to Jesus.",
     sections: [
@@ -1028,6 +1056,20 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "Near [[caesarea-philippi|Caesarea Philippi]] Jesus asked, “Who do you say I am?” Peter answered, “You are the Christ” (Mark 8:29); in Luke, “The Christ of God”; in Matthew, “the Christ, the Son of the living God.” It is the turning point of the Synoptic Gospels. Jesus at once ordered them to tell no one, and began to teach that the [[son-of-man|Son of Man]] must suffer and be killed. Peter took him aside and rebuked him, for a crucified Messiah was not what anyone expected, and Jesus rebuked Peter in turn: “Get behind Me, Satan! For you do not have in mind the things of God, but the things of men” (Mark 8:33).",
           "Why the command to silence? Many scholars think Jesus avoided the title in public because it was bound up with hopes of a warrior king; the crowd in John 6 had just tried to make him king by force. Only after the Transfiguration and the resurrection, Jesus implies, could its meaning be understood (Mark 9:9).",
+        ]
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "At the Feast of Tabernacles the crowds argued about whether Jesus could be the Christ, and their arguments show what people expected. Some said, “When the Christ comes, no one will know where He is from” (John 7:27), reflecting a belief that the Messiah would be hidden until he suddenly appeared; in Justin Martyr’s second-century Dialogue with Trypho the Jewish speaker says that the Christ, if he has been born, is unknown until Elijah comes to anoint him (Dialogue 8). Others asked whether the Christ would do more signs than this man. Still others objected that the Christ was to come from David’s line and from [[bethlehem|Bethlehem]], not from [[galilee|Galilee]] (John 7:41–42).",
+          "The question had consequences. The Jews “had already determined that anyone who confessed Jesus as the Christ would be put out of the [[synagogue]]” (John 9:22). At the Feast of [[dedication-feast|Dedication]] they surrounded him in [[solomons-colonnade|Solomon’s Colonnade]]: “How long will You keep us in suspense? If You are the Christ, tell us plainly” (John 10:24). He answered that he had told them, and that his works testified for him, and ended, “I and the Father are one.”",
+        ]
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "At Bethany, before Lazarus was raised, [[martha|Martha]] made the fullest confession in John’s Gospel up to that point: “I believe that You are the Christ, the Son of God, who was to come into the world” (John 11:27). John later says his whole book was written “so that you may believe that Jesus is the Christ, the Son of God” (John 20:31).",
+          "On the road out of [[jericho|Jericho]] the blind beggar [[bartimaeus|Bartimaeus]] cried out, “Jesus, Son of David, have mercy on me!” and would not be silenced (Mark 10:47–48; Matthew 20:30–31; Luke 18:38–39). “Son of David” was a title for the expected king of David’s line, and in the Gospels it is used above all by people seeking healing. Jesus did not silence him; a few days later the crowds would greet him in Jerusalem with “Hosanna to the Son of David!” (Matthew 21:9).",
         ]
       },
     ],
@@ -1054,8 +1096,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "The kingdom of heaven",
     role: "God’s reign, announced by John and Jesus",
     aliases: [
-      { t: "kingdom of heaven", in: ["mt 3-4", "mt 5-7", "mt 8:11", "mt 10:7", "mt 11:11-12", "mt 13", "mt 18"] },
-      { t: "kingdom of God", in: ["jn 3", "mk 1:15", "lk 4:43", "mt 6:33", "lk 6:20", "mt 12:28", "mk 4", "lk 7:28", "lk 8:1", "lk 8:10", "lk 9", "mk 9"] },
+      { t: "kingdom of heaven", in: ["mt 3-4", "mt 5-7", "mt 8:11", "mt 10:7", "mt 11:11-12", "mt 13", "mt 18", "mt 19-20"] },
+      { t: "kingdom of God", in: ["jn 3", "mk 1:15", "lk 4:43", "mt 6:33", "lk 6:20", "mt 12:28", "mk 4", "lk 7:28", "lk 8:1", "lk 8:10", "lk 9", "mk 9", "lk 10:9-11", "lk 11:20", "lk 13:18-20", "mt 19:24", "mk 10", "lk 13:28-29", "lk 14-19"] },
       { t: "gospel of the kingdom", in: ["mt 4:23"] },
     ],
     summary: "God’s rule breaking into the world, the central theme of Jesus’ preaching. Matthew usually says “kingdom of heaven,” following the Jewish habit of speaking reverently of God by saying “heaven”; the other Gospels say “kingdom of God.” The meaning is the same.",
@@ -1090,6 +1132,20 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "In “Who Do You Say I Am?”",
         p: [
           "Jesus promised that “some who are standing here will not taste death before they see the kingdom of God arrive with power” (Mark 9:1), and the Transfiguration follows at once, as if to give three of them a glimpse of it. When the disciples asked “Who then is the greatest in the kingdom of heaven?”, he set a child among them: “unless you change and become like little children, you will never enter the kingdom of heaven” (Matthew 18:1–3). Peter is promised the [[keys-of-kingdom|keys of the kingdom]], and the parable of the unforgiving servant shows that the kingdom’s forgiveness must be passed on (Matthew 18:23–35). To those who wanted to follow later, Jesus said, “No one who puts his hand to the plow and then looks back is fit for the kingdom of God” (Luke 9:62).",
+        ]
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "The seventy-two were sent to heal the sick and say, “The kingdom of God is near you,” and even a town that refused them was to be told, “The kingdom of God is near” (Luke 10:9–11). Answering the charge that he drove out demons by Beelzebul, Jesus said, “if I drive out demons by the finger of God, then the kingdom of God has come upon you” (Luke 11:20). “The finger of God” recalls the words of Pharaoh’s magicians when they could not match the plagues (Exodus 8:19); Matthew has “by the Spirit of God” (Matthew 12:28).",
+          "Jesus also taught the disciples to pray, “Your kingdom come” (Luke 11:2), told them to seek God’s kingdom instead of worrying about food and clothing, “for your Father is pleased to give you the kingdom” (Luke 12:31–32), and once more compared it to a [[mustard-seed|mustard seed]] and to [[leaven]] (Luke 13:18–21).",
+        ]
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "On the last journey the kingdom is the theme of many sayings. Asked by Pharisees when it would come, Jesus said, “The kingdom of God will not come with observable signs… For you see, the kingdom of God is in your midst” (Luke 17:20–21). The Greek entos hymōn can mean “within you” or “among you”; most modern translations prefer “among you” or “in your midst,” since Jesus was speaking to Pharisees and pointing to what was already happening in his work. Near Jerusalem, because people “thought the kingdom of God would appear imminently,” he told the parable of the [[mina|minas]], about a king who goes away and returns (Luke 19:11).",
+          "The kingdom belongs to little children, and “anyone who does not receive the kingdom of God like a little child will never enter it” (Mark 10:14–15). For the rich it is so hard to enter that “it is easier for a camel to pass through the [[eye-of-a-needle|eye of a needle]]” (Mark 10:25). Luke pictures it as a feast where people from east and west “will recline at the table” (Luke 13:29; see [[banquet]]), and Matthew’s parable of the workers in the vineyard shows a kingdom where “the last will be first, and the first will be last” (Matthew 20:1–16).",
         ]
       },
     ],
@@ -1179,6 +1235,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "[[levi|Levi]], also called Matthew, sat at “the tax booth” in [[capernaum|Capernaum]], where goods passing along the lake road would have paid duty to [[herod-antipas|Herod Antipas]]. Jesus said “Follow Me,” and Levi “got up, left everything, and followed Him” (Luke 5:28). For a fisherman, leaving the boats was a risk; for a tax collector, who had bought or leased his post, it was a far bigger one.",
           "Levi then gave “a great banquet” at his house, and many tax collectors and “sinners” came (Luke 5:29). To share a table was to accept someone, which is why the [[scribes]] of the Pharisees asked, “Why does He eat with tax collectors and sinners?” Jesus answered as a doctor goes to the sick, “I have not come to call the righteous, but sinners” (Mark 2:17), and Matthew adds the words of Hosea 6:6: “I desire mercy, not sacrifice” (Matthew 9:13).",
         ]
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "Luke opens his chapter of lost things with “all the tax collectors and [[sinners]]” gathering to listen to Jesus, and the Pharisees grumbling. Later Jesus told of a Pharisee and a tax collector who went up to the temple to pray: the Pharisee thanked God he was not “like this tax collector,” while the tax collector stood far off, would not lift his eyes, beat his breast and said, “God, have mercy on me, a sinner!” It was the tax collector, Jesus said, who went home justified.",
+          "The story then gives the parable a living face. At Jericho, a center of trade and revenue, Jesus singled out [[zacchaeus|Zacchaeus]], a “chief tax collector” and a rich man, and went to his house; Zacchaeus answered by promising half his goods to the poor and fourfold repayment to anyone he had cheated."
+        ]
       }
     ],
     facts: [
@@ -1191,6 +1254,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "pharisees", label: "Objected to Jesus eating with them" },
       { id: "baptism", label: "Some received John’s baptism" },
       { id: "levi", label: "Called from the tax booth" },
+      { id: "zacchaeus", label: "Chief tax collector of Jericho" },
+      { id: "sinners", label: "“Tax collectors and sinners”" },
     ],
     refs: ["Luke 3:12–13", "Mark 2:14–17", "Luke 5:27–32", "Matthew 9:9–13", "Matthew 21:31–32", "Luke 7:29–30", "Luke 19:1–10"],
   },

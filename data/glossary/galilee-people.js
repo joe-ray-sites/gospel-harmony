@@ -371,6 +371,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { t: "demon-possessed", in: ["mt 4:24", "mt 8:16", "mk 1:32"] },
       { t: "demon-possessed man", in: ["mt 9:32", "mt 12:22"] },
       { t: "evil spirits", in: ["lk 7:21", "lk 8:2"] },
+      { t: "demon", in: ["jn 7:20", "jn 8:48-52", "jn 10:21", "lk 11:14"] },
+      { t: "demons", in: ["lk 10:17", "lk 11:15-20"] },
+      { t: "demon-possessed", in: ["jn 10:20"] },
+      { t: "spirits", in: ["lk 10:20", "lk 11:26"] },
+      { t: "unclean spirit", in: ["lk 11:24"] },
+      { t: "spirit", in: ["lk 13:11"] },
     ],
     summary: "Evil spiritual beings that the Gospels describe as taking hold of people and harming them. In Galilee their first act is to recognize Jesus – “I know who You are, the Holy One of God!” – and His first public miracle in Mark is to silence one and drive it out with a word.",
     sections: [
@@ -402,6 +408,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         ],
       },
       {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "The [[the-seventy-two|seventy-two]] came back from their mission amazed: “Lord, even the demons submit to us in Your name.” Jesus saw in it the fall of [[satan|Satan]] from heaven, but told them to rejoice instead that their names were written in heaven. Later, when He drove out a demon that had left a man mute, some said He did it by Beelzebul. Jesus answered that a kingdom divided cannot stand, and that if He drove out demons “by the finger of God,” the kingdom of God had come. He added a warning about an unclean spirit that leaves a man, finds no rest, and returns with “seven other spirits more wicked than itself” to a house swept clean but left empty.",
+          "In Jerusalem the word became an insult. “You have a demon,” the crowd said when Jesus spoke of plots to kill Him, and His opponents said it again in the argument over Abraham and after the good shepherd discourse: “He is demon-possessed and insane.” Others answered with the healing of the [[man-born-blind|man born blind]]: “Can a demon open the eyes of the blind?” And in a synagogue Jesus freed a [[bent-woman|woman]] who had been “disabled by a spirit” for eighteen years – an illness Luke traces to Satan’s binding, though he does not call her possessed.",
+        ],
+      },
+      {
         h: "Why He silenced them",
         p: [
           "The demons speak the truth about Jesus, yet He will not accept their witness. The Gospels give the reason simply: “because they knew who He was.” Jesus does not let His identity be announced by His enemies or on their terms. In 1901 the scholar William Wrede called the many commands to silence in Mark the “messianic secret,” and the theme has been debated ever since.",
@@ -424,8 +437,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "syrophoenician-woman", label: "A demon held her daughter" },
       { id: "demon-boy-father", label: "A spirit tormented his son" },
       { id: "john-apostle", label: "Tried to stop an outsider casting out demons in Jesus’ name" },
+      { id: "the-seventy-two", label: "The demons submitted to them" },
+      { id: "bent-woman", label: "Bound by a spirit of weakness for eighteen years" },
     ],
-    refs: ["Mark 1:21–28", "Luke 4:31–37", "Mark 1:32–34", "Luke 4:40–41", "Mark 3:11–15", "Matthew 8:16", "Mark 3:22–27", "Mark 5:1–20", "Matthew 12:22–45", "Mark 6:7–13", "Luke 8:2", "Mark 7:24–30", "Mark 9:14–29", "Mark 9:38–40"],
+    refs: ["Mark 1:21–28", "Luke 4:31–37", "Mark 1:32–34", "Luke 4:40–41", "Mark 3:11–15", "Matthew 8:16", "Mark 3:22–27", "Mark 5:1–20", "Matthew 12:22–45", "Mark 6:7–13", "Luke 8:2", "Mark 7:24–30", "Mark 9:14–29", "Mark 9:38–40", "Luke 10:17–20", "Luke 11:14–26", "John 7:20", "John 8:48–52", "John 10:19–21", "Luke 13:10–17"],
     debated: "Modern readers differ over how to understand possession. Some take the Gospel accounts as describing real spiritual beings; others read them as ancient descriptions of illnesses such as epilepsy or mental disorders, explained in the terms of the day; many hold that the two need not exclude each other. Historians of every view agree that Jesus was widely known in His own lifetime as an exorcist – even His opponents did not deny that He cast out demons, only by whose power (Mark 3:22).",
   },
   {
@@ -686,6 +701,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "John’s name for the Jerusalem authorities who opposed Jesus",
     aliases: [
       { t: "the Jews", in: ["jn 1:19", "jn 2:18-20", "jn 5:10-18", "jn 6:41", "jn 6:52", "jn 7:1"] },
+      { t: "the Jews", in: ["jn 7:11-35", "jn 8", "jn 9", "jn 10:19-33"] },
+      { t: "the Jews", in: ["jn 11"] },
     ],
     summary: "John’s Gospel uses “the Jews” about seventy times. Sometimes it means the Jewish people in general, but often, as at Bethesda, it means the religious authorities in Jerusalem who challenged Jesus – even though Jesus, His disciples and the crowds were all Jews too.",
     sections: [
@@ -707,6 +724,21 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "In John 6 “the Jews” are not Jerusalem officials but the Galilean crowd in the [[synagogue]] at [[capernaum]], people who had eaten the loaves the day before. When Jesus said, “I am the bread that came down from heaven,” they “began to grumble” – the word the Greek Old Testament uses for Israel grumbling in the wilderness about [[manna]] (Exodus 16:2–8) – and asked how the son of Joseph could say such a thing. When He spoke of eating His flesh, they argued among themselves. In John 7:1 the sense shifts back: Jesus stayed in Galilee because “the Jews” in Judea were trying to kill Him.",
         ],
       },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "No part of John uses the phrase more. At the Feast of [[tabernacles|Tabernacles]] “the Jews” are looking for Jesus, and the crowds – Jews themselves, many of them pilgrims – will not speak openly about Him “for fear of the Jews.” Yet “the Jews” are also those who marvel at His learning, and those who puzzle over where He means to go, “where the Jews are dispersed among the Greeks” – there plainly the Jewish people at large.",
+          "In John 8 Jesus speaks to “the Jews who had believed Him,” and the conversation turns into the bitterest in the Gospel. They claim [[abraham|Abraham]] as their father; Jesus says that if they were Abraham’s children they would not try to kill Him, and that their father is the devil. They answer that He is a Samaritan with a demon. When He says, “before Abraham was born, I am,” they pick up stones. In John 9 the authorities who question the [[man-born-blind|man born blind]] are first “the Pharisees” and then “the Jews,” and his parents, Jews themselves, fear “the Jews” who had agreed to expel anyone who confessed Jesus. In John 10 “the Jews” are divided over His words; at the Feast of Dedication they surround Him in Solomon’s Colonnade – “If You are the Christ, tell us plainly” – and again take up stones, “for blasphemy.”",
+          "Across these chapters the word moves between the people, the crowd at the feast, believers who fall away, and the leaders who want Jesus dead. That range is the best guide to reading it: in John the phrase is usually a description of a role in the story, not a verdict on a nation.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "John 11 shows the full range of the word in a single chapter. When Jesus proposes going back to Judea, the disciples object that “the Jews” just tried to stone Him – here the hostile authorities of Jerusalem. But “many of the Jews” who come out to Bethany are friends and neighbors of [[martha|Martha]] and [[mary-bethany|Mary]], come to console them; they weep with Mary, and say of Jesus’ tears, “See how He loved him!”",
+          "The raising divides them. Many believe in Him; some go and report to the [[pharisees|Pharisees]], and the council meets. John ends the episode with Jesus no longer moving “publicly among the Jews” but withdrawing to [[ephraim|Ephraim]]. The same group contains mourners, believers and informers – a reminder that John’s phrase rarely means the Jewish people as a whole.",
+        ],
+      },
     ],
     facts: [
       "John three times speaks of people being put out of the synagogue for confessing Jesus (John 9:22, 12:42, 16:2), a situation many scholars think reflects the experience of John’s own community late in the first century.",
@@ -718,8 +750,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "chief-priests", label: "The Jerusalem leaders behind the opposition" },
       { id: "moses", label: "Jesus said Moses would be their accuser" },
       { id: "sabbath", label: "The ground of their first charge" },
+      { id: "abraham", label: "Their claim to be his children, disputed in John 8" },
+      { id: "man-born-blind", label: "His parents feared them" },
+      { id: "samaritans", label: "They called Jesus a Samaritan" },
     ],
-    refs: ["John 5:10–18", "John 1:19", "John 2:18–20", "John 9:18–22", "John 4:22", "John 6:41–52", "John 7:1", "Exodus 16:2–8"],
+    refs: ["John 5:10–18", "John 1:19", "John 2:18–20", "John 7:11–15", "John 8:31–59", "John 9:18–22", "John 10:19–33", "John 4:22", "John 6:41–52", "John 7:1", "Exodus 16:2–8"],
     debated: "Scholars debate whether John’s usage reflects Jesus’ own conflicts, the later split between church and synagogue, or both, and how best to translate the term. All agree that the phrase has been tragically misused to justify hostility to Jews, and that John’s Gospel also has Jesus say plainly, “salvation is from the Jews” (John 4:22).",
   },
 ]);

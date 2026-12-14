@@ -565,7 +565,7 @@
           <p class="lede">Who were these people, what were these places, and why did these details matter in AD 30?
           Throughout the story, <span class="term demo">underlined words</span> open a deep dive. Here is all of it in one place.</p>
           <nav class="g-jump">
-            ${jump("passion", [["night", "The longest night"], ["power", "Who held power"], ["city", "Jerusalem"], ["region", "The land"], ["index", "Index"]])}
+            ${jump("passion", [["night", "The longest night"], ["power", "Who held power"], ["city", "Jerusalem"], ["index", "Index"]])}
           </nav>
         </section>
 
@@ -591,15 +591,6 @@
           <p class="g-intro">A walled city of perhaps 40,000 people, swelling several times over at Passover. The temple platform dominated the east; Herod’s palace guarded the west; the Mount of Olives rose across the Kidron Valley, with Bethany beyond.</p>
           <div class="g-map wide">${A.svg("city", { journeys: ["entry", "passion"], full: true, px: fit(900), label: "Map of first-century Jerusalem and the Mount of Olives" })}</div>
           ${stepsListHTML("entry")}
-        </section>
-
-        <section class="g-block" id="g-region">
-          <h2>The land</h2>
-          <p class="g-intro">After the resurrection the story widens: two disciples walk to Emmaus, and the disciples return north to Galilee, where it all began.</p>
-          <div class="g-route region">
-            <div class="g-map">${A.svg("region", { journeys: ["after"], points: ["jerusalem", "sea-of-tiberias", "caesarea", "emmaus", "nazareth"], px: fit(560), label: "Map of Judea, Samaria and Galilee" })}</div>
-            ${stepsListHTML("after")}
-          </div>
         </section>
 
         <section class="g-block" id="g-index">
@@ -640,10 +631,10 @@
       power: "Galilee was not ruled by Rome directly but by Herod Antipas, one of Herod the Great’s sons. Daily religious life centered on the synagogue, where the Pharisees and scribes were respected teachers. As Jesus’ fame spreads, observers come from Jerusalem — and by the end of this story, the Pharisees and Herod’s supporters are plotting together.",
     };
     GUIDES.risen = {
-      lede: "Who was Thomas, and who was the disciple Jesus loved? Why did the disciples go back to fishing, and why does Jesus ask Peter three times, “Do you love Me?” Where did the Ascension take place?",
+      lede: "Who were the women at the tomb, and where was Emmaus? Who was Thomas, and who was the disciple Jesus loved? Why did the disciples go back to fishing, and why does Jesus ask Peter three times, “Do you love Me?” Where did the Ascension take place?",
       journeys: {
-        intro: "The appearances move between Jerusalem and Galilee. Jesus told the disciples to meet Him in Galilee (Matthew 28:7, 10), and John and Matthew describe appearances there; Luke stays in and around Jerusalem, ending at Bethany on the Mount of Olives. The routes are approximate. Select a place to read more.",
-        map: "region", journeys: ["risen"], points: ["jerusalem", "sea-of-tiberias", "bethany-r", "capernaum", "tiberias"], pad: 1.25, steps: "risen",
+        intro: "The appearances move between Jerusalem and Galilee. On Easter Sunday two disciples walk out to Emmaus, about seven miles away (Luke 24:13), and hurry back the same night. Jesus told the disciples to meet Him in Galilee (Matthew 28:7, 10), and John and Matthew describe appearances there; Luke stays in and around Jerusalem, ending at Bethany on the Mount of Olives. The routes are approximate. Select a place to read more.",
+        map: "region", journeys: ["risen"], points: ["jerusalem", "emmaus", "sea-of-tiberias", "bethany-r", "capernaum", "tiberias"], pad: 1.25, steps: "risen",
         label: "Map of the appearances after the resurrection",
       },
     };

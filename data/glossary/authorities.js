@@ -26,6 +26,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "What kind of man he was", p: [
         "Josephus and Philo paint a hard, provocative ruler. He brought army standards bearing the emperor’s image into Jerusalem, backing down only when protesters bared their necks rather than accept them; he used temple funds to build an aqueduct and had the protesting crowds beaten. Philo, no neutral witness, calls him inflexible and cruel. Luke 13:1 mentions Galileans whose blood Pilate mixed with their sacrifices.",
         "The Gospels show a cautious, cynical official more than a monster, but all agree he chose expediency over justice. His fall came around AD 36, after his troops attacked a crowd of Samaritans gathering at Mount Gerizim. Vitellius, the Roman legate of Syria, sent him to Rome to answer to Tiberius, who died before he arrived; about the same time Vitellius removed Caiaphas. Pilate then vanishes from reliable history."
+      ] },
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "Some people in the crowd told Jesus “about the Galileans whose blood Pilate had mixed with their sacrifices” – pilgrims, it seems, cut down in the temple courts while their animals were being offered. No other source records the incident, but it fits what Josephus tells of Pilate’s readiness to send in troops against crowds. Since ordinary Israelites slaughtered their own lambs only at Passover, many think it happened at that feast.",
+        "Jesus did not comment on Pilate at all. He turned the news back on His hearers: those Galileans were no worse sinners than others, nor were the eighteen killed when the tower of Siloam fell; “unless you repent, you too will all perish.” Pilate’s brutality was a fact of life in Judea, and within months it would fall on Jesus Himself."
       ] }
     ],
     facts: [
@@ -50,7 +54,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "inscription", label: "The notice he wrote for the cross" },
       { id: "samaritans", label: "His attack on them at Mount Gerizim led to his recall" }
     ],
-    refs: ["Luke 3:1", "Matthew 27:1–26", "Mark 15:1–15", "Luke 23:1–25", "John 18:28–19:22", "Mark 15:42–45", "Luke 13:1"],
+    refs: ["Luke 3:1", "Matthew 27:1–26", "Mark 15:1–15", "Luke 23:1–25", "John 18:28–19:22", "Mark 15:42–45", "Luke 13:1–5"],
     debated: "Some historians tie Pilate’s career to Sejanus, Tiberius’s powerful minister executed in AD 31, and read the threat “no friend of Caesar” against that background; others think the evidence for the link is too thin."
   },
   {
@@ -94,6 +98,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ] },
       { h: "In the Passion story", p: [
         "Caesar comes up at two decisive moments. In the [[temple]] courts, [[pharisees]] and [[herodians]] asked whether paying taxes to Caesar was lawful; Jesus asked for a [[denarius]] and answered, “Give to Caesar what is Caesar’s, and to God what is God’s.” At the trial the priests turned Caesar into a weapon: releasing a would-be king meant being “no friend of Caesar,” and at last they declared, “We have no king but Caesar.”"
+      ] },
+      { h: "In “The Road to Jerusalem”", p: [
+        "Caesar is never named in this story, but Rome is felt throughout. The council in Jerusalem feared that if Jesus’ following grew, “the Romans will come and take away both our place and our nation” (John 11:48) – a fear borne out forty years later. At Jericho the chief tax collector [[zacchaeus|Zacchaeus]] had grown rich gathering revenue in a Judea governed by Caesar’s prefects. And Jesus’ parable of the [[mina|minas]] begins with a nobleman who goes to a distant country to receive a kingdom – the journey every Herodian prince had to make to Rome, to have his rule confirmed by Caesar."
       ] }
     ],
     facts: [
@@ -109,7 +116,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "denarius", label: "The coin bearing his image" },
       { id: "augustus", label: "His stepfather and predecessor, emperor at Jesus’ birth" },
       { id: "philip-tetrarch", label: "Client ruler who put his portrait on coins" },
-      { id: "john-baptist", label: "Luke dates John’s call to his fifteenth year" }
+      { id: "john-baptist", label: "Luke dates John’s call to his fifteenth year" },
+      { id: "zacchaeus", label: "Collected revenue at Jericho under his prefects" }
     ],
     refs: ["Matthew 22:15–22", "Mark 12:13–17", "Luke 20:20–26", "Luke 23:2", "John 19:12–15", "Luke 3:1"]
   },
@@ -119,7 +127,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Herod Antipas",
     role: "Ruler of Galilee and Perea, 4 BC–AD 39",
-    aliases: ["Herod the tetrarch", { t: "Herod", in: ["lk 3", "lk 23", "mt 14", "mk 6:14-22", "lk 8:3", "lk 9:7-9", "mk 8:15"] }, { t: "King Herod", in: ["mk 6:14"] }],
+    aliases: ["Herod the tetrarch", { t: "Herod", in: ["lk 3", "lk 23", "mt 14", "mk 6:14-22", "lk 8:3", "lk 9:7-9", "mk 8:15"] }, { t: "King Herod", in: ["mk 6:14"] }, { t: "Herod", in: ["lk 13:31"] }, { t: "that fox", in: ["lk 13:32"] }],
     summary: "A son of Herod the Great who ruled Galilee, Jesus’ home region, under Rome, and who had executed John the Baptist. Pilate sent Jesus to him; Herod mocked Jesus and sent him back, and that day he and Pilate became friends.",
     sections: [
       { h: "Who he was", p: [
@@ -149,6 +157,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ] },
       { h: "What became of him", p: [
         "His fortunes soon collapsed. In AD 36 Aretas IV, avenging his daughter, crushed Antipas’s army; Josephus says many Jews saw the defeat as God’s punishment for killing John. In AD 39 his nephew Agrippa I accused him before the emperor Caligula, and Antipas was banished to Gaul. Herodias, offered the chance to keep her property, chose to go into exile with him."
+      ] },
+      { h: "In “The Road to Jerusalem”", p: [
+        "Jesus’ last journey took Him through [[perea|Perea]], east of the Jordan, which was Antipas’ territory as much as Galilee was. There “some Pharisees” came to warn Him: “Leave this place and get away, because Herod wants to kill You.” Whether they were friendly, or were Herod’s messengers trying to frighten Him off, Luke does not say. Jesus’ answer was contemptuous and calm: “Go tell that fox, ‘Look, I will keep driving out demons and healing people today and tomorrow, and on the third day I will reach My goal.’” In Jewish speech the fox stood for a cunning, destructive, small-time creature rather than a lion; Jesus would not be hurried by him, because His death was appointed for Jerusalem, not Perea: “it is not admissible for a prophet to perish outside of Jerusalem.”",
+        "Antipas had already killed one prophet who preached in Perea, and Josephus says he feared [[john-baptist|John]]’s hold on the crowds. A second popular teacher drawing crowds in the same region would have worried him for the same reasons. The two would meet only once, in Jerusalem, on the day Jesus died."
       ] }
     ],
     facts: [
@@ -243,6 +255,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ] },
       { h: "What kind of man he was", p: [
         "He comes across as a skilled, pragmatic survivor who put the stability of nation and temple first and regarded Jesus as an acceptable sacrifice to it. He appears again in Acts, sitting with Annas when Peter and John were tried. In 1990 workers in Jerusalem’s Peace Forest uncovered a family tomb with an ornate ossuary (bone box) inscribed “Joseph son of Caiaphas,” holding the bones of a man of about sixty."
+      ] },
+      { h: "In “The Road to Jerusalem”", p: [
+        "When news of the raising of [[lazarus|Lazarus]] reached Jerusalem, the [[chief-priests|chief priests]] and [[pharisees|Pharisees]] convened the [[sanhedrin|Sanhedrin]] in alarm: “This man is performing many signs. If we let Him go on like this, everyone will believe in Him, and then the Romans will come and take away both our place and our nation.” Caiaphas cut through the debate with contempt – “You know nothing at all!” – and a proposal: “it is better for you that one man die for the people than that the whole nation perish.”",
+        "John comments that Caiaphas “did not say this on his own”: as high priest “that year,” he unknowingly prophesied that Jesus would die for the nation, and not for the nation only but to gather the scattered children of God into one. The political logic of a ruler and the purpose of God are, for John, the same sentence read two ways. From that day the council planned Jesus’ death, and Jesus withdrew to [[ephraim|Ephraim]]."
       ] }
     ],
     facts: [
@@ -316,6 +332,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ] },
       { h: "How they worked with others", p: [
         "They partnered with whoever served their purpose: the elders and scribes in the [[sanhedrin]]; the [[pharisees]], usually their rivals, in John’s account of the plot; Judas as an insider; and Pilate, the only one who could crucify. Mark notes that Pilate saw through them, knowing they acted out of envy, yet they outmaneuvered him by turning the crowd and invoking loyalty to Caesar."
+      ] },
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "At the Feast of Tabernacles, when the crowd began to whisper that Jesus might be the Christ, the chief priests and the [[pharisees|Pharisees]] acted together and sent the [[temple-police|temple police]] to arrest Him. It is the first time John shows the two groups combining. The officers came back without Him, and the leaders’ reply shows their contempt for those below them: none of the rulers had believed, only “this crowd that does not know the law.” When [[nicodemus|Nicodemus]], one of their own, asked for a fair hearing, they mocked him as a Galilean."
+      ] },
+      { h: "In “The Road to Jerusalem”", p: [
+        "In John 11 the chief priests join the [[pharisees|Pharisees]] to convene the council after Lazarus is raised, fearing that Jesus’ following will bring Roman reprisals on “our place” – the temple they controlled – “and our nation.” On the road up from Jericho, Jesus names them for the third time as those who will condemn Him: “the Son of Man will be delivered over to the chief priests and scribes. They will condemn Him to death and will deliver Him over to the Gentiles.”"
       ] }
     ],
     facts: [
@@ -336,9 +358,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "pilate", label: "Pressed him to crucify Jesus" },
       { id: "barabbas", label: "Urged the crowd to ask for him" },
       { id: "roman-soldiers", label: "Bribed the tomb guards (Matthew 28)" },
-      { id: "lazarus", label: "Plotted to kill him too" }
+      { id: "lazarus", label: "Plotted to kill him too" },
+      { id: "temple-police", label: "The temple guard under their command" }
     ],
-    refs: ["Mark 11:18", "Mark 14:1–2", "Matthew 26:14–16", "Mark 15:1–15", "John 19:15", "Matthew 27:62–66", "Matthew 28:11–15", "John 12:10"]
+    refs: ["Mark 11:18", "Mark 14:1–2", "John 7:32–49", "Matthew 26:14–16", "Mark 15:1–15", "John 19:15", "Matthew 27:62–66", "Matthew 28:11–15", "John 12:10"]
   },
   {
     id: "sanhedrin",
@@ -350,7 +373,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "Sanhedrin",
       { t: "council", in: ["lk 22:66", "lk 23:1"] },
       { t: "Council", in: ["mk 15:43", "lk 23:50"] },
-      { t: "rulers", in: ["lk 23:13", "lk 23:35", "lk 24:20"] }
+      { t: "rulers", in: ["lk 23:13", "lk 23:35", "lk 24:20"] },
+      { t: "rulers", in: ["jn 7:26", "jn 7:48"] }
     ],
     summary: "The governing council of Jewish leaders in Jerusalem, made up of chief priests, elders, and scribes and led by the high priest. It examined Jesus, judged him deserving of death, and handed him over to Pilate.",
     sections: [
@@ -364,6 +388,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ] },
       { h: "How it worked", p: [
         "The council held rivals together. Priestly Sadducees held most of the power, while the Pharisees, fewer in number, carried more weight with ordinary people. Joseph and Nicodemus show it was not of one mind about Jesus. Later it tried Peter and John, heard the Pharisee Gamaliel urge caution, condemned Stephen, and examined Paul (Acts 4–7; 22–23). It ceased to exist when Jerusalem fell in AD 70."
+      ] },
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "At the Feast of Tabernacles the people of Jerusalem wondered aloud why Jesus was teaching openly: “Have the rulers truly recognized that this is the Christ?” The rulers had not. The [[chief-priests|chief priests]] and [[pharisees|Pharisees]] – John’s shorthand for the council’s leading men – sent the [[temple-police|temple police]] to arrest Him, and when the officers came back empty-handed the leaders met them with scorn: “Have any of the rulers or Pharisees believed in Him?” At that very moment one ruler, [[nicodemus|Nicodemus]], spoke up to say that the Law did not condemn a man without hearing him first, and was silenced with a sneer about Galilee.",
+        "By the time Jesus healed the [[man-born-blind|man born blind]], the authorities had “already determined” that anyone who confessed Jesus as the Christ would be put out of the synagogue (John 9:22). John does not say whether this was a formal ruling of the council, but it shows the leaders closing ranks months before the final decision."
+      ] },
+      { h: "In “The Road to Jerusalem”", p: [
+        "This is the meeting at which the council turned against Jesus for good. After [[lazarus|Lazarus]] was raised, some who had seen it reported to the Pharisees, and “the chief priests and Pharisees convened the Sanhedrin.” Their fear was practical: a popular wonder-worker could set off a messianic movement, and Rome would answer by taking away “our place and our nation.” [[caiaphas|Caiaphas]], presiding as high priest, proposed the solution, and “from that day on they plotted to kill Him.” John adds that they gave orders for anyone who knew where Jesus was to report it, so that they might arrest Him (John 11:57)."
       ] }
     ],
     facts: [
@@ -381,9 +412,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "pharisees", label: "An influential minority within it" },
       { id: "joseph-arimathea", label: "Member who did not consent to its verdict" },
       { id: "nicodemus", label: "Member who urged a fair hearing" },
-      { id: "pilate", label: "Governor whose death sentence it sought" }
+      { id: "pilate", label: "Governor whose death sentence it sought" },
+      { id: "temple-police", label: "The officers who carried out its arrests" }
     ],
-    refs: ["John 11:47–53", "Matthew 26:57–68", "Mark 14:55–64", "Mark 15:1", "Luke 22:66–23:2", "Luke 23:50–51", "Acts 5:21–40"],
+    refs: ["John 7:25–52", "John 9:22", "John 11:47–53", "Matthew 26:57–68", "Mark 14:55–64", "Mark 15:1", "Luke 22:66–23:2", "Luke 23:50–51", "Acts 5:21–40"],
     debated: "Scholars disagree whether the Sanhedrin was a fixed, formal body or a council the high priest convened as needed, and whether Jesus’ night hearing was a full trial or a preliminary inquiry."
   },
   {
@@ -441,6 +473,19 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Scribes appear at every turn of this story. One came to Jesus saying, “Teacher, I will follow You wherever You go,” and was told that the Son of Man had nowhere to lay His head. Scribes from Jerusalem came with the [[pharisees|Pharisees]] to dispute about washing hands. Coming down from the mountain, the disciples asked why the scribes said that [[elijah|Elijah]] must come first, and Jesus answered that he had already come. Below, scribes were arguing with the disciples who had failed to heal a [[demon-boy-father|boy with a spirit]]. And Jesus named them, with the [[elders]] and [[chief-priests|chief priests]], among those who would reject the Son of Man and have Him killed.",
         ],
       },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "In John’s Gospel scribes appear only once, when they and the [[pharisees|Pharisees]] bring Jesus a [[woman-caught-adultery|woman caught in adultery]] and ask whether Moses’ command to stone her should be kept – a legal test case of the kind scribes argued over, set as a trap. In Luke an [[expert-in-law|expert in the law]] tests Jesus about eternal life and hears the parable of the Good Samaritan.",
+          "Then at a Pharisee’s table, after Jesus had pronounced woes on the Pharisees, one of the “experts in the law” protested, “Teacher, when You say these things, You insult us as well.” Jesus answered with three woes of their own: they loaded people with burdens they would not lift a finger to ease; they built tombs for the prophets their fathers had killed, and so would answer for all that blood, from [[abel-and-zechariah|Abel to Zechariah]]; and they had taken away “the key to knowledge,” neither entering themselves nor letting others in. From then on, Luke says, the scribes and Pharisees opposed Him bitterly and questioned Him closely, “waiting to catch Him in something He might say.”",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "At the Sabbath dinner in a Pharisee’s house, Jesus asked “the experts in the law and the Pharisees” whether it was lawful to heal on the Sabbath, and they would not answer. Scribes joined the Pharisees in grumbling that He welcomed sinners (Luke 15:2). And on the road up to Jerusalem Jesus foretold that the Son of Man would be handed over “to the chief priests and scribes,” who would condemn Him to death.",
+        ],
+      },
     ],
     facts: [
       "Six of the woes in Matthew 23 are addressed to “scribes and Pharisees, you hypocrites.”"
@@ -455,9 +500,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "levi", label: "Objected to Jesus eating at his house" },
       { id: "satan", label: "Said Jesus drove out demons by Beelzebul" },
       { id: "jesus-brothers", label: "Jesus’ family came for Him while the scribes accused Him" },
-      { id: "jonah", label: "Asked for a sign and were given his" }
+      { id: "jonah", label: "Asked for a sign and were given his" },
+      { id: "expert-in-law", label: "One of them asked, “Who is my neighbor?”" },
+      { id: "woman-caught-adultery", label: "Brought her to Jesus as a test" },
+      { id: "abel-and-zechariah", label: "Jesus charged them with the blood of all the prophets" }
     ],
-    refs: ["Mark 12:28–34", "Mark 12:38–40", "Matthew 23:1–36", "Mark 14:1", "Mark 15:31", "Mark 1:22", "Mark 2:6–7", "Mark 2:16", "Luke 5:17–21", "Luke 6:7", "Mark 3:22–30", "Matthew 12:38–42", "Luke 7:30", "Matthew 13:52", "Matthew 8:19–20", "Mark 7:1–13", "Mark 9:11–14", "Mark 8:31"]
+    refs: ["Mark 12:28–34", "Mark 12:38–40", "Matthew 23:1–36", "Mark 14:1", "Mark 15:31", "Mark 1:22", "Mark 2:6–7", "Mark 2:16", "Luke 5:17–21", "Luke 6:7", "Mark 3:22–30", "Matthew 12:38–42", "Luke 7:30", "Matthew 13:52", "Matthew 8:19–20", "Mark 7:1–13", "Mark 9:11–14", "Mark 8:31", "John 8:3–9", "Luke 10:25–37", "Luke 11:45–54"]
   },
   {
     id: "pharisees",
@@ -498,6 +546,21 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Later the Pharisees, joined in Matthew by the [[sadducees|Sadducees]], demanded a sign from heaven, and were told they would get none but “the sign of [[jonah|Jonah]].” Jesus then warned the disciples against “the leaven of the Pharisees” – their teaching, Matthew explains, which like yeast works its way through the whole loaf.",
         ],
       },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "In Jerusalem at the Feast of Tabernacles the Pharisees take the lead against Jesus. Hearing the crowd whisper that He might be the Christ, they and the [[chief-priests|chief priests]] sent the [[temple-police|temple police]] to arrest Him, and when the officers came back saying “Never has anyone spoken like this man!” they answered, “Have you also been deceived?” Their own [[nicodemus|Nicodemus]] was silenced for asking that Jesus be heard. With the [[scribes]] they brought Him the [[woman-caught-adultery|woman caught in adultery]] as a test, and they challenged His claim to be the light of the world: “Your testimony is not valid.”",
+          "Yet they were not of one mind. When Jesus healed the [[man-born-blind|man born blind]] on a Sabbath, some said, “This man is not from God, for He does not keep the Sabbath,” while others asked, “How can a sinful man perform such signs?” The majority prevailed, and they threw the man out. Some who were with Jesus then asked, “Are we blind too?”",
+          "Luke shows a different side. A Pharisee invited Jesus to dine and was surprised that He did not wash first. Jesus answered with woes: they cleaned the outside of the cup but not the inside; they tithed mint and rue but neglected justice and the love of God; they loved the best seats and public greetings; they were like unmarked graves that made people unclean without their knowing. Afterward He warned His disciples, “Beware of the leaven of the Pharisees, which is hypocrisy.” Luke’s Pharisees still invite Jesus to their tables; the arguments happen over dinner.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "Pharisees appear in this story in nearly every role they play in the Gospels. Some warned Jesus that [[herod-antipas|Herod]] wanted to kill Him. A leading Pharisee invited Him to a Sabbath dinner, where the guests watched Him closely and He healed a [[man-with-dropsy|man with dropsy]]. Pharisees and [[scribes]] grumbled that He welcomed [[sinners]] and ate with them, and He answered with the parables of the lost sheep, the lost coin and the [[prodigal-son|prodigal son]], whose older brother speaks their part. Luke calls them “lovers of money” who scoffed at His teaching on wealth, and the parable of the rich man and [[lazarus-beggar|Lazarus]] followed. They asked when the kingdom of God would come, and in Mark and Matthew they tested Him on divorce.",
+          "In John 11 the Pharisees, told of Lazarus’ raising, joined the [[chief-priests|chief priests]] to convene the [[sanhedrin|Sanhedrin]]. And in the parable of the Pharisee and the tax collector, Jesus drew a Pharisee who was everything a Pharisee hoped to be – he fasted twice a week, tithed everything, and kept clear of swindlers and adulterers – and who thanked God that he was not like other men. It was the tax collector who beat his breast and asked for mercy who went home justified.",
+        ],
+      },
     ],
     facts: [
       "On the resurrection Jesus sided with the Pharisees against the Sadducees.",
@@ -522,8 +585,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "two-blind-men", label: "Called the next healing the work of the prince of demons" },
       { id: "isaiah", label: "Jesus applied his words about lip service to them" },
       { id: "syrophoenician-woman", label: "Jesus met her just after their dispute about clean and unclean" },
+      { id: "temple-police", label: "Sent them to arrest Jesus at the feast" },
+      { id: "man-born-blind", label: "Questioned him, divided over his healing, and threw him out" },
+      { id: "woman-caught-adultery", label: "Brought her to Jesus with the scribes" },
     ],
-    refs: ["Matthew 3:7–10", "John 1:24–25", "John 3:1–2", "John 4:1–3", "Matthew 22:15–22", "Matthew 22:34–46", "Matthew 23:1–36", "John 11:47–57", "John 12:42", "Matthew 27:62–66", "Mark 2:16", "Mark 2:18", "Mark 2:23–28", "Mark 3:1–6", "Luke 5:17", "Matthew 9:34", "Matthew 12:22–42", "Luke 7:30", "Luke 7:36–50", "Mark 7:1–23", "Matthew 15:1–20", "Matthew 16:1–12", "Mark 8:11–15"],
+    refs: ["Matthew 3:7–10", "John 1:24–25", "John 3:1–2", "John 4:1–3", "Matthew 22:15–22", "Matthew 22:34–46", "Matthew 23:1–36", "John 11:47–57", "John 12:42", "Matthew 27:62–66", "Mark 2:16", "Mark 2:18", "Mark 2:23–28", "Mark 3:1–6", "Luke 5:17", "Matthew 9:34", "Matthew 12:22–42", "Luke 7:30", "Luke 7:36–50", "Mark 7:1–23", "Matthew 15:1–20", "Matthew 16:1–12", "Mark 8:11–15", "John 7:32–52", "John 8:3–13", "John 9:13–41", "Luke 11:37–44", "Luke 12:1"],
     debated: "Scholars debate how far the Gospels’ harsh portrait reflects Jesus’ own conflicts and how far it reflects later tension between church and synagogue after AD 70."
   },
   {
@@ -862,6 +928,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Jesus pressed on: birth “of water and the Spirit,” the Spirit like the wind (one Greek word, pneuma, means both), and the Son of Man lifted up like the [[bronze-serpent|bronze snake]] of [[moses|Moses]]. “You are Israel’s teacher,” He said, “and you do not understand these things?” Nicodemus’s last words in the scene are a question – “How can this be?” – and he simply fades from view as the chapter turns to “For God so loved the world.”",
         "John sets him beside the [[samaritan-woman|Samaritan woman]] of the next chapter: a respected Jewish teacher who comes by night and leaves puzzled, and an outsider who meets Jesus at noon and runs to tell her town."
       ] },
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "At the Feast of Tabernacles the [[temple-police|temple police]] came back without Jesus, and the Pharisees asked scornfully, “Have any of the rulers or Pharisees believed in Him?” John answers the question at once: “Nicodemus, who had gone to Jesus earlier and who himself was one of them,” spoke up. He did not defend Jesus’ claims; he appealed to procedure: “Does our law convict a man without first hearing from him to determine what he has done?” The Law did require judges to hear a case fairly (Deuteronomy 1:16–17).",
+        "His colleagues did not answer the point. “Aren’t you also from Galilee?” they replied. “Look into it, and you will see that no prophet comes out of Galilee.” For a Jerusalem ruler and teacher of Israel, to be called a Galilean was a taunt. Nicodemus had stepped out of the dark a little way, and paid for it with ridicule; John does not say that he answered."
+      ] },
       { h: "In the Passion story", p: [
         "Earlier, when the [[chief-priests]] and [[pharisees]] were angry that their officers had not arrested Jesus, Nicodemus objected that the Law does not condemn a man without a hearing; they scoffed, asking whether he too was from Galilee (John 7:50–52). After the crucifixion he came with [[joseph-arimathea]], bringing about seventy-five pounds of myrrh and aloes, and helped wrap Jesus’ body in [[linen-cloths]] with the spices."
       ] },
@@ -884,9 +954,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "samaritan-woman", label: "John’s contrasting portrait in the next chapter" },
       { id: "moses", label: "Jesus spoke to him of Moses’ bronze snake" },
       { id: "born-again", label: "Jesus’ teaching to him" },
-      { id: "bronze-serpent", label: "The sign Jesus used to explain His death" }
+      { id: "bronze-serpent", label: "The sign Jesus used to explain His death" },
+      { id: "temple-police", label: "Their failed arrest led to his stand in the council" }
     ],
-    refs: ["John 2:23–3:21", "John 7:45–52", "John 19:38–42"],
+    refs: ["John 2:23–3:21", "John 7:45–52", "Deuteronomy 1:16–17", "John 19:38–42"],
     debated: "Some have linked him with Nakdimon ben Gurion, a wealthy Jerusalemite in rabbinic stories, but the identification is uncertain."
   },
   {
@@ -921,7 +992,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "The Greeks",
     role: "Gentile pilgrims who sought Jesus",
-    aliases: [{ t: "Greeks", in: ["jn 12"] }],
+    aliases: [{ t: "Greeks", in: ["jn 12"] }, { t: "Greeks", in: ["jn 7:35"] }],
     summary: "Some Greeks who had come up to worship at the Passover asked Philip, “Sir, we want to see Jesus.” Their request prompted Jesus to announce that his hour had come.",
     sections: [
       { h: "Who they were", p: [
@@ -929,6 +1000,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ] },
       { h: "In the Passion story", p: [
         "John never says whether they met Jesus. Instead their arrival triggers his words, “The hour has come for the Son of Man to be glorified,” followed by the image of a grain of wheat that must die to bear much fruit, and the promise that when lifted up from the earth he will draw everyone to himself. The Gentiles’ coming hints at the reach of his death."
+      ] },
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "At the Feast of Tabernacles Jesus said, “You will look for Me, but you will not find Me.” His hearers wondered, “Will He go where the Jews are dispersed among the Greeks, and teach the Greeks?” They meant it as a jibe – a teacher reduced to wandering the Jewish communities scattered through the Greek-speaking world, the Diaspora, and preaching to Gentiles. John’s readers knew that this was just what had happened after Jesus’ death and resurrection, and that John’s own Gospel was written in Greek."
       ] }
     ],
     facts: [
@@ -940,6 +1014,6 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "temple", label: "Where they came to worship" },
       { id: "pharisees", label: "Feared “the whole world” was following Jesus" }
     ],
-    refs: ["John 12:19–33"]
+    refs: ["John 12:19–33", "John 7:33–36"]
   },
 ]);

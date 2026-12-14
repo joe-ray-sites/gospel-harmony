@@ -306,7 +306,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Beyond the Jordan (Perea)",
     role: "Jewish land east of the Jordan, ruled by Antipas",
-    aliases: [{ t: "beyond the Jordan", in: ["mt 4:15", "mt 4:25", "mk 3:8"] }],
+    aliases: [{ t: "beyond the Jordan", in: ["mt 4:15", "mt 4:25", "mk 3:8", "mt 19:1", "mk 10:1"] }],
     summary: "The land east of the Jordan River. In Jesus’ day its Jewish part, called Perea (from the Greek for “beyond”), belonged with Galilee to Herod Antipas. Crowds came from there to Jesus.",
     sections: [
       { h: "Then", p: [
@@ -316,10 +316,15 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Galilean ministry", p: [
         "Matthew’s quotation of Isaiah 9:1 includes “beyond the Jordan” among the lands that would see a great light (Matthew 4:15), and both Matthew and Mark name the region in the lists of places that sent crowds to Jesus (Matthew 4:25; Mark 3:8). John the Baptist had worked at [[bethany-beyond|Bethany beyond the Jordan]], and on his last journey to Jerusalem Jesus himself went “to the region of Judea beyond the Jordan” (Mark 10:1).",
       ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "After the Feast of Dedication, John says, Jesus went back across the Jordan to [[bethany-beyond|the place where John had first been baptizing]] and stayed there, and many came to him and believed (John 10:40–42). Mark and Matthew bring him the same way on his final journey: “Then Jesus left that place and went into the region of Judea, beyond the Jordan. Again the crowds came to Him and He taught them, as was His custom” (Mark 10:1; Matthew 19:1–2). Here they set the question about divorce, the blessing of the children, the rich man, and the third prediction of the Passion, before Jesus crosses back over the river at [[jericho|Jericho]].",
+        "Perea belonged to [[herod-antipas|Herod Antipas]], who had divorced his first wife to marry Herodias and had executed John for condemning it. Some interpreters think the Pharisees’ question, “Is it lawful for a man to divorce his wife?” (Mark 10:2), was meant to draw Jesus into the same danger in Antipas’s territory; the Gospels do not say so. Luke’s warning that “Herod wants to kill You” (Luke 13:31) also assumes Jesus was within Antipas’s reach, in Galilee or Perea.",
+      ]},
     ],
     facts: [
       "The name Perea does not appear in the Gospels; it is the name Josephus uses.",
       "Today the area lies in the Kingdom of Jordan.",
+      "Josephus says Perea was larger than Galilee but mostly desert and rugged, with fertile land in parts (Jewish War 3.44–47).",
     ],
     connections: [
       { id: "herod-antipas", label: "Ruled it with Galilee" },
@@ -327,8 +332,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "bethany-beyond", label: "Where John baptized" },
       { id: "decapolis", label: "Its Greek neighbor to the north" },
       { id: "idumea", label: "Also named in Mark 3:8" },
+      { id: "jericho", label: "Where travelers crossed back over the river" },
+      { id: "divorce", label: "The question put to Jesus here" },
     ],
-    refs: ["Matthew 4:15", "Matthew 4:25", "Mark 3:8", "Mark 10:1", "Isaiah 9:1"],
+    refs: ["Matthew 4:15", "Matthew 4:25", "Mark 3:8", "Mark 10:1", "Matthew 19:1–2", "John 10:40–42", "Isaiah 9:1"],
+    debated: "Older harmonies often called much of Luke’s travel narrative (Luke 9:51–18:14) the “Perean ministry,” assuming that Jesus taught in Perea during these months. Luke never names Perea or the Jordan crossing, and many scholars now doubt that his loosely arranged material can be placed on a map. Mark and Matthew are clearer that the last journey passed through the region east of the Jordan.",
   },
   {
     id: "mount-beatitudes",
@@ -405,7 +413,15 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Synagogue people appear again and again in this story. The Jewish elders of [[capernaum|Capernaum]] pleaded for a Gentile [[centurion-capernaum|centurion]] because “he loves our nation and has built our synagogue” (Luke 7:5). [[jairus|Jairus]], “a synagogue leader,” fell at Jesus’ feet to beg him to come to his dying daughter (Mark 5:22). The leader was a respected layman who arranged the services and looked after the building, not a priest or a rabbi.",
           "Back at [[nazareth|Nazareth]], “when the Sabbath came, He began to teach in the synagogue,” and his own neighbors took offense at him (Mark 6:1–6). Jesus also warned the Twelve that they would be flogged “in their synagogues” (Matthew 10:17), where local courts could punish offenders. A synagogue in use in Jesus’ day has been found at [[magdala|Magdala]].",
         ]
-      }
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "The parents of the man born blind would not say who had healed him, “because they were afraid of the Jews. For the Jews had already determined that anyone who confessed Jesus as the Christ would be put out of the synagogue” (John 9:22). The Greek word, aposynagōgos, “expelled from the synagogue,” is found only in John (also 12:42; 16:2). Soon the man himself was thrown out (John 9:34).",
+          "Many scholars think John’s wording reflects the experience of Jewish believers in Jesus who were expelled from synagogues later in the first century, and some link it with the Birkat ha-Minim, a synagogue benediction against heretics. Others argue that a local exclusion of Jesus’ followers could have happened already in his lifetime; the date and purpose of that benediction are themselves disputed.",
+          "In Luke, Jesus was still teaching “in one of the synagogues” on the Sabbath when he healed a woman bent double, and the synagogue leader objected (Luke 13:10–14). Jesus also warned his disciples that they would be brought “before synagogues, rulers, and authorities” (Luke 12:11).",
+        ]
+      },
     ],
     facts: [
       "The synagogue at Magdala, discovered in 2009, contained a carved stone block showing a seven-branched menorah, one of the earliest such images outside Jerusalem.",
@@ -453,6 +469,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "When Jesus sent out the Twelve, he gave them his own work to do: “Heal the sick, raise the dead, cleanse the lepers, drive out demons” (Matthew 10:8). And when [[john-baptist|John the Baptist]] sent from prison to ask whether Jesus was the one to come, Jesus answered with a list of what was happening: “The blind receive sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, and the good news is preached to the poor” (Luke 7:22). The list echoes Isaiah’s promises (Isaiah 35:5–6; 61:1), but Isaiah does not mention lepers; their cleansing recalls the prophet [[elisha|Elisha]] and Naaman. A Dead Sea Scroll (4Q521) likewise expects the Lord in the days of his Messiah to heal the wounded, give life to the dead and bring good news to the poor.",
         ]
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "On the border of Samaria and Galilee, ten lepers met Jesus at the edge of a village. “They stood at a distance,” as the Law required, and shouted, “Jesus, Master, have mercy on us!” This time he did not touch them; he simply told them, “Go, show yourselves to the priests,” and “as they were on their way, they were cleansed” (Luke 17:12–14). Setting out before anything had happened was itself an act of trust. Disease had thrown Jews and a Samaritan together, and only the Samaritan turned back to give thanks (Luke 17:15–19).",
+        ]
       }
     ],
     facts: [
@@ -467,8 +489,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "naaman", label: "The Syrian general cleansed in the Jordan" },
       { id: "elisha", label: "Sent Naaman to wash in the Jordan" },
       { id: "nazareth", label: "Where Jesus recalled Naaman" },
+      { id: "ten-lepers", label: "Cleansed on the way to the priests" },
     ],
-    refs: ["Mark 1:40–45", "Matthew 8:2–4", "Luke 5:12–16", "Luke 4:27", "Matthew 10:8", "Matthew 11:4–6", "Leviticus 13:1–46", "Leviticus 14:1–32", "2 Kings 5:1–14"],
+    refs: ["Mark 1:40–45", "Matthew 8:2–4", "Luke 5:12–16", "Luke 17:11–19", "Luke 4:27", "Matthew 10:8", "Matthew 11:4–6", "Leviticus 13:1–46", "Leviticus 14:1–32", "2 Kings 5:1–14"],
   },
   {
     id: "galilean-house",
@@ -648,7 +671,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "The Son of Man",
     role: "Jesus’ favorite way of speaking of himself",
     aliases: [
-      { t: "Son of Man", in: ["mt 9", "mt 10-13", "mk 2", "lk 5-7", "jn 5", "mt 8:20", "mt 16-17", "mk 8-9", "lk 9", "jn 6"] },
+      { t: "Son of Man", in: ["mt 9", "mt 10-13", "mk 2", "lk 5-7", "jn 5", "mt 8:20", "mt 16-17", "mk 8-9", "lk 9", "jn 6", "jn 8:28", "jn 9:35", "lk 11:30", "lk 12", "lk 17-19", "mk 10", "mt 19-20"] },
     ],
     summary: "The title Jesus used for himself more than any other, found about eighty times in the Gospels and almost always on his own lips. In Aramaic it could simply mean “a human being,” but it also recalled the heavenly figure of Daniel 7, given everlasting dominion by God.",
     sections: [
@@ -676,6 +699,20 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "This story is where the title takes on its darkest meaning. Immediately after Peter’s confession, Jesus “began to teach them that the Son of Man must suffer many things and be rejected by the elders, chief priests, and scribes, and that He must be killed and after three days rise again” (Mark 8:31). He repeated it after the Transfiguration (Mark 9:31) and would do so again on the road to Jerusalem. The same Son of Man will come “in His Father’s glory with the holy angels” (Mark 8:38), in the language of Daniel 7. Jesus answered Peter’s title, “the Christ,” with this one, holding suffering and glory together.",
           "In John 6 the Son of Man gives the food that endures to eternal life, and those who would live must eat his flesh and drink his blood (John 6:27, 53). And to a would-be follower Jesus said, “Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay His head” (Matthew 8:20; Luke 9:58).",
+        ]
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "“When you have lifted up the Son of Man, then you will know that I am He” (John 8:28). In John “lifted up” means both raised on the cross and exalted, as in John 3:14 and 12:32–33. Jesus asked the man born blind, after he had been thrown out, “Do you believe in the Son of Man?” and the man worshiped him (John 9:35–38).",
+          "In Luke the Son of Man will be a sign to this generation as [[jonah|Jonah]] was to the Ninevites (Luke 11:30); he will acknowledge before the angels of God those who acknowledge him (Luke 12:8); a word against him can be forgiven, but not blasphemy against the Holy Spirit (Luke 12:10); and he “will come at an hour you do not expect” (Luke 12:40).",
+        ]
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "On the road the title carries both its themes. The Son of Man will come suddenly, “just as the lightning flashes and lights up the sky,” and people will be caught unready, as in the days of Noah and of Lot (Luke 17:22–30); “when the Son of Man comes, will He find faith on earth?” (Luke 18:8). Matthew adds that “in the renewal of all things, when the Son of Man sits on His glorious throne,” the Twelve will sit on twelve thrones judging Israel (Matthew 19:28).",
+          "Yet the same Son of Man is going up to Jerusalem to be handed over. In the third and most detailed prediction he will be “delivered over to the chief priests and scribes,” condemned, handed to the Gentiles, mocked, flogged and killed, and will rise (Mark 10:33–34; Matthew 20:18–19; Luke 18:31–33). To the disciples quarreling over greatness Jesus said, “even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many” (Mark 10:45), words that echo the suffering servant of Isaiah 53. At Zacchaeus’s house he summed up his mission: “the Son of Man came to seek and to save the lost” (Luke 19:10).",
         ]
       },
     ],

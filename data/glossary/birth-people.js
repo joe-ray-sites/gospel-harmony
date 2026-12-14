@@ -468,6 +468,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { t: "angels", in: ["lk 2"] },
       { t: "heavenly host", in: ["lk 2"] },
       { t: "angels", in: ["mt 4", "mk 1:13", "lk 4:10", "jn 1:51", "mt 16:27", "mt 18:10", "mk 8:38", "lk 9:26"] },
+      { t: "angels", in: ["lk 15:10", "lk 16:22"] },
+      { t: "angels", in: ["lk 12:8-9"] },
     ],
     summary: "The birth stories are full of angels: the “angel of the Lord” who speaks to Joseph in four dreams, the angel who announces the birth to shepherds, and the heavenly host who praise God over Bethlehem. Luke names one of them, Gabriel.",
     sections: [
@@ -502,6 +504,18 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "Twice in this story angels appear in Jesus’ teaching. When the Son of Man comes “in His Father’s glory,” He will come “with His angels” – in Mark and Luke, “the holy angels” – and anyone ashamed of Him now will find Him ashamed of them then. And warning His disciples not to look down on “these little ones,” He said, “their angels in heaven always see the face of My Father in heaven”: those who seem least on earth have representatives in God’s very presence.",
           "That saying is the main biblical root of the belief in guardian angels, along with Psalm 91:11 and the believers’ remark in Acts 12:15 that the knocking at the door must be Peter’s angel. The Gospel does not say more about how such angels work.",
+        ],
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "Warning His disciples not to fear those who can only kill the body, Jesus pictured the last judgment as a court in heaven: “everyone who confesses Me before men, the Son of Man will also confess him before the angels of God. But whoever denies Me before men will be denied before the angels of God.” The angels stand around God’s throne as witnesses, as in Daniel’s vision of the court with “thousands upon thousands” attending (Daniel 7:10). What a disciple says before a synagogue or a magistrate will be answered for there.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "In Jesus’ parables angels share God’s joy and do His errands. After the lost sheep and the lost coin, He says “there is joy in the presence of God’s angels over one sinner who repents.” And when the beggar [[lazarus-beggar|Lazarus]] died at the rich man’s gate, unburied and unmourned as far as the story tells, he “was carried by the angels to Abraham’s side” – the only funeral procession in the parable.",
         ],
       },
     ],
@@ -618,6 +632,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Matthew says that when [[joseph]] returned from [[egypt]] and learned that Archelaus was reigning in Judea “in place of his father Herod,” he was afraid to go there and, warned in a dream, withdrew to [[galilee]], ruled by the milder Antipas, and settled in [[nazareth]].",
         ],
       },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "Archelaus is never named in the story, but older hearers near Jericho may well have recognized him in Jesus’ last parable on the road. “A man of noble birth went to a distant country to lay claim to his kingship and then return… But his subjects hated him and sent a delegation after him to say, ‘We do not want this man to rule over us.’” That is close to what happened in 4 BC: Archelaus sailed to Rome to have his father’s will confirmed by [[augustus|Augustus]], and a delegation of fifty Jews followed him there to plead against his rule (Josephus, Antiquities 17.299–314). He came back as ethnarch and dealt harshly with his opponents. Archelaus had also rebuilt the royal palace at Jericho, the very town where Jesus told the parable.",
+          "Jesus did not tell the parable of the [[mina|minas]] to praise such a ruler. He used a story everyone knew to warn those who “thought the kingdom of God would appear imminently” that the true King would also go away, leave His servants with work to do, and return to judge.",
+        ],
+      },
     ],
     facts: [
       "Many scholars think Jesus’ parable of a nobleman who went to a distant country to receive a kingdom, while his citizens sent a delegation saying “We do not want this man to rule over us” (Luke 19:12–27), echoes Archelaus’s journey to Rome.",
@@ -655,9 +676,26 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "[[john-baptist|John the Baptist]] turns Abraham’s name into a warning. “Do not presume to say to yourselves, ‘We have Abraham as our father.’ For I tell you that out of these stones God can raise up children for Abraham.” Being his descendants did not exempt anyone from repentance; God could make a new people for him from nothing. In Hebrew and Aramaic the words for “children” (banim) and “stones” (abanim) sound alike, so John may have been making a pointed pun.",
         ],
       },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "Abraham’s name runs all through the argument in John 8. When Jesus promised that the truth would set them free, His hearers answered, “We are Abraham’s descendants. We have never been slaves to anyone” – a proud claim from a people who remembered Egypt and Babylon and lived under Rome. Jesus granted their descent but not their likeness: “If you were children of Abraham, you would do the works of Abraham,” who welcomed God’s messengers (Genesis 18) rather than seeking to kill them.",
+          "Then He made a greater claim: “Your father Abraham rejoiced that he would see My day. He saw it and was glad.” “You are not yet fifty years old, and You have seen Abraham?” “Truly, truly, I tell you, before Abraham was born, I am!” The contrast is between Abraham, who came into being, and One who simply is – words that echo God’s name in Exodus 3:14 – and His hearers took up stones.",
+          "In Luke, Jesus gives the title to someone who needed it. A woman bent double for eighteen years, freed on a Sabbath in a synagogue, is “this [[bent-woman|daughter of Abraham]],” an heir of the promise with every right to be released.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "Abraham appears three times on the road. Jesus warns that many who expect a place at the kingdom’s feast will see “Abraham, Isaac, Jacob, and all the prophets in the kingdom of God” while they themselves are thrown out, and people come from east and west to take their places. In the parable of the rich man and [[lazarus-beggar|Lazarus]], Abraham is the host of the world to come: the beggar rests at his side, and the rich man calls him “Father Abraham” – claiming the kinship John the Baptist had warned was no guarantee – and is answered gently but firmly, “Child, remember…”",
+          "At Jericho Jesus restores the title to a man everyone had written off: “Today salvation has come to this house, because this man too is a son of Abraham.” [[zacchaeus|Zacchaeus]], the despised chief tax collector, belongs to Abraham’s family after all, and the Son of Man has come to find him.",
+        ],
+      },
     ],
     facts: [
       "Abraham is traditionally dated to about 2000–1800 BC, though there is no record of him outside the Bible.",
+      "The book of Jubilees (second century BC) says Abraham was the first to keep the Feast of Tabernacles, building booths and celebrating it “with joy” (Jubilees 16:20–31) – a striking background to Jesus’ words at that feast that Abraham “rejoiced” to see His day.",
+      "Irenaeus, in the second century, took “You are not yet fifty years old” to mean that Jesus was well past forty during His ministry (Against Heresies 2.22.6); most readers take it as a round figure for a man not yet old.",
       "In Passion Week Jesus answers the Sadducees by quoting “the God of Abraham, the God of Isaac, and the God of Jacob” (Mark 12:26).",
       "Marveling at a Gentile centurion’s faith, Jesus foresaw many coming “from the east and the west to share the banquet with Abraham, Isaac, and Jacob in the kingdom of heaven” (Matthew 8:11) – children of Abraham by faith, not by birth.",
     ],
@@ -671,8 +709,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "moses", label: "Later lawgiver of Abraham’s descendants" },
       { id: "john-baptist", label: "Warned that descent from Abraham would not save" },
       { id: "jacob", label: "His grandson" },
+      { id: "the-jews", label: "Claimed him as father in John 8" },
+      { id: "bent-woman", label: "Jesus called her his daughter" },
     ],
-    refs: ["Matthew 3:9", "Luke 3:8", "Matthew 1:1–2", "Matthew 1:17", "Luke 1:55", "Luke 1:73", "Luke 3:34", "Genesis 12:1–3", "Genesis 18:9–14", "Matthew 8:11"],
+    refs: ["John 8:31–59", "Luke 13:16", "Matthew 3:9", "Luke 3:8", "Matthew 1:1–2", "Matthew 1:17", "Luke 1:55", "Luke 1:73", "Luke 3:34", "Genesis 12:1–3", "Genesis 18:9–14", "Matthew 8:11"],
   },
   {
     id: "jeremiah",

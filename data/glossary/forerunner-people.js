@@ -88,6 +88,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         ],
       },
       {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "When the [[the-seventy-two|seventy-two]] came back saying that even the demons submitted to them, Jesus answered, “I saw Satan fall like lightning from heaven.” Their small mission was a sign of a great defeat. Soon after, accused of driving out demons by Beelzebul, He gave Luke’s version of the strong man: a strong man fully armed guards his house, “but when someone stronger attacks and overpowers him, he takes away the armor in which the man trusted.” And on a Sabbath He freed a [[bent-woman|woman]] “whom Satan has kept bound for eighteen long years.” In Luke, Jesus’ healings are the breaking of Satan’s hold.",
+          "In Jerusalem the argument in John 8 reached its harshest point. To those who claimed [[abraham|Abraham]] and God as their father and yet sought to kill Him, Jesus said, “You belong to your father, the devil… He was a murderer from the beginning… a liar and the father of lies.” The words look back to the serpent’s lie in Eden and to death entering the world through the devil’s envy (Wisdom 2:24); they were aimed at the will to kill and deceive, not at a people.",
+        ],
+      },
+      {
         h: "In the Passion story",
         p: [
           "Luke’s “until an opportune time” points ahead. Luke and John both say that Satan entered [[judas]] before the betrayal, and John adds that the devil had already put the idea into his heart. At the supper Jesus warns [[peter]], “Simon, Simon, Satan has asked to sift all of you like wheat,” but says He has prayed for him. In His teaching on the Mount of Olives, Jesus speaks of eternal fire “prepared for the devil and his angels.”",
@@ -114,8 +121,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "unclean-spirits", label: "The demons he rules" },
       { id: "gerasene-demoniac", label: "Freed from a legion of his demons" },
       { id: "peter", label: "Jesus called him Satan for opposing the way of the cross" },
+      { id: "the-seventy-two", label: "Their mission showed his fall" },
+      { id: "bent-woman", label: "Had kept her bound eighteen years" },
     ],
-    refs: ["Matthew 4:1–11", "Mark 1:12–13", "Luke 4:1–13", "Luke 22:3", "Luke 22:31–32", "John 13:2", "John 13:27", "Matthew 25:41", "Job 1:6–12", "Deuteronomy 8:2–3", "Mark 3:22–30", "Matthew 12:22–32", "Matthew 13:19", "Matthew 13:37–39", "2 Kings 1:2", "Matthew 16:21–23", "Mark 8:31–33", "John 6:70"],
+    refs: ["Matthew 4:1–11", "Mark 1:12–13", "Luke 4:1–13", "Luke 22:3", "Luke 22:31–32", "John 13:2", "John 13:27", "Matthew 25:41", "Job 1:6–12", "Deuteronomy 8:2–3", "Mark 3:22–30", "Matthew 12:22–32", "Matthew 13:19", "Matthew 13:37–39", "2 Kings 1:2", "Matthew 16:21–23", "Mark 8:31–33", "John 6:70", "Luke 10:17–20", "Luke 11:14–22", "Luke 13:16", "John 8:44"],
     debated: "Scholars differ over how Jewish ideas of Satan developed: some see Persian dualism behind the growth of a personal evil power after the exile, while others trace it within Israel’s own Scriptures and apocalyptic writings. Interpreters also disagree whether the temptation, with its view of “all the kingdoms of the world in an instant,” describes physical journeys, a visionary experience, or an inner struggle told in pictures.",
   },
   {
@@ -177,7 +186,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Samaritans",
     role: "People of the central hill country, rivals of the Jews",
-    aliases: ["Samaritans"],
+    aliases: ["Samaritans", { t: "Samaritan", in: ["lk 17:16"] }, { t: "Samaritan", in: ["jn 8:48"] }],
     summary: "The people of Samaria, between Judea and Galilee, who worshiped Israel’s God on Mount Gerizim and accepted only the five books of Moses. Jews and Samaritans had been bitter rivals for centuries – “Jews do not associate with Samaritans,” John explains – which is what makes Jesus’ two days in a Samaritan town so striking.",
     sections: [
       {
@@ -207,6 +216,19 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "“As the day of His ascension approached,” Luke says, Jesus “resolutely set out for Jerusalem” and sent messengers ahead into a Samaritan village to prepare for Him. The village refused, “because He was heading for Jerusalem” – the rival of their own holy mountain, Gerizim. [[james-zebedee|James]] and [[john-apostle|John]] offered to call down fire on them; Jesus rebuked the brothers and simply went on to another village.",
         ],
       },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "In Jerusalem the name was an insult. When the argument over Abraham grew bitter, Jesus’ opponents said, “Are we not right to say that You are a Samaritan and You have a demon?” – that is, a heretic and a madman, outside Israel’s true faith. Jesus denied having a demon but did not trouble to deny being a Samaritan.",
+          "In Luke, in the same months, Jesus made a Samaritan the hero of a parable. Asked “Who is my neighbor?”, He told of a man left half dead on the Jericho road, passed by a priest and a Levite, and rescued by “a Samaritan on a journey” (see [[good-samaritan]]). The expert in the law who had asked the question could not bring himself to say the word: “The one who showed him mercy.”",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "On the border between [[samaria|Samaria]] and Galilee, Jesus healed [[ten-lepers|ten lepers]] at once and sent them to the priests. Only one came back, praising God, and fell at Jesus’ feet – “and he was a Samaritan.” Jesus called him “this foreigner” and asked where the other nine were. Like the Samaritan of the parable (Luke 10:33), he is the outsider who does what the insiders failed to do, and Luke is the only Gospel to tell either story.",
+        ],
+      },
     ],
     facts: [
       "The Samaritans survive today as a community of fewer than a thousand people, living on Mount Gerizim near Nablus and in Holon near Tel Aviv. They still sacrifice lambs on Gerizim at Passover.",
@@ -224,6 +246,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "messiah", label: "They awaited a “Restorer,” a prophet like Moses" },
       { id: "james-zebedee", label: "Offered to call down fire on their village" },
       { id: "john-apostle", label: "Offered to call down fire on their village" },
+      { id: "good-samaritan", label: "The hero of Jesus’ parable" },
     ],
     refs: ["John 4:4–42", "John 8:48", "Luke 9:51–56", "Luke 10:25–37", "Luke 17:11–19", "Acts 8:4–25", "2 Kings 17:24–41"],
     debated: "When and how Samaritans and Jews became separate communities is disputed. The Jewish account in 2 Kings 17 and the Samaritans’ own tradition of unbroken descent both have their defenders; many historians now see a gradual parting from the Persian period onward, made final when John Hyrcanus destroyed the Gerizim temple.",
@@ -237,6 +260,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     aliases: [
       "John’s disciples",
       { t: "his disciples", in: ["jn 1:35", "mt 11:2", "lk 7:19"] },
+      { t: "his disciples", in: ["lk 11:1"] },
       { t: "the two disciples", in: ["jn 1:37"] },
     ],
     summary: "The circle of followers who gathered around John the Baptist, learning his way of prayer and fasting. Some of Jesus’ first disciples came from among them; others stayed with John to the end, and groups who knew only “John’s baptism” were still found decades later.",
@@ -426,7 +450,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Levites",
     role: "Temple servants of the tribe of Levi",
-    aliases: ["Levites"],
+    aliases: ["Levites", { t: "Levite", in: ["lk 10:32"] }],
     summary: "Members of the tribe of Levi who served in the temple under the priests, as singers, gatekeepers and assistants. In John’s Gospel, priests and Levites are sent from Jerusalem to ask John the Baptist who he claims to be.",
     sections: [
       {
@@ -439,6 +463,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "In the story",
         p: [
           "“The Jews of Jerusalem” – in John, usually the religious authorities – sent priests and Levites to question [[john-baptist|John]] at [[bethany-beyond|Bethany beyond the Jordan]]. They were natural envoys: John was a priest’s son, and he was performing a washing rite without the temple’s authority. Their questions ran down a list of expected figures: was he the Christ? [[elijah|Elijah]]? [[the-prophet|the Prophet]]? He denied all three and called himself only “a voice.” John adds that [[pharisees]] were among those sent, and they pressed him: then why baptize?",
+        ],
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "Levites appear twice in this story, in very different lights. The officers sent by the chief priests and Pharisees to arrest Jesus at the Feast of Tabernacles were the [[temple-police|temple police]], drawn largely from the Levites who guarded the temple’s gates and courts. They came back without Him: “Never has anyone spoken like this man!”",
+          "In Luke’s parable of the [[good-samaritan|Good Samaritan]], a Levite came down the Jericho road after a priest, saw the man lying half dead, and “passed by on the other side.” The rules of purity that bound a priest did not bind a Levite as strictly, and Jesus gives him no excuse. The point is not that Levites were worse than others, but that a man of the temple, of all people, should have stopped.",
         ],
       },
     ],
@@ -454,8 +485,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "caiaphas", label: "High priest of the temple they served" },
       { id: "jacob", label: "Father of Levi, their ancestor" },
       { id: "temple", label: "Where they served" },
+      { id: "temple-police", label: "The temple guard drawn from their ranks" },
+      { id: "good-samaritan", label: "A Levite passed by in His parable" },
     ],
-    refs: ["John 1:19–28", "Numbers 3:5–10", "1 Chronicles 23:24–32", "Luke 10:31–32"],
+    refs: ["John 1:19–28", "Numbers 3:5–10", "1 Chronicles 23:24–32", "Luke 10:31–32", "John 7:32–46"],
   },
   {
     id: "jacob",
@@ -471,6 +504,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "Genesis tells Jacob’s story as that of a schemer transformed: he cheated his brother Esau of his birthright and blessing, fled, dreamed of a stairway to heaven with angels going up and down, wrestled with God, and was renamed Israel. His twelve sons, by Leah, [[rachel]] and two servant women, were the ancestors of the tribes.",
           "In the Forerunner story he is in the background twice. Jesus’ words to [[nathanael]] – “a true Israelite, in whom there is no deceit” – and His promise of angels “ascending and descending on the Son of Man” both recall Jacob. And at [[sychar]], John notes the plot of ground Jacob gave his son Joseph (Genesis 33:18–19; 48:22), where Joseph’s bones were buried (Joshua 24:32). The [[samaritan-woman|Samaritan woman]] claims him proudly: “Are You greater than our father Jacob, who gave us this well?”",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "Jesus names Jacob with Abraham and Isaac as guests at the feast of the kingdom: those who thought themselves sure of a place will “see Abraham, Isaac, Jacob, and all the prophets in the kingdom of God” while they themselves are thrown out, and others come from east, west, north and south to recline at the table. Jacob is also, in Genesis, a father who blessed children by laying his hands on them (Genesis 48:14), as Jesus does with the [[children|little children]] in this story.",
         ],
       },
     ],

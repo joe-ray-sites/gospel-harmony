@@ -21,6 +21,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Matthew and Luke reach Bethlehem by different roads. In Luke, [[joseph|Joseph]] and [[mary-mother|Mary]] live in [[nazareth|Nazareth]] and come south for the Roman [[census]]; the child is laid in a [[manger]] and [[shepherds]] from the nearby fields come to see him. In Matthew, the family seems already to live in Bethlehem, in a “house” (Matthew 2:11), when the [[magi|Magi]] arrive, and they settle in Nazareth only after returning from [[egypt|Egypt]].",
         "Bethlehem’s joy turns to grief when Herod orders the killing of its boys “two years old and under” (Matthew 2:16). No other ancient source mentions the massacre, but in a village this size it may have meant a handful of infants, a crime small enough to go unrecorded in a reign full of larger ones.",
       ]},
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "At the Feast of Tabernacles some in the crowd objected that Jesus could not be the Christ: “Doesn’t the Scripture say that the Christ will come from the line of David and from Bethlehem, the village where David lived?” (John 7:42), thinking of Micah 5:2. John does not correct them. Many readers take this as irony, since Matthew and Luke both say Jesus was born in Bethlehem and John’s first readers may well have known it; others think John either did not know the tradition or chose not to argue it, since for him what matters is that Jesus comes from the Father.",
+      ]},
       { h: "Today", p: [
         "Around AD 155 Justin Martyr wrote that Jesus was born in a cave near the village, and a century later Origen says the cave was being shown to visitors. Constantine and his mother Helena built a church over it, dedicated around 339; after damage in the 500s it was rebuilt on a larger scale under Justinian, and that basilica still stands, one of the oldest churches in continuous use. Beneath it, in the Grotto of the Nativity, a silver star marks the traditional spot. The scholar Jerome lived in Bethlehem from 386 and made his Latin translation of the Bible there.",
         "Bethlehem is now a Palestinian city in the West Bank, joined almost seamlessly to the neighboring towns of Beit Jala and Beit Sahour, where Shepherds’ Field is remembered. Its Christian community is old but has shrunk to a minority. The Church of the Nativity and the pilgrimage route became a UNESCO World Heritage Site in 2012. Visitors enter the basilica stooping through the low “Door of Humility.”",
@@ -463,9 +466,17 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "Luke’s two circumcision scenes are also naming scenes. At John’s, the relatives expect him to be named for his father, until Elizabeth and the mute Zechariah insist on “John” (Luke 1:59–63). Eight days after his birth, Jesus receives the name the angel had given (Luke 2:21). Luke shows that both boys entered fully into the covenant people, and that Jesus was “born under the law” (Galatians 4:4)."
         ]
-      }
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "At the Feast of Tabernacles Jesus used the rule that a boy must be circumcised on the eighth day, even when it fell on a Sabbath, to defend healing on the [[sabbath|Sabbath]] (John 7:22–23). The Mishnah (c. AD 200) agrees that circumcision and everything needed for it may be done on the Sabbath (Shabbat 18:3; 19:2). Jesus argues from the lesser to the greater: if the Law allows work on the Sabbath to complete one part of a boy’s body, it should welcome making “the whole man well.”",
+          "He adds that circumcision came “not from Moses, but from the patriarchs”: it was first given to [[abraham|Abraham]] (Genesis 17:9–14), centuries before the Law, and Moses only repeated it (Leviticus 12:3).",
+        ]
+      },
     ],
     facts: [
+      "A rabbinic argument attributed to Eleazar ben Azariah, of the early second century, runs very like Jesus’: if circumcision, which concerns one part of the body, overrides the Sabbath, how much more saving the whole body (Babylonian Talmud, Yoma 85b).",
       "Luke’s Gospel is the earliest clear evidence for naming a boy on the day of his circumcision.",
       "Whether Gentile believers had to be circumcised became the first great controversy of the early church (Acts 15).",
       "Many churches once kept January 1, the eighth day after Christmas, as the Feast of the Circumcision."
@@ -592,6 +603,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { t: "Law", in: ["lk 2:27"] },
       { t: "law", in: ["jn 1:17"] },
       { t: "Law", in: ["mt 5:18"] },
+      { t: "law of Moses", in: ["jn 7:23"] },
+      { t: "law", in: ["jn 7:19", "jn 7:49", "jn 7:51"] },
+      { t: "Law", in: ["jn 8:5", "jn 8:17", "jn 10:34", "lk 10:26"] },
     ],
     summary: "God’s instruction given through Moses, written in the first five books of the Bible. Luke mentions it five times in a single scene to show that Jesus’ parents did everything it required, and John contrasts the law given through Moses with the grace and truth that came through Jesus.",
     sections: [

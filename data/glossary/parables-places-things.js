@@ -200,7 +200,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Sodom and Gomorrah",
     role: "Cities of proverbial wickedness and judgment",
-    aliases: ["Sodom and Gomorrah", { t: "Sodom", in: ["mt 11:23-24"] }],
+    aliases: ["Sodom and Gomorrah", { t: "Sodom", in: ["mt 11:23-24", "lk 10:12", "lk 17:29"] }],
     summary: "Two cities of the plain near the Dead Sea, destroyed by fire from heaven in Genesis 19. Jesus says that any town that rejects his messengers, or his own miracles, will fare worse on the day of judgment than Sodom.",
     sections: [
       { h: "Then", p: [
@@ -208,6 +208,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "In Parables and Power", p: [
         "Jesus uses Sodom twice in this story, both times about how guests and messages are received. A town that will not welcome [[the-twelve|the Twelve]] when they come in his name, as Sodom would not welcome its visitors, will find the judgment “more bearable for Sodom and Gomorrah” than for itself (Matthew 10:14–15; see [[dust-off-feet]]). And [[capernaum|Capernaum]], which saw his miracles and did not repent, will be worse off than Sodom, which would have “remained to this day” if it had seen them (Matthew 11:23–24).",
+      ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "Here Sodom stands for judgment that comes without warning on people busy with ordinary life. In the days of Lot, “People were eating and drinking, buying and selling, planting and building. But on the day Lot left Sodom, fire and sulfur rained down from heaven and destroyed them all. It will be just like that on the day the Son of Man is revealed” (Luke 17:28–30). Jesus pairs it with the flood in the days of Noah, and adds, “Remember Lot’s wife!” (Luke 17:32), who looked back and became a pillar of salt (Genesis 19:26): when the day comes, no one should turn back for possessions.",
       ]},
     ],
     facts: [
@@ -233,7 +236,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "Jesus’ stories and comparisons from everyday life",
     aliases: [
       { t: "parables", in: ["mk 3:23", "mt 13", "mk 4", "lk 8"] },
-      { t: "parable", in: ["mt 13", "mk 4", "lk 8"] },
+      { t: "parable", in: ["mt 13", "mk 4", "lk 8", "lk 12:16", "lk 12:41", "lk 13:6"] },
     ],
     summary: "Short comparisons and stories drawn from farming, fishing, cooking and family life, through which Jesus spoke about the kingdom of God. In Mark 4 and Matthew 13 they are gathered into a single day of teaching by the lake, with Jesus’ own explanation of why he taught this way.",
     sections: [
@@ -321,6 +324,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In “Who Do You Say I Am?”", p: [
         "When the disciples could not drive out the demon from a [[demon-boy-father|father’s]] son at the foot of the mountain of the Transfiguration, they asked Jesus why. “Because you have so little faith,” he answered. “If you have faith the size of a mustard seed, you can say to this mountain, ‘Move from here to there,’ and it will move” (Matthew 17:20). The image is the same as in the parable: the smallest of seeds, with results out of all proportion to its size. What matters is not the amount of faith but its object.",
       ]},
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "Luke sets the parable just after Jesus healed a woman bent double in a synagogue on the Sabbath. A man tossed the seed “into his garden,” and “it grew and became a tree, and the birds of the air nested in its branches” (Luke 13:18–19). Matthew’s sower plants in his field, and Mark’s seed becomes “the largest of all garden plants”; only Luke has it become simply a tree, closer to the great tree of Daniel 4, which sheltered the birds of the air.",
+      ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "When the apostles asked, “Increase our faith!” Jesus answered, “If you have faith the size of a mustard seed, you can say to this mulberry tree, ‘Be uprooted and planted in the sea,’ and it will obey you” (Luke 17:5–6). Matthew’s version speaks of moving a mountain; Luke’s uses a tree with deep roots (see [[sycamore-fig]]). Again the point is that even the smallest real faith can do what seems impossible. The saying is followed by the parable of the servant who has only done his duty.",
+      ]},
     ],
     facts: [
       "The mustard seed is not literally the smallest seed in the world; orchid seeds are smaller. Jesus uses the common expression of his hearers.",
@@ -378,7 +387,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Leaven",
     role: "The sourdough that works through the whole batch",
     aliases: [
-      { t: "leaven", in: ["mt 13:33", "mt 16:6-12", "mk 8:15"] },
+      { t: "leaven", in: ["mt 13:33", "mt 16:6-12", "mk 8:15", "lk 12:1", "lk 13:21"] },
     ],
     summary: "Leaven was a lump of old, fermented dough kept back from the last baking and worked into the next. Jesus compared the kingdom of heaven to a little leaven that a woman hid in three measures of flour until all of it rose.",
     sections: [
@@ -391,6 +400,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "In “Who Do You Say I Am?”", p: [
         "Crossing the lake after the Pharisees demanded a sign, the disciples realized they had brought only one loaf. Jesus warned them, “Beware of the leaven of the Pharisees and of Herod” (Mark 8:15), or in Matthew, “of the Pharisees and Sadducees” (Matthew 16:6). They thought he was talking about bread. He reminded them of the [[loaves-and-fishes|five loaves and the seven]] and how many basketfuls were left. Matthew explains that he meant “the teaching of the Pharisees and Sadducees” (Matthew 16:12); Luke applies the saying to hypocrisy (Luke 12:1). Here leaven has its usual negative sense: a small influence that works unseen through the whole.",
+      ]},
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "In Luke, as a crowd of many thousands trampled one another, Jesus spoke first to his disciples: “Beware of the leaven of the Pharisees, which is hypocrisy” (Luke 12:1). Luke names the leaven, where Matthew explains it as the Pharisees’ teaching (Matthew 16:12). Like yeast, hypocrisy works unseen, and Jesus goes on, “There is nothing concealed that will not be disclosed” (Luke 12:2).",
+        "Later Luke repeats the parable of the woman who mixed leaven into three measures of flour “until all of it was leavened” (Luke 13:20–21), right after the parable of the [[mustard-seed|mustard seed]]. Here the same hidden power is the kingdom of God.",
       ]},
     ],
     facts: [
@@ -679,7 +692,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     aliases: [
       { t: "blasphemy against the Spirit", in: ["mt 12:31"] },
       { t: "speaks against the Holy Spirit", in: ["mt 12:32"] },
-      { t: "blasphemes against the Holy Spirit", in: ["mk 3:29"] },
+      { t: "blasphemes against the Holy Spirit", in: ["mk 3:29", "lk 12:10"] },
     ],
     summary: "After scribes and Pharisees claimed that Jesus drove out demons by the power of Beelzebul, he warned that every sin and blasphemy can be forgiven except blasphemy against the Holy Spirit. Mark explains why he said it: “because they were saying, ‘He has an unclean spirit.’”",
     sections: [
@@ -715,10 +728,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "What the Twelve were told to take, and not to take",
     aliases: [
       { t: "staff", in: ["mt 10:10", "mk 6:8", "lk 9:3"] },
-      { t: "bag", in: ["mt 10:10", "mk 6:8", "lk 9:3"] },
+      { t: "bag", in: ["mt 10:10", "mk 6:8", "lk 9:3", "lk 10:4"] },
       { t: "second tunic", in: ["mt 10:10", "mk 6:9", "lk 9:3"] },
       { t: "belts", in: ["mt 10:9", "mk 6:8"] },
-      { t: "sandals", in: ["mt 10:10", "mk 6:9"] },
+      { t: "sandals", in: ["mt 10:10", "mk 6:9", "lk 10:4"] },
+      { t: "purse", in: ["lk 10:4"] },
     ],
     summary: "When Jesus sent the Twelve out two by two, he told them to travel light: no bread, no bag, no money in their belts, no second tunic. They were to depend on the hospitality of the towns they visited. The three Gospels differ in small ways over the staff and sandals.",
     sections: [
@@ -751,7 +765,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Shaking off the dust",
     role: "A gesture of warning to an unwelcoming town",
-    aliases: ["shake the dust off your feet"],
+    aliases: ["shake the dust off your feet", { t: "dust of your town", in: ["lk 10:11"] }],
     summary: "Jesus told the Twelve that if a house or town would not welcome them, they should shake the dust off their feet as they left, “as a testimony against them.” The gesture said publicly that the messengers had done their part and took nothing of the place with them.",
     sections: [
       { h: "What it was", p: [
@@ -780,7 +794,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Anointing with oil",
     role: "Olive oil for healing and for honoring guests",
-    aliases: [{ t: "oil", in: ["mk 6:13", "lk 7:46"] }],
+    aliases: [{ t: "oil", in: ["mk 6:13", "lk 7:46", "lk 10:34"] }],
     summary: "Olive oil was the all-purpose medicine, cosmetic and lamp fuel of the ancient Mediterranean. The Twelve anointed the sick with oil on their mission, and a good host might anoint a guest’s head with it, a courtesy Simon the Pharisee neglected.",
     sections: [
       { h: "What it was", p: [

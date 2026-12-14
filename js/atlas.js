@@ -141,6 +141,7 @@
   journeys.risen = {
     map: "region", name: "The forty days",
     steps: [
+      { from: "jerusalem", to: "emmaus", via: [[31.81, 35.10]], label: "Easter Sunday: two disciples walk to Emmaus and meet a stranger", scene: "emmaus" },
       { from: "jerusalem", to: "sea-of-tiberias", via: [[32.05, 35.52], [32.55, 35.56]], label: "The disciples return to Galilee, as Jesus told them; breakfast on the shore", scene: "breakfast" },
       { from: "sea-of-tiberias", to: "bethany-r", via: [[32.45, 35.30], [32.00, 35.27]], label: "Back in Jerusalem, Jesus leads them out as far as Bethany and is taken up into heaven", scene: "ascension" },
     ],

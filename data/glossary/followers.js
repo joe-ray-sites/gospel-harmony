@@ -70,6 +70,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Acts shows Peter leading the Jerusalem church, preaching at Pentecost and facing the same [[sanhedrin|Council]] that condemned Jesus. Early Christian writers place his martyrdom in Rome under Nero in the mid-60s AD; Origen, as quoted by Eusebius, records that he was crucified head downward at his own request. John 21:18–19 is read as Jesus foretelling that death.",
         ],
       },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "When the [[rich-young-ruler|rich man]] went away sad and Jesus said how hard it is for the rich to enter the kingdom, Peter spoke for the others, as he so often did: “Look, we have left everything and followed You.” In Matthew he adds the blunt question, “What then will there be for us?” Jesus did not rebuke him. He promised the Twelve that in the renewal of all things they would sit on twelve thrones judging the twelve tribes of Israel, and that everyone who had left home and family for His sake would receive a hundredfold – Mark adds, “along with persecutions” – and eternal life. Then He added a warning: “many who are first will be last, and the last will be first.”",
+        ],
+      },
     ],
     facts: [
       "Only John’s Gospel names Peter as the disciple who drew the sword, and names the injured servant as Malchus.",
@@ -114,6 +120,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "the disciple whom Jesus loved",
       "the one whom Jesus loved",
       { t: "the other disciple", in: ["jn 20"] },
+      { t: "John", in: ["mk 10:35", "mk 10:41"] },
     ],
     summary: "A Galilean fisherman and brother of James, John belonged to Jesus’ innermost circle. Christian tradition identifies him with “the disciple whom Jesus loved,” who leaned on Jesus at the supper, stood at the cross, and outran Peter to the empty tomb.",
     sections: [
@@ -155,6 +162,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "In Acts John appears alongside Peter, healing a lame man at the [[temple]] gate and standing before the [[sanhedrin|Council]]. Paul calls him one of the “pillars” of the Jerusalem church (Galatians 2:9). Tradition holds that he outlived the other apostles and died of old age at Ephesus. The prophet John of Revelation, exiled on Patmos, has also traditionally been identified with him, though that too is debated.",
         ],
       },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "With his brother [[james-zebedee|James]] – and in Matthew’s telling, their mother – John asked Jesus for the seats at His right and left in His glory, just after Jesus had spoken plainly of His coming death. The brothers said they could drink His cup, and Jesus told them they would. In John’s case tradition says it meant not martyrdom but long exile and suffering for his witness. The request roused the indignation of the other ten and drew from Jesus His saying that among His followers the greatest must be the servant of all.",
+        ],
+      },
     ],
     facts: [
       "The rumor that the beloved disciple would never die spread so widely that John’s Gospel stops to correct it (John 21:23).",
@@ -189,6 +202,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "James son of Zebedee",
       { t: "James", in: ["mk 13", "mk 14", "mk 1:29", "lk 5:10", "lk 6:14", "mk 5:37", "lk 8:51", "mt 17:1", "mk 9:2", "lk 9:28", "lk 9:54"] },
       "sons of Zebedee",
+      { t: "James", in: ["mk 10:35", "mk 10:41"] },
     ],
     summary: "A fisherman and brother of John (probably the elder), James was one of the three disciples closest to Jesus. He was with Him on the Mount of Olives and in Gethsemane, and later became the first of the Twelve to die for his faith.",
     sections: [
@@ -215,6 +229,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "In “Who Do You Say I Am?”",
         p: [
           "With [[peter]] and his brother John, James went up the mountain and saw Jesus [[transfiguration|transfigured]] – Luke says they saw “His glory” and the two men, [[moses|Moses]] and [[elijah|Elijah]], who spoke with Him about the “departure” He would accomplish at Jerusalem. Weeks later, as Jesus set out for Jerusalem through Samaria, a village refused Him, and James and John asked whether they should call down fire from heaven on it. Jesus rebuked them. The brothers who had seen His glory had not yet understood what kind of Messiah He was.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "Right after Jesus foretold His death for the third time, James and his brother John came to Him – in Matthew, with their mother ([[salome]]) speaking for them – and asked, “Grant that one of us may sit at Your right hand and the other at Your left in Your glory.” Jesus answered, “You do not know what you are asking. Can you drink the cup I will drink, or be baptized with the baptism I will undergo?” “We can,” they said. Jesus told them they would indeed share His cup, but that the places of honor were not His to give.",
+          "The two brothers worked as a pair, as they had when they wanted to call down fire on a Samaritan village (Luke 9:54), and their request set them against the rest of the Twelve: “the ten” were indignant. Jesus’ prophecy came true for James first. About AD 44 Herod Agrippa I had him put to death with the sword (Acts 12:2), the first of the Twelve to die for his faith – he drank the cup within fifteen years.",
         ],
       },
     ],
@@ -299,6 +320,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Absent when the risen Jesus first appears, he refuses to believe without touching the nail marks. A week later Jesus invites him to do just that, and Thomas answers, “My Lord and my God!” He is also among the seven fishing on the [[sea-of-tiberias|Sea of Tiberias]].",
         ],
       },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "Jesus and the disciples were across the Jordan, safe from the Jerusalem authorities, when word came that [[lazarus|Lazarus]] was ill. When Jesus said, “Let us go back to Judea,” the disciples protested that the Jews had just tried to stone Him there. It was Thomas, John says, who settled it: “Let us also go, so that we may die with Him.” His words are loyal and gloomy at once – he expected the worst and went anyway. They were also, in a way he could not know, close to the truth: the raising of Lazarus led directly to the council’s decision to put Jesus to death.",
+        ],
+      },
     ],
     facts: [
       "A strong ancient tradition says Thomas took the gospel to India; the St. Thomas Christians of Kerala trace their church to him.",
@@ -376,6 +403,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { t: "twelve of them", in: ["mk 3:14", "lk 6:13"] },
       { t: "the twelve", in: ["mk 3:16", "mt 10:2"] },
       { t: "His twelve disciples", in: ["mt 10:1", "mt 11:1"] },
+      { t: "the ten", in: ["mk 10:41", "mt 20:24"] },
+      { t: "The apostles", in: ["lk 17:5"] },
     ],
     summary: "The twelve men Jesus chose to be with Him and to send out as His messengers. This week they share His last meal, fail Him at His arrest, and – minus Judas, as “the Eleven” – become the first witnesses commissioned to carry His message.",
     sections: [
@@ -419,6 +448,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "How they worked together",
         p: [
           "Within the group was an inner circle – Peter, James and John, sometimes with Andrew – whom Jesus took aside at key moments. Peter usually spoke for the rest. Judas kept the common money bag. In Acts the Eleven choose Matthias to restore the number to twelve, and Peter and John lead the young church in Jerusalem.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "On this last journey Jesus repeatedly took the Twelve aside. When He set out to go back to Judea for [[lazarus|Lazarus]], they warned Him that He had nearly been stoned there, and [[thomas|Thomas]] spoke for them: “Let us also go, so that we may die with Him.” Afterward they withdrew with Him to [[ephraim|Ephraim]]. “The apostles” asked Him to increase their faith; they rebuked the people bringing [[children|little children]] and were rebuked in turn; and, after the rich man went away, they were astonished to hear that wealth was no passport to the kingdom.",
+          "Going up the road to Jerusalem, Jesus walked ahead of them; Mark says they were amazed and those who followed were afraid. For the third time He told them in detail what would happen – betrayal to the chief priests, condemnation, being handed over to the Gentiles, mocking, flogging, death and rising on the third day – and Luke says they understood none of it. Almost at once [[james-zebedee|James]] and [[john-apostle|John]] asked for the seats at His right and left, and “the ten” were indignant. Jesus called them together and gave them a different picture of greatness: not lording it over others as the rulers of the Gentiles did, but serving, “for even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”",
         ],
       },
     ],
@@ -516,7 +552,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Mary of Bethany",
     role: "Sister of Martha and Lazarus; anointed Jesus",
-    aliases: [{ t: "Mary", in: ["jn 11", "jn 12"] }],
+    aliases: [{ t: "Mary", in: ["jn 11", "jn 12"] }, { t: "Mary", in: ["lk 10:39-42"] }],
     summary: "Sister of Martha and Lazarus in the village of Bethany, Mary is remembered for sitting at Jesus’ feet to listen and, just before His final entry into Jerusalem, for pouring a pint of costly nard on His feet and wiping them with her hair.",
     sections: [
       {
@@ -537,6 +573,20 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "What kind of woman she was",
         p: [
           "Mary appears as quiet, devoted and unafraid of what others thought. Twice she is found at Jesus’ feet. Her extravagant gift seems to grasp what the disciples did not: that Jesus was about to die. That her act is told so differently from Judas’s calculation, in the same scene, is no accident in John’s storytelling.",
+        ],
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "Luke tells the story of the visit without naming the place – only “a village” – and introduces Mary simply as Martha’s sister, “who sat at the Lord’s feet listening to His message.” To sit at a teacher’s feet was the posture of a disciple: Paul says he was brought up “at the feet of Gamaliel” (Acts 22:3). It was not a place usually given to a woman, and Mary took it while the work of the house went on around her.",
+          "When [[martha|Martha]] asked Jesus to send her back to the kitchen, He refused: “Mary has chosen the good portion, and it will not be taken away from her.” The word “portion” can mean a share of food at a meal, and may be a gentle play on Martha’s many dishes. Mary says nothing at all in Luke’s scene; her listening is the whole of her part.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "John introduces the family through Mary – “Bethany, the village of Mary and her sister Martha” – and identifies her at once as the woman who would anoint the Lord (John 11:1–2). When Lazarus fell ill, the sisters sent word together, and when Jesus came, Mary stayed in the house among the mourners until [[martha|Martha]] came back and told her quietly, “The Teacher is here and is asking for you.” She rose at once, and the mourners from Jerusalem followed her, thinking she was going to weep at the tomb.",
+          "She fell at Jesus’ feet and said the same words her sister had said: “Lord, if You had been here, my brother would not have died.” Martha had gone on to argue and confess; Mary only wept. Seeing her weeping, and [[the-jews|the Jews]] who had come with her weeping too, Jesus was “deeply moved in spirit and troubled,” and He wept. John adds that many of the Jews “who had come to Mary” and saw what Jesus did believed in Him – her grief had brought the witnesses to the tomb.",
         ],
       },
     ],
@@ -571,9 +621,26 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "At the dinner six days before the Passover, “Martha served” – still the hostess, now honoring the man who gave her brother back.",
         ],
       },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "Luke says only that Jesus “entered a village where a woman named Martha welcomed Him into her home.” It is John who places the sisters at [[bethany|Bethany]], two miles from Jerusalem, and John who tells of their brother [[lazarus|Lazarus]]; Luke never mentions him. The home is called hers, which suggests that she was the elder sister or a widow, and the head of the household.",
+          "Hospitality to a teacher and His followers was a large undertaking, and Martha “was distracted by all the preparations.” She came to Jesus with a complaint that was also a request: “Lord, do You not care that my sister has left me to serve alone? Tell her to help me!” Jesus answered her gently, repeating her name: “Martha, Martha, you are worried and upset about many things. But only one thing is necessary.” He did not scold her service, which was a gift; He refused to let it crowd out the one thing needful, or to take that from [[mary-bethany|Mary]].",
+          "Martha is no less a disciple for being busy. She speaks freely to Jesus and expects Him to act – the same directness she will show at her brother’s tomb.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "When word came that Jesus was near, Martha did not wait in the house: she went out along the road to meet Him, while [[mary-bethany|Mary]] stayed at home. Her first words were a reproach and a hope in one breath: “Lord, if You had been here, my brother would not have died. But even now I know that God will give You whatever You ask of Him.” When Jesus said, “Your brother will rise again,” she answered with the common belief of the Pharisees and most Jews of her day, “in the resurrection at the last day.”",
+          "Jesus answered, “I am the resurrection and the life,” and asked, “Do you believe this?” Her reply is one of the fullest confessions in the Gospels: “Yes, Lord, I believe that You are the Christ, the Son of God, who was to come into the world” – words close to the purpose John gives for his whole book (John 20:31). Then she went to fetch her sister. At the tomb it was Martha, still the practical one, who objected to moving the stone – “by now he stinks… It has already been four days” – and Jesus reminded her: “Did I not tell you that if you believed, you would see the glory of God?”",
+        ],
+      },
     ],
     facts: [
       "John 11:5 names her first: “Jesus loved Martha and her sister and Lazarus.”",
+      "Manuscripts differ over Jesus’ words in Luke 10:42: the oldest papyri read “only one thing is necessary,” while some early codices read “few things are necessary, or only one.”",
+      "In Western tradition Martha became the patron saint of cooks and housekeepers. A medieval legend says she later sailed to Provence and tamed a dragon at Tarascon, where a church still bears her name.",
     ],
     connections: [
       { id: "mary-bethany", label: "Her sister" },
@@ -581,6 +648,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "peter", label: "Her confession of Jesus as the Christ echoes his" },
     ],
     refs: ["Luke 10:38–42", "John 11:17–27", "John 11:39", "John 12:2"],
+    debated: "Luke places the visit early in Jesus’ journey toward Jerusalem, in “a village” he does not name, while John puts the sisters at Bethany on the edge of the city. Some scholars conclude that Luke did not know where they lived, or that his travel narrative is arranged by theme rather than route; harmonies that set Luke 10 in Judea, as this one does, find no conflict. Interpreters also differ over whether the story sets contemplation above action, as many medieval readers took it, or simply refuses to let busy service crowd out listening to Jesus.",
   },
   {
     id: "lazarus",
@@ -588,7 +656,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Lazarus",
     role: "Friend of Jesus raised from the dead",
-    aliases: ["Lazarus"],
+    aliases: [{ t: "Lazarus", not: ["lk 16"] }],
     summary: "Brother of Martha and Mary in Bethany and a close friend of Jesus, Lazarus was raised after four days in the tomb. That miracle drew crowds to Jesus and, in John’s account, pushed the chief priests to plan His death – and Lazarus’s too.",
     sections: [
       {
@@ -610,9 +678,17 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Six days before the [[passover]], Lazarus reclined at a dinner in Jesus’ honor while Mary anointed Jesus’ feet. A large crowd came out to Bethany to see not only Jesus but Lazarus, and because many were believing in Jesus on his account, the [[chief-priests]] made plans to kill Lazarus as well. The next day, the crowd that had seen him raised spread the word as Jesus entered [[jerusalem]].",
         ],
       },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "The message about Lazarus reached Jesus across the Jordan, where He had withdrawn after the Jews of Jerusalem tried to stone Him. To go back to Bethany, less than two miles from the city, was to walk into danger, and the disciples said so; [[thomas|Thomas]] answered for them, “Let us also go, so that we may die with Him.” Jesus called Lazarus’ death a sleep from which He would wake him, and said He was glad for the disciples’ sake that He had not been there, “so that you may believe.”",
+          "The family acted together: the sisters sent the message jointly, each met Jesus with the same words – “Lord, if You had been here, my brother would not have died” – and the whole household was surrounded by mourners from Jerusalem. The raising is the last and greatest of the signs in the first half of John’s Gospel, and it turned the authorities’ hostility into a formal decision: the life given back to Lazarus set in motion the death of Jesus. Afterward Jesus withdrew to [[ephraim|Ephraim]], near the wilderness.",
+          "In the same months, by the harmony’s reckoning, Jesus told a parable about [[lazarus-beggar|another Lazarus]], a beggar who died at a rich man’s gate, ending with the words “they will not be persuaded even if someone rises from the dead.” In John 11 many who saw Lazarus come out believed, while others went straight to the Pharisees.",
+        ],
+      },
     ],
     facts: [
-      "He is a different man from the beggar Lazarus in Jesus’ parable of the rich man (Luke 16) – the only named character in any of Jesus’ parables.",
+      "He is a different man from [[lazarus-beggar|the beggar Lazarus]] in Jesus’ parable of the rich man (Luke 16) – the only named character in any of Jesus’ parables.",
       "The village of Bethany is now al-Eizariya, an Arabic name that comes from Lazarus; a tomb there has been shown as his since at least the fourth century.",
       "Eastern tradition says he later became bishop of Kition in Cyprus; the Church of Saint Lazarus in Larnaca, founded in the ninth century, stands over a tomb honored as his.",
     ],
@@ -623,6 +699,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "chief-priests", label: "Plotted to kill him as living evidence" },
       { id: "thomas", label: "Was willing to die going to Lazarus’s village" },
       { id: "john-apostle", label: "Some scholars suggest Lazarus, not John, was the “beloved disciple”" },
+      { id: "lazarus-beggar", label: "A different Lazarus: the beggar in Jesus’ parable" },
+      { id: "the-jews", label: "Mourned with his sisters; some believed, some reported to the Pharisees" },
     ],
     refs: ["John 11:1–44", "John 11:45–53", "John 12:1–2", "John 12:9–11", "John 12:17–18"],
     debated: "Only John tells this miracle; why Matthew, Mark and Luke omit so decisive an event is debated, with explanations ranging from protecting a living Lazarus to doubts about the story’s history.",
@@ -772,6 +850,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "If she is also the “sister” of [[mary-mother|Jesus’ mother]] in John 19:25, James and John were Jesus’ cousins – an attractive but uncertain link.",
         ],
       },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "On the road up to Jerusalem, just after Jesus had foretold His death for the third time, “the mother of Zebedee’s sons” came to Him with her sons, knelt, and asked that in His kingdom one might sit at His right hand and the other at His left. Matthew alone puts the request in her mouth; in Mark, [[james-zebedee|James]] and [[john-apostle|John]] ask for themselves. Jesus answered the sons, not the mother – “You do not know what you are asking. Can you drink the cup I am going to drink?” – and the other ten were indignant “with the two brothers.”",
+          "Her request was a mother’s ambition for her sons, and also a kind of faith: she believed Jesus would have a kingdom when most were wondering whether He would survive the journey. Matthew next mentions her at the cross, among the women “looking on from a distance” – where, as many have noted, the places at His right and left were taken by two criminals (Matthew 27:38, 56).",
+        ],
+      },
     ],
     facts: [
       "She is a different Salome from [[herodias-daughter|Herodias’s daughter]], whose name comes from Josephus; the Gospels never name that dancer.",
@@ -864,8 +949,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "John the Baptist",
       { t: "John son of Zechariah", in: ["lk 3:2"] },
       { t: "John", in: ["lk 1", "lk 3", "jn 1", "jn 3", "jn 4:1", "mt 3", "mt 4:12", "mk 1:1-14", "mt 21", "mk 11", "lk 20", "jn 5:33-36", "mt 11:2-18", "mt 14", "mk 6:14-29", "lk 7:18-35", "lk 9:7-9"] },
+      { t: "John", in: ["lk 11:1"] },
       { t: "the baby", in: ["lk 1:41-44"] },
       { t: "prophet of the Most High", in: ["lk 1:76"] },
+      { t: "John", in: ["jn 10:40-41", "lk 16:16"] },
     ],
     summary: "Son of the priest Zechariah and Elizabeth, born about six months before Jesus, John became the desert prophet who called Israel to repent, baptized crowds in the Jordan – Jesus among them – and pointed his own disciples to Jesus as “the Lamb of God.” Herod Antipas imprisoned him for condemning his marriage to Herodias and later had him beheaded. In Passion Week, Jesus turns the authorities’ challenge back on them with a question about John’s baptism.",
     sections: [
@@ -944,6 +1031,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "What kind of man he was",
         p: [
           "John was fearless, austere and utterly without self-promotion. He told crowds and religious leaders alike that they were in danger, and told a ruler to his face that his marriage was wrong. Yet his whole ministry pointed away from himself: he sent his followers to Jesus and rejoiced when they went. From prison, Matthew and Luke say, he sent disciples to ask Jesus, “Are You the One who was to come?” – a moment of doubt or impatience that Jesus answered gently, before saying that no one born of women was greater than John.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "John had been dead for some time, but his memory went before Jesus. When Jesus withdrew across the Jordan to the place where John had first baptized, many came to Him there and said, “Although John never performed a sign, everything he said about this man was true” – and many believed. In Luke Jesus speaks of John as the hinge of history: “The Law and the Prophets were proclaimed until John. Since that time, the gospel of the kingdom of God is being preached.”",
         ],
       },
     ],
@@ -1063,6 +1156,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "When the [[pharisees]] objected to the disciples picking grain on the [[sabbath|Sabbath]], Jesus pointed to David. Fleeing from Saul, hungry, he went into the house of God at Nob and ate the consecrated bread, which only priests were allowed to eat, and shared it with his men (1 Samuel 21:1–6). Scripture tells the story without blame. Mark names the high priest as [[abiathar]]; Matthew adds that the priests themselves work in the temple on the Sabbath, and that “One greater than the temple is here.”",
         ],
       },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "At the Feast of Tabernacles some in the crowd said of Jesus, “This is the Christ,” but others objected: “How can the Christ come from Galilee? Doesn’t the Scripture say that the Christ will come from the line of David and from [[bethlehem|Bethlehem]], the village where David lived?” They had the Scriptures right (Micah 5:2; 2 Samuel 7:12–16) and the facts wrong, at least as Matthew and Luke tell them: Jesus was of David’s line and born in Bethlehem. John lets the irony stand without comment.",
+        ],
+      },
     ],
     facts: [
       "The Tel Dan inscription, found in northern Israel in 1993, mentions the “House of David” – the earliest known reference to him outside the Bible.",
@@ -1071,8 +1170,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "scribes", label: "Taught that the Messiah would be his son" },
       { id: "pharisees", label: "Jesus questioned them about “David’s son”" },
       { id: "abiathar", label: "His priest, named by Jesus in the grainfield dispute" },
+      { id: "bethlehem", label: "His village, where the crowd expected the Christ to come from" },
     ],
-    refs: ["Matthew 21:9", "Matthew 21:15", "Mark 11:10", "Matthew 22:41–46", "Mark 12:35–37", "Luke 20:41–44", "Matthew 12:1–8", "Mark 2:23–28", "Luke 6:1–5", "1 Samuel 21:1–6"],
+    refs: ["John 7:40–43", "Micah 5:2", "Matthew 21:9", "Matthew 21:15", "Mark 11:10", "Matthew 22:41–46", "Mark 12:35–37", "Luke 20:41–44", "Matthew 12:1–8", "Mark 2:23–28", "Luke 6:1–5", "1 Samuel 21:1–6"],
   },
   {
     id: "moses",
@@ -1110,6 +1210,20 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Moses is named twice more in this story. Jesus quoted his commandment to honor father and mother against the rule of Corban, and in the synagogue at Capernaum, when the crowd recalled the [[manna]] their fathers ate in the wilderness, Jesus answered, “It was not Moses who gave you the bread from heaven, but it is My Father.”",
         ],
       },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "At the Feast of Tabernacles Jesus turned Moses against His accusers: “Has not Moses given you the law? Yet not one of you keeps it. Why are you trying to kill Me?” He reminded them that they circumcised a boy on the [[sabbath|Sabbath]] when the eighth day fell on it, so that the law of Moses would not be broken – how could they be angry with Him for making a whole man well on the Sabbath? Circumcision itself, He added, came not from Moses but from the patriarchs.",
+          "Moses was the authority everyone appealed to. The [[scribes]] and [[pharisees|Pharisees]] brought the [[woman-caught-adultery|woman caught in adultery]] with the words, “In the Law Moses commanded us to stone such a woman.” The men who questioned the [[man-born-blind|man born blind]] drew the line between themselves and him: “You are His disciple; we are disciples of Moses. We know that God spoke to Moses, but we do not know where this man is from.” And in Luke the [[expert-in-law|expert in the law]] answered Jesus’ question, “What is written in the Law?”, with two commands from Moses’ books.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "When [[pharisees|Pharisees]] tested Jesus on divorce, He asked, “What did Moses command you?” They pointed to Moses’ permission to write a certificate of divorce (Deuteronomy 24:1–4). Jesus answered that Moses wrote it “because of your hardness of heart,” and went back behind Moses to Genesis: “from the beginning of creation, ‘God made them male and female.’” He treated Moses’ law as a concession to human failure, not a statement of God’s original purpose.",
+          "In the parable of the rich man and [[lazarus-beggar|Lazarus]], Abraham refuses to send anyone back from the dead: the rich man’s brothers “have Moses and the Prophets; let your brothers listen to them.” And when the [[rich-young-ruler|rich man]] asked how to inherit eternal life, Jesus pointed him first to the commandments given through Moses.",
+        ],
+      },
     ],
     facts: [
       "Carved stone seats found in ancient synagogues such as Chorazin are often linked with the phrase “Moses’ seat.”",
@@ -1128,8 +1242,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "peter", label: "Saw him at the Transfiguration" },
       { id: "james-zebedee", label: "Saw him at the Transfiguration" },
       { id: "john-apostle", label: "Saw him at the Transfiguration" },
+      { id: "man-born-blind", label: "His questioners called themselves Moses’ disciples" },
+      { id: "woman-caught-adultery", label: "Her accusers appealed to his Law" },
     ],
-    refs: ["John 1:45", "John 3:14", "Deuteronomy 18:15–18", "Numbers 21:8–9", "Matthew 22:23–33", "Mark 12:18–27", "Luke 20:27–40", "Matthew 23:2", "Luke 24:27", "Luke 24:44", "Mark 1:44", "John 5:45–47", "Leviticus 14:1–32", "Mark 9:2–8", "Luke 9:30–31", "Mark 7:10", "John 6:31–32", "Exodus 34:29–35", "Deuteronomy 18:15"],
+    refs: ["John 7:19–23", "John 8:5", "John 9:28–29", "John 1:45", "John 3:14", "Deuteronomy 18:15–18", "Numbers 21:8–9", "Matthew 22:23–33", "Mark 12:18–27", "Luke 20:27–40", "Matthew 23:2", "Luke 24:27", "Luke 24:44", "Mark 1:44", "John 5:45–47", "Leviticus 14:1–32", "Mark 9:2–8", "Luke 9:30–31", "Mark 7:10", "John 6:31–32", "Exodus 34:29–35", "Deuteronomy 18:15"],
   },
   {
     id: "isaiah",

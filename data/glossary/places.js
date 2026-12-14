@@ -26,6 +26,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Galilean ministry", p: [
         "Even while Jesus worked in Galilee, Jerusalem was not far from view. John says he went up for “a feast of the Jews” and healed a man at the Pool of [[bethesda|Bethesda]], near the [[sheep-gate|Sheep Gate]] (John 5:1–9); the healing on the Sabbath led the Jerusalem authorities to seek his death. Back in Galilee, crowds came “from Jerusalem” to hear him (Mark 3:8), and Luke notes that Pharisees and teachers of the law from Jerusalem sat watching while he taught and forgave a paralyzed man (Luke 5:17).",
       ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "Luke keeps the city in view throughout the journey. Jesus teaches “as He made His way toward Jerusalem” (Luke 13:22); warned that Herod wants to kill him, he answers that “it is not admissible for a prophet to perish outside of Jerusalem,” and laments, “O Jerusalem, Jerusalem, who kills the prophets… how often I have longed to gather your children together as a hen gathers her chicks under her wings, but you were unwilling!” (Luke 13:33–34). Matthew sets the same lament in the temple in the last week (Matthew 23:37).",
+        "Luke marks the stages: “on His way to Jerusalem” along the border of Samaria and Galilee (17:11), “we are going up to Jerusalem” (18:31), and at Jericho “He was near Jerusalem and they thought the kingdom of God would appear imminently” (19:11). Mark and Matthew have the same third prediction “as they were going up the road to Jerusalem,” with Jesus walking ahead and the disciples afraid (Mark 10:32–34; Matthew 20:17–19). Pilgrims always went “up” to Jerusalem; from [[jericho|Jericho]] the climb was more than 3,000 feet. Meanwhile John tells of [[bethany|Bethany]], “a little less than two miles” from the city, where the raising of Lazarus moved the city’s rulers to plan Jesus’ death (John 11:18, 47–53).",
+      ]},
       { h: "In “Who Do You Say I Am?”", p: [
         "Jerusalem casts its shadow over this story. Pharisees and scribes came “from Jerusalem” to question Jesus about the tradition of the elders (Mark 7:1). After Peter’s confession Jesus began to show the disciples “that He must go to Jerusalem and suffer many things” (Matthew 16:21), and at the Transfiguration Moses and Elijah spoke of the departure “He was about to accomplish at Jerusalem” (Luke 9:31). Luke marks the turn with a solemn phrase, literally “he set his face to go to Jerusalem” (Luke 9:51; compare Isaiah 50:7), and from there his Gospel becomes a long journey toward the city. In John, Jesus goes up to the Feast of Tabernacles “not publicly, but in secret” (John 7:10).",
       ]},
@@ -66,6 +70,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Bethany frames the whole week. Here Jesus raised [[lazarus|Lazarus]] (John 11), the sign that, John says, moved the authorities to plot his death. Six days before Passover he returned for a dinner in his honor, and [[mary-bethany|Mary]] anointed him with costly [[nard]] (John 12:1–8); Matthew and Mark place an anointing at the home of [[simon-leper|Simon the leper]] (Matthew 26:6–13; Mark 14:3–9).",
         "Each evening Jesus went out to Bethany with the Twelve and returned to the city each morning (Matthew 21:17; Mark 11:11–12). After the resurrection, Luke says, Jesus led the disciples “as far as Bethany,” blessed them, and was carried up into heaven (Luke 24:50–51).",
       ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "John calls Bethany “the village of Mary and her sister Martha” (John 11:1). The sisters sent word across the Jordan to Jesus that Lazarus was ill. He waited two days, then said, “Let us go back to Judea,” though the disciples reminded him that he had nearly been stoned there; Thomas answered, “Let us also go, so that we may die with Him” (John 11:6–16). By the time he arrived Lazarus had been four days in the [[lazarus-tomb|tomb]].",
+        "John adds that Bethany was “near Jerusalem, a little less than two miles away,” to explain why “many of the Jews” had come out from the city to comfort the sisters (John 11:18–19). The village’s nearness turned a family’s grief into a public event: some of the mourners saw Lazarus come out and believed, and others reported it to the Pharisees, which led to the council meeting that decided Jesus’ death (John 11:45–53).",
+      ]},
       { h: "Today", p: [
         "The site is today’s Palestinian town of al-Eizariya, a name that comes from the Byzantine “Lazarium,” the place of Lazarus. Eusebius, writing in the early 300s, located Bethany at the second milestone from Jerusalem, and pilgrims such as Egeria visited a church there in the late 300s. The identification is considered secure.",
         "Visitors can descend a steep, narrow stairway into the rock-cut “Tomb of Lazarus” and see the Franciscan Church of St. Lazarus (1954), built over the remains of earlier Byzantine and Crusader churches. The modern separation barrier now cuts Bethany off from Jerusalem, so the short walk Jesus took daily has become a long detour by road.",
@@ -83,6 +91,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "mary-bethany", label: "Lived here; anointed Jesus’ feet" },
       { id: "simon-leper", label: "Hosted Jesus at his house here" },
       { id: "bethany-beyond", label: "A different Bethany, by the Jordan" },
+      { id: "lazarus-tomb", label: "The tomb shown here as Lazarus’s" },
     ],
     refs: ["John 11:1–44", "John 12:1–11", "Matthew 21:17", "Mark 14:3–9", "Luke 24:50–51"],
   },
@@ -175,6 +184,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "When the [[pharisees|Pharisees]] accused his disciples of breaking the Sabbath, Jesus pointed out that “on the Sabbath the priests in the temple break the Sabbath and yet are innocent,” since the Law required extra offerings that day (Numbers 28:9–10), and added, “One greater than the temple is here” (Matthew 12:5–6). He also recalled the [[consecrated-bread|consecrated bread]] that David ate, bread kept for the priests on the sanctuary table.",
         "The temple stood in the background of other healings too. Jesus sent the cleansed leper to the priest with the offering the Law required (Mark 1:44), offerings made at the temple, and after the healing at [[bethesda|Bethesda]] he found the man “at the temple” (John 5:14).",
       ]},
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "Most of John 7–10 takes place in the temple courts. About halfway through the Feast of [[tabernacles|Tabernacles]] Jesus went up and taught there, and his hearers wondered how he knew so much without having studied (John 7:14–15). He taught “near the [[treasury]],” in the court where the feast’s great lamps stood, and said, “I am the light of the world” (John 8:12, 20). When he said, “before Abraham was born, I am,” his hearers picked up stones, but “Jesus was hidden and went out of the temple area” (John 8:59).",
+        "Months later, at the Feast of [[dedication-feast|Dedication]], which remembered the cleansing and rededication of this temple by the Maccabees, Jesus was walking in [[solomons-colonnade|Solomon’s Colonnade]] when the Jews surrounded him and demanded, “If You are the Christ, tell us plainly” (John 10:22–24).",
+      ]},
       { h: "Today", p: [
         "The Romans destroyed the Temple in AD 70, about forty years after Jesus’ prophecy. Herod’s platform survives as the Temple Mount (in Arabic, the Haram al-Sharif), now crowned by the Dome of the Rock (completed 691/692) and al-Aqsa Mosque. Its retaining walls still stand, most famously the Western Wall, a place of Jewish prayer.",
         "At the southwest corner, excavations since 1968 uncovered a Herodian street buried under huge stones toppled from the walls in AD 70, a vivid echo of Jesus’ words. Visitors can also climb the broad Southern Steps where pilgrims once entered. Two of the Greek warning inscriptions have been found, one complete (1871) and one partial (1935).",
@@ -193,6 +206,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "zechariah", label: "Saw Gabriel in its sanctuary" },
       { id: "simeon", label: "Held the infant Jesus in its courts" },
       { id: "money-changers", label: "Traded in its courts until Jesus drove them out" },
+      { id: "solomons-colonnade", label: "Its eastern portico" },
+      { id: "dedication-feast", label: "The feast of its rededication" },
     ],
     refs: ["Luke 1:8–22", "Luke 2:22–38", "Luke 2:41–51", "Matthew 4:5–7", "Luke 4:9–12", "John 2:13–22", "Matthew 21:12–16", "Mark 13:1–2", "Luke 21:5–6", "Mark 14:58", "Matthew 27:51", "Luke 24:53"],
     debated: "Most scholars place the sanctuary itself where the Dome of the Rock now stands, but its precise position on the platform is still debated. Scholars also differ over whether Jesus cleared the temple once, with John moving the event to the start of his Gospel, or twice, at the beginning and end of his ministry.",
@@ -212,6 +227,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Passion story", p: [
         "Sitting opposite the treasury, Jesus watched rich people give large sums and a poor widow put in two small copper coins, “all she had to live on” (Mark 12:41–44). Days later, Judas flung his [[thirty-silver|thirty pieces of silver]] into the temple, and the [[chief-priests|chief priests]] ruled that blood money could not go into the treasury, buying the [[field-of-blood|potter’s field]] instead (Matthew 27:6–7).",
       ]},
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "At the Feast of [[tabernacles|Tabernacles]] Jesus spoke “while teaching in the temple courts, near the treasury. Yet no one seized Him, because His hour had not yet come” (John 8:20). If the offering chests stood in the Court of the Women, as the Mishnah implies, this was the busy court where women as well as men could gather, and where the feast’s great golden lamps were lit at night, just after Jesus had said, “I am the light of the world” (John 8:12; see [[light-of-the-world]]).",
+      ]},
     ],
     facts: [
       "Matthew’s word for the treasury, korbanas, is related to “Corban,” an offering dedicated to God (Mark 7:11).",
@@ -221,7 +239,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "chief-priests", label: "Its guardians" },
       { id: "thirty-silver", label: "Money they refused to accept into it" },
     ],
-    refs: ["Mark 12:41–44", "Luke 21:1–4", "Matthew 27:3–7"],
+    refs: ["Mark 12:41–44", "Luke 21:1–4", "Matthew 27:3–7", "John 8:12–20"],
   },
   {
     id: "kidron",
@@ -514,6 +532,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "nicodemus", label: "Helped bury Jesus here" },
       { id: "mary-magdalene", label: "First to find it empty" },
       { id: "golgotha", label: "The crucifixion site nearby" },
+      { id: "lazarus-tomb", label: "The tomb Lazarus came out of" },
     ],
     refs: ["Matthew 27:57–28:10", "Mark 15:42–16:8", "Luke 23:50–24:12", "John 19:38–20:18"],
     debated: "The Church of the Holy Sepulchre has the strongest claim; most archaeologists reject the Garden Tomb as a first-century tomb.",
@@ -594,6 +613,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "For a season Galilee was the stage for nearly everything. Jesus “went throughout Galilee, teaching in their [[synagogue|synagogues]], preaching the gospel of the kingdom, and healing every disease” (Matthew 4:23), walking from village to village, since that, he said, “is why I have come” (Mark 1:38). News spread “through the whole region of Galilee” (Mark 1:28) and beyond, until crowds came from [[judea|Judea]], [[jerusalem|Jerusalem]], [[idumea|Idumea]], the land [[perea|beyond the Jordan]] and the coast of [[tyre-sidon|Tyre and Sidon]] (Mark 3:7–8).",
         "Galilee was also where opposition gathered. After the healing of the withered hand, the [[pharisees|Pharisees]] began plotting with the [[herodians|Herodians]], supporters of Galilee’s ruler [[herod-antipas|Herod Antipas]], how they might kill Jesus (Mark 3:6).",
       ]},
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "In Jerusalem, Jesus’ Galilean background counted against him. “How can the Christ come from Galilee?” some asked (John 7:41). When [[nicodemus|Nicodemus]] urged that Jesus be given a hearing, the Pharisees retorted, “Aren’t you also from Galilee? Look into it, and you will see that no prophet comes out of Galilee” (John 7:52), though the prophet [[jonah|Jonah]] came from Gath-hepher in Galilee (2 Kings 14:25).",
+        "In Luke some people told Jesus about “the Galileans whose blood Pilate had mixed with their sacrifices,” apparently pilgrims killed while offering at the temple; no other source records the incident. Jesus asked whether they were worse sinners than other Galileans, and warned, “unless you repent, you too will all perish” (Luke 13:1–3).",
+      ]},
     ],
     facts: [
       "Nazareth lies roughly 65 miles (105 km) north of Jerusalem as the crow flies.",
@@ -608,7 +631,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "mary-magdalene", label: "Followed Jesus from Galilee" },
       { id: "zebulun-naphtali", label: "Its old tribal lands" },
     ],
-    refs: ["Mark 1:9", "Mark 1:14–15", "Matthew 4:23–25", "Mark 1:39", "Mark 3:7–8", "Matthew 4:12–16", "Luke 4:14", "John 2:1–12", "John 4:43–45", "Matthew 26:32", "Matthew 28:7–10", "Matthew 28:16–20", "Luke 23:5–7", "Luke 23:49–55"],
+    refs: ["Mark 1:9", "Mark 1:14–15", "Matthew 4:23–25", "Mark 1:39", "Mark 3:7–8", "Matthew 4:12–16", "Luke 4:14", "John 2:1–12", "John 4:43–45", "Matthew 26:32", "Matthew 28:7–10", "Matthew 28:16–20", "Luke 23:5–7", "Luke 23:49–55", "John 7:41–52", "Luke 13:1–3"],
   },
   {
     id: "sea-of-tiberias",
@@ -734,6 +757,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "In the Galilean ministry", p: [
         "People came to Jesus in Galilee from Judea (Mark 3:7; Luke 5:17), and the royal official went to him when he heard that Jesus “had come from Judea to Galilee” (John 4:47). Luke 4:44 says that Jesus “continued to preach in the synagogues of Judea,” though the scenes around it are in Galilee. Luke probably uses “Judea” in its broad sense, for the whole land of the Jews; some manuscripts read “Galilee” instead, likely a scribe’s correction.",
+      ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "Mark says that Jesus “went into the region of Judea, beyond the Jordan” (Mark 10:1), and Matthew “into the region of Judea beyond the Jordan” (Matthew 19:1). Strictly, the land east of the river was [[perea|Perea]], ruled by Herod Antipas, not the Roman province. The phrase may describe a route, through Perea and into Judea, or use “Judea” loosely for the Jewish homeland. The manuscripts of Mark differ here: the oldest read “Judea and beyond the Jordan,” others “through the region beyond the Jordan.”",
+        "In John, Judea is the place of danger. When Jesus says, “Let us go back to Judea,” the disciples object, “Rabbi, the Jews just tried to stone You, and You are going back there?” (John 11:7–8). After the council’s decision he withdraws again, to [[ephraim|Ephraim]] near the wilderness.",
       ]},
     ],
     facts: [

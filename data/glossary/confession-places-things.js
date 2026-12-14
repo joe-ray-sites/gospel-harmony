@@ -539,7 +539,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "The Feast of Tabernacles",
     role: "The autumn harvest feast of booths",
-    aliases: ["Feast of Tabernacles", { t: "shelters", in: ["mt 17:4", "mk 9:5", "lk 9:33"] }],
+    aliases: ["Feast of Tabernacles", { t: "shelters", in: ["mt 17:4", "mk 9:5", "lk 9:33"] }, { t: "feast", in: ["jn 7:11", "jn 7:14"] }, { t: "last and greatest day of the feast", in: ["jn 7:37"] }],
     summary: "Sukkot, or Booths, the joyful autumn pilgrimage feast at the end of the harvest, when Israel lived for seven days in shelters of branches to remember the wilderness. John 7 sets the next stage of Jesus’ ministry at this feast in Jerusalem, and Peter’s offer of “three shelters” at the Transfiguration uses the same word.",
     sections: [
       { h: "What it was", p: [
@@ -549,6 +549,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "Why it matters here", p: [
         "“The Jewish Feast of Tabernacles was near” (John 7:2). Jesus’ [[jesus-brothers|brothers]], who did not believe in him, urged him to go up to Judea and show himself. He refused, “My time has not yet come,” then went up later, “not publicly, but in secret” (John 7:8–10). At the feast that follows, he will speak of living water and the light of the world, using the feast’s own symbols.",
         "On the mountain of the [[transfiguration|Transfiguration]] Peter offered to “put up three shelters,” Greek skēnai, one each for Jesus, Moses and Elijah (Mark 9:5). Booths of branches were what Israel built at this feast, and the Greek name of the feast in John 7:2 is Skēnopēgia, “putting up of shelters.” Some scholars think the Transfiguration took place near the time of the feast, or that Peter thought the age to come, often pictured with Tabernacles imagery, had arrived. Others think he simply wanted to honor the visitors and prolong the moment.",
+      ]},
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "The Jews looked for Jesus “at the feast,” and about halfway through it he went up to the temple courts and began to teach (John 7:11, 14). Much of what he says in John 7–8 can be heard against the feast’s own rites. The Mishnah (c. AD 200) says that on each of the seven mornings a priest filled a golden flagon at the Pool of [[siloam|Siloam]] and brought it up through the Water Gate to blasts of the shofar, and poured the water, with wine, into silver bowls at the altar (Sukkah 4:9). The rite was linked with prayer for the winter rains and with Isaiah 12:3, “With joy you will draw water from the springs of salvation.” “Anyone who has not seen the rejoicing at the place of water-drawing,” the Mishnah says, “has never seen rejoicing in his life” (Sukkah 5:1).",
+        "“On the last and greatest day of the feast, Jesus stood up and called out in a loud voice, ‘If anyone is thirsty, let him come to Me and drink’” (John 7:37; see [[living-water]]). At night the Court of the Women blazed with the light of great golden lampstands, and in the temple courts, near the [[treasury]], Jesus said, “I am the light of the world” (John 8:12; see [[light-of-the-world]]). The feast remembered Israel in the wilderness, given water from the rock and led by a pillar of fire; Jesus offers himself as both.",
       ]},
     ],
     facts: [
@@ -563,8 +567,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "temple", label: "Center of its rites" },
       { id: "passover", label: "Another pilgrimage feast" },
       { id: "wilderness", label: "The years it remembers" },
+      { id: "siloam", label: "Source of the water poured out at the feast" },
+      { id: "living-water", label: "Jesus’ cry on the last day" },
+      { id: "light-of-the-world", label: "Spoken against the feast’s lamps" },
     ],
-    refs: ["John 7:2–10", "Leviticus 23:33–43", "Deuteronomy 16:13–15", "Zechariah 14:16–19", "Nehemiah 8:13–18", "Mark 9:5"],
-    debated: "Whether Peter’s “shelters” mean that the Transfiguration happened at the Feast of Tabernacles (as Harald Riesenfeld and others argued), or carry only a general echo of the feast, or none at all, is disputed. The six days in Mark 9:2 have also been linked to the interval between the Day of Atonement and Tabernacles, though this is speculative.",
+    refs: ["John 7:2–10", "Leviticus 23:33–43", "Deuteronomy 16:13–15", "Zechariah 14:16–19", "Nehemiah 8:13–18", "Mark 9:5", "John 7:11–52", "John 8:12–20"],
+    debated: "Whether Peter’s “shelters” mean that the Transfiguration happened at the Feast of Tabernacles (as Harald Riesenfeld and others argued), or carry only a general echo of the feast, or none at all, is disputed. The six days in Mark 9:2 have also been linked to the interval between the Day of Atonement and Tabernacles, though this is speculative. Which day was “the last and greatest day of the feast” in John 7:37 is also debated: the seventh day, when according to the Mishnah the priests circled the altar seven times and the water was poured out for the last time, or the eighth day of solemn assembly, when there was no water rite (Sukkah 4:1, 4:5).",
   },
 ]);

@@ -166,7 +166,22 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "Here the Sabbath is quieter. Back in [[nazareth|Nazareth]], “when the Sabbath came, He began to teach in the synagogue” (Mark 6:2), as any respected man might be invited to do, and the town’s offense at him had nothing to do with Sabbath rules. Just before this story, though, Matthew sets Jesus’ invitation to take his easy [[yoke]] and find rest directly before two Sabbath disputes (Matthew 11:28–12:14).",
         ]
-      }
+      },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "At the Feast of Tabernacles Jesus defended his Sabbath healing at [[bethesda|Bethesda]] by pointing to [[circumcision]]: a boy was circumcised on the eighth day even when it fell on a Sabbath, so that the law would not be broken. “Why are you angry with Me for making the whole man well on the Sabbath?” (John 7:22–23).",
+          "The man born blind was healed on a Sabbath, and Jesus had made mud to do it. The Mishnah’s list of thirty-nine kinds of work forbidden on the Sabbath includes kneading (Shabbat 7:2), and some Pharisees concluded, “This man is not from God, for He does not keep the Sabbath,” while others asked how a sinner could perform such signs (John 9:14–16).",
+          "In Luke, after Jesus healed a woman bent double for eighteen years, a synagogue leader told the crowd to come for healing on the six working days. Jesus answered that each of them untied his ox or donkey on the Sabbath to lead it to water; should not “this daughter of Abraham,” whom Satan had kept bound, be released on the Sabbath day? (Luke 13:10–17).",
+        ]
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "“One Sabbath, Jesus went to eat in the home of a leading Pharisee, and those in attendance were watching Him closely.” In front of him was a [[man-with-dropsy|man with dropsy]]. Jesus asked the lawyers and Pharisees, “Is it lawful to heal on the Sabbath or not?” They said nothing; he healed the man and asked, “Which of you whose son or ox falls into a pit on the Sabbath day will not immediately pull him out?” (Luke 14:1–5). Sabbath meals were often the week’s best, prepared the day before, and the [[banquet]] sayings that follow belong to the same dinner.",
+          "Jesus’ question assumes that most of his hearers would rescue a child or an animal. Opinion was not unanimous: the Damascus Document, found among the Dead Sea Scrolls, forbids lifting an animal out of a pit on the Sabbath (CD 11.13–14), though it allows a human being to be helped out of water.",
+        ]
+      },
     ],
     facts: [
       "Jesus told his followers to pray that their flight from Judea would not fall “on the Sabbath” (Matthew 24:20), when travel was restricted.",
@@ -181,7 +196,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "bethesda", label: "A Sabbath healing" },
       { id: "son-of-man", label: "“Lord even of the Sabbath”" }
     ],
-    refs: ["Exodus 20:8–11", "Mark 1:21–34", "Mark 2:23–3:6", "John 5:1–18", "Jeremiah 17:21–22", "Mark 16:1–2", "Luke 23:54–56", "John 19:31"]
+    refs: ["Exodus 20:8–11", "Mark 1:21–34", "Mark 2:23–3:6", "John 5:1–18", "Jeremiah 17:21–22", "Mark 16:1–2", "Luke 23:54–56", "John 19:31", "John 7:21–24", "John 9:13–16", "Luke 13:10–17"]
   },
   {
     id: "denarius",
@@ -212,6 +227,19 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "At the feeding of the five thousand the disciples asked whether they should spend “two hundred denarii” on bread (Mark 6:37), about eight months’ wages, and Philip said even that would not be enough (John 6:7). In the parable of the unmerciful servant, a fellow servant owed “a hundred denarii,” a real but manageable debt beside the master’s ten thousand [[talent|talents]] (Matthew 18:28).",
         ]
       },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "The Good Samaritan gave the innkeeper “two denarii,” two days’ wages for a laborer, to look after the wounded man, and promised to repay any further expense on his return (Luke 10:35; see [[samaritan-inn]]).",
+        ]
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "In Matthew’s parable of the workers in the vineyard, a landowner hires laborers at dawn for “a denarius for the day,” and others at the third, sixth, ninth and eleventh [[hours|hours]]. At evening, as the Law required wages to be paid before sunset (Deuteronomy 24:15), everyone receives a denarius, starting with those who came last. Those who had “borne the burden and the scorching heat of the day” complain, and the owner answers, “Did you not agree with me on one denarius?… Or are you envious because I am generous?” (Matthew 20:1–15). Many interpreters note that a day’s wage was what a laborer’s household needed to live on, so the latecomers were given what they needed, not what they had earned.",
+          "Luke’s parables on the journey use Greek money instead: the woman’s lost coin is a drachma, of about the same value (see [[lost-and-found]]), and the nobleman’s servants are each given a [[mina]], worth a hundred of them.",
+        ]
+      },
     ],
     facts: [
       "The poor widow’s two coins “amounted to a small fraction of a denarius” (Mark 12:42) – a quadrans, one sixty-fourth of it.",
@@ -222,9 +250,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "caesar", label: "The emperor whose image it bore" },
       { id: "pharisees", label: "Brought the tax question" },
       { id: "herodians", label: "Joined the trap over taxes" },
-      { id: "judas", label: "Priced Mary’s perfume at 300 denarii" }
+      { id: "judas", label: "Priced Mary’s perfume at 300 denarii" },
+      { id: "mina", label: "Worth a hundred denarii" }
     ],
-    refs: ["Matthew 20:2", "Matthew 22:15–22", "Mark 12:13–17", "Luke 20:20–26", "Mark 14:5", "Mark 6:37", "John 6:7", "Matthew 18:28"]
+    refs: ["Matthew 20:1–16", "Matthew 22:15–22", "Mark 12:13–17", "Luke 20:20–26", "Mark 14:5", "Mark 6:37", "John 6:7", "Matthew 18:28"]
   },
   {
     id: "thirty-silver",
@@ -292,10 +321,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       },
     ],
     facts: [
-      "Luke’s similar parable (19:11–27) uses the mina, one-sixtieth of a talent – a much smaller sum."
+      "Luke’s similar parable (19:11–27) uses the [[mina]], one-sixtieth of a talent – a much smaller sum."
     ],
     connections: [
-      { id: "denarius", label: "Worth about 6,000 of them" }
+      { id: "denarius", label: "Worth about 6,000 of them" },
+      { id: "mina", label: "One-sixtieth of a talent" }
     ],
     refs: ["Matthew 25:14–30", "Luke 19:11–27", "Matthew 18:21–35"]
   },
@@ -406,7 +436,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Crucifixion",
     role: "Rome’s most shameful form of execution",
-    aliases: [{ t: "cross", not: ["mt 8:18", "mk 4:35", "lk 8:22"] }, "crucified", "crucify", "Crucify"],
+    aliases: [{ t: "cross", not: ["mt 8:18", "mk 4:35", "lk 8:22", "lk 16:26"] }, "crucified", "crucify", "Crucify"],
     summary: "Execution by fastening a person to a wooden stake or cross to die slowly in public. Rome reserved it chiefly for slaves, rebels, and violent criminals – a punishment designed to terrify onlookers and strip the victim of all honor.",
     sections: [
       {
@@ -433,6 +463,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "In “Who Do You Say I Am?”",
         p: [
           "Long before the crucifixion, just after Peter’s confession, Jesus said, “If anyone wants to come after Me, he must deny himself and take up his cross and follow Me” (Mark 8:34). Every listener in Roman Palestine knew what it meant: a condemned man carried his own crossbeam to the place of execution, as Jesus himself later would (John 19:17). Josephus says that after the uprisings of 4 BC the Roman governor Varus crucified two thousand Jews (Antiquities 17.295). Luke adds “daily” (Luke 9:23), applying the saying to the ongoing life of discipleship.",
+        ]
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "To the large crowds traveling with him Jesus said, “whoever does not carry his cross and follow Me cannot be My disciple,” and told them to count the cost, like a man building a tower or a king going to war (Luke 14:27–33). On the road up to Jerusalem, Matthew’s version of the third prediction names the death itself for the first time: the Son of Man will be handed over “to the Gentiles to be mocked and flogged and crucified” (Matthew 20:19). Crucifixion was a Roman punishment, so the words already imply that the Jewish authorities would hand him to the governor.",
         ]
       },
     ],

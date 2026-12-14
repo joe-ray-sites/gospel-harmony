@@ -11,7 +11,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Solomon",
     role: "Son of David, Israel’s richest and wisest king",
-    aliases: [{ t: "Solomon", in: ["mt 1", "mt 6", "mt 12:42"] }],
+    aliases: [{ t: "Solomon", in: ["mt 1", "mt 6", "mt 12:42", "lk 11:31", "lk 12:27"] }],
     summary: "The son of David and Bathsheba, who ruled Israel in the tenth century BC and built the first temple in Jerusalem. He was remembered for his wisdom and his splendor, and Jesus says that not even Solomon in all his glory was dressed like the wild flowers.",
     sections: [
       { h: "Who he was", p: [
@@ -84,7 +84,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     aliases: [
       { t: "salt of the earth", in: ["mt 5:13"] },
       { t: "salted with fire", in: ["mk 9:49"] },
-      { t: "Salt", in: ["mk 9:50"] },
+      { t: "Salt", in: ["mk 9:50", "lk 14:34"] },
     ],
     summary: "“You are the salt of the earth,” Jesus tells his followers, and warns that salt which loses its savor is good for nothing. Salt flavored and preserved food, sealed covenants and seasoned sacrifices.",
     sections: [
@@ -97,6 +97,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "In “Who Do You Say I Am?”", p: [
         "Mark ends Jesus’ teaching in Capernaum with three sayings about salt: “For everyone will be salted with fire. Salt is good, but if the salt loses its saltiness, with what will you season it? Have salt among yourselves, and be at peace with one another” (Mark 9:49–50). The first is one of the most puzzling sentences in the Gospels. It probably recalls the Law’s command to salt every offering (Leviticus 2:13): disciples will be refined and offered to God through trial. “Have salt among yourselves” turns the image to the disciples who had just been arguing about who was greatest.",
+      ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "Luke puts the saying at the end of Jesus’ hard words to the crowds about the cost of discipleship: hating father and mother in comparison with him, carrying the cross, and giving up everything. “Salt is good, but if the salt loses its savor, with what will it be seasoned? It is fit neither for the soil nor for the manure pile, and it is thrown out” (Luke 14:34–35). Small amounts of salt were sometimes used on fields or mixed into manure; salt that had lost its savor was not even good for that. A disciple who will not pay the cost is like it.",
       ]},
     ],
     facts: [
@@ -118,7 +121,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "The light of the world, set where all can see",
     aliases: [
       { t: "light of the world", in: ["mt 5:14"] },
-      { t: "lamp", in: ["mt 5:15", "mt 6:22", "mk 4:21", "lk 8:16"] },
+      { t: "lamp", in: ["mt 5:15", "mt 6:22", "mk 4:21", "lk 8:16", "lk 11:33-36", "lk 15:8"] },
     ],
     summary: "A small clay lamp burning olive oil was the ordinary light of a first-century house. Jesus says no one lights one and hides it under a basket; it goes on a stand to light the whole house, and his followers are to shine in the same way.",
     sections: [
@@ -132,6 +135,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "In Parables and Power", p: [
         "Mark and Luke place the lamp saying right after the explanation of the [[sowing|sower]]: “Does anyone bring in a lamp to put it under a basket or under a bed? Doesn’t he set it on a stand?” (Mark 4:21). Here it answers the puzzle of the [[parable|parables]]: “there is nothing hidden that will not be disclosed, and nothing concealed that will not be brought to light” (Mark 4:22). What is veiled for a time is meant to be seen. Luke adds, “so those who enter can see the light” (Luke 8:16).",
+      ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "In the parable of the lost coin, the woman “does not light a lamp, sweep her house, and search carefully until she finds it” (Luke 15:8). Village houses had few and small windows, and a silver coin on a floor of beaten earth or between paving stones could only be found by lamplight and a broom. See [[lost-and-found]].",
       ]},
     ],
     facts: [
@@ -152,7 +158,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "The Law and the Prophets",
     role: "The Scriptures Jesus came to fulfill",
-    aliases: ["Law or the Prophets", "Law and the Prophets", { t: "jot", in: ["mt 5:18"] }],
+    aliases: ["Law or the Prophets", "Law and the Prophets", { t: "jot", in: ["mt 5:18"] }, { t: "Moses and the Prophets", in: ["lk 16:29-31"] }],
     summary: "The usual Jewish shorthand for the Scriptures: the Law of Moses and the books of the Prophets. Jesus says he has come not to abolish them but to fulfill them, and that not a single jot will pass from the Law; later he sums them up in the Golden Rule.",
     sections: [
       { h: "What it was", p: [
@@ -162,6 +168,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Sermon on the Mount", p: [
         "Matthew 5:17–20 is the hinge of the sermon. Jesus denies that he has come to abolish the Law or the Prophets: he has come “to fulfill them.” Then he gives six examples, each beginning “You have heard that it was said… but I tell you,” which go beneath the commandments to anger, lust, honesty and love (see [[eye-for-eye]]). The righteousness he asks for must exceed that of the [[scribes]] and [[pharisees|Pharisees]], not by adding rules but by doing what the Law was aiming at.",
         "The phrase returns at the end of the central section like a bracket: “do to others as you would have them do to you. For this is the essence of the Law and the Prophets” (Matthew 7:12; see [[golden-rule]]). Later Jesus says that all the Law and the Prophets hang on the two commandments to love God and neighbor (Matthew 22:40).",
+      ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "Luke has the saying in a short form: “The Law and the Prophets were proclaimed until John. Since that time, the gospel of the kingdom of God is being preached… But it is easier for heaven and earth to pass away than for a single stroke of a pen to drop out of the Law” (Luke 16:16–17). A few verses later, in the parable of the rich man and Lazarus, Abraham says that the rich man’s brothers “have Moses and the Prophets; let your brothers listen to them,” and that if they will not, “they will not be persuaded even if someone rises from the dead” (Luke 16:29–31; see [[hades]]). The Scriptures already said enough about the poor at the gate.",
       ]},
     ],
     facts: [
@@ -188,7 +197,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "The valley that became a name for final judgment",
     aliases: [
       { t: "fire of hell", in: ["mt 5:22", "mt 18:9"] },
-      { t: "hell", in: ["mt 5", "mt 10:28", "mt 23", "mk 9:43-47", "mt 18:9"] },
+      { t: "hell", in: ["mt 5", "mt 10:28", "mt 23", "mk 9:43-47", "mt 18:9", "lk 12:5"] },
       { t: "fiery furnace", in: ["mt 13:42", "mt 13:50"] },
       { t: "unquenchable fire", in: ["mk 9:43"] },
       { t: "eternal fire", in: ["mt 18:8"] },
@@ -209,13 +218,16 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In “Who Do You Say I Am?”", p: [
         "In Capernaum, after warning against causing little ones to stumble, Jesus said it was better to enter life maimed, lame or with one eye than to be thrown “into hell, into the unquenchable fire” (Mark 9:43). Mark adds a quotation from the last verse of Isaiah, “where ‘their worm never dies, and the fire is never quenched’” (Mark 9:48; Isaiah 66:24), which pictures the corpses of God’s enemies outside Jerusalem. Matthew has the same sayings as “the eternal fire” and “the fire of hell” (Matthew 18:8–9). As in the Sermon on the Mount, the cutting off of hand and eye is a vivid demand for decisive action against sin, not an instruction to maim oneself.",
       ]},
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "In Luke Jesus tells his friends not to be afraid of those who can kill the body and then can do no more: “Fear the One who, after you have been killed, has authority to throw you into hell. Yes, I tell you, fear Him!” (Luke 12:4–5). Matthew’s parallel speaks of the One who can destroy both soul and body in hell (Matthew 10:28). In the next breath Jesus reminds them that not one sparrow is forgotten by God, and that they are worth more than many sparrows (Luke 12:6–7).",
+      ]},
       { h: "Today", p: [
         "The valley, known in Hebrew as Gei Ben Hinnom, is now a park below Mount Zion and the Old City walls. Rock-cut tombs of the First Temple period line its slopes, and in one of them, at Ketef Hinnom, two tiny silver scrolls were found in 1979 bearing the priestly blessing of Numbers 6, among the oldest known texts of the Bible. Tradition places Akeldama, the [[field-of-blood|Field of Blood]] bought with Judas’s silver, on its southern side.",
       ]},
     ],
     facts: [
       "Gehenna appears twelve times in the New Testament: eleven times on Jesus’ lips in the first three Gospels, and once in James 3:6.",
-      "Gehenna is different from Hades, the Greek name for the realm of the dead.",
+      "Gehenna is different from [[hades|Hades]], the Greek name for the realm of the dead, where the rich man of Jesus’ parable finds himself (Luke 16:23).",
       "The silver scrolls from Ketef Hinnom are usually dated to around 600 BC.",
     ],
     connections: [
@@ -224,6 +236,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "field-of-blood", label: "Traditionally on its slope" },
       { id: "jeremiah", label: "Named it the Valley of Slaughter" },
       { id: "raca", label: "The insult that leads toward it" },
+      { id: "hades", label: "The realm of the dead, a different idea" },
     ],
     refs: ["Matthew 5:22", "Matthew 5:29–30", "Matthew 10:28", "Matthew 23:15", "Matthew 23:33", "Mark 9:43–48", "2 Kings 23:10", "Jeremiah 7:31–32", "Matthew 18:8–9", "Isaiah 66:24"],
     debated: "A popular explanation says Gehenna was Jerusalem’s burning rubbish dump, where fires never went out. That idea is first found in the medieval commentator David Kimhi, around AD 1200; there is no ancient text or archaeological evidence for a dump there in Jesus’ day, and most scholars now think the imagery came from the valley’s history and from prophecy, such as Isaiah 66:24, rather than from smoldering refuse.",
@@ -262,7 +275,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Certificate of divorce",
     role: "The written release of a wife under the Law",
-    aliases: [{ t: "certificate of divorce", in: ["mt 5:31"] }],
+    aliases: [
+      { t: "certificate of divorce", in: ["mt 5:31", "mt 19:7", "mk 10:4"] },
+      { t: "divorce", in: ["mt 19:3", "mt 19:8", "mk 10:2"] },
+      { t: "divorces", in: ["mt 19:9", "mk 10:11-12", "lk 16:18"] },
+    ],
     summary: "Under Deuteronomy 24, a husband who divorced his wife had to give her a written certificate so that she was free to remarry. Jesus says that divorce, except for sexual immorality, makes the woman an adulteress and calls remarriage adultery.",
     sections: [
       { h: "What it was", p: [
@@ -272,10 +289,15 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Sermon on the Mount", p: [
         "In the third of his “but I tell you” sayings, Jesus moves the question from paperwork to faithfulness. A man who sends his wife away “brings adultery upon her,” because she will be pushed to remarry, and whoever marries her commits adultery too (Matthew 5:32). He returns to the subject when Pharisees test him, appealing to God’s purpose at creation (Matthew 19:3–9; Mark 10:2–12).",
       ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "Beyond the Jordan, Pharisees came “to test Him.” In Matthew the question is, “Is it lawful for a man to divorce his wife for any reason?” (Matthew 19:3), which is the very point the schools of Hillel and Shammai disputed. Jesus did not take a side in their argument. He went behind Deuteronomy to Genesis: God “made them male and female,” and “the two will become one flesh… Therefore what God has joined together, let man not separate” (Matthew 19:4–6; Genesis 1:27; 2:24). Moses permitted the certificate “because of your hardness of heart. But it was not this way from the beginning” (Matthew 19:8).",
+        "In Mark the saying is addressed to the disciples in private and runs both ways: a man who divorces his wife and marries another commits adultery “against her,” and a woman who divorces her husband does the same (Mark 10:11–12). Jewish law did not normally allow a wife to divorce her husband, though Roman law did, and Josephus says that Herodias, Herod Antipas’s wife, had defied Jewish custom by leaving her first husband while he lived (Antiquities 18.136). The disciples’ reaction in Matthew, “it is better not to marry,” leads to Jesus’ saying about those who live as eunuchs “for the sake of the kingdom of heaven” (Matthew 19:10–12). Luke keeps only the bare saying, among the sayings about the Law (Luke 16:18).",
+      ]},
     ],
     facts: [
       "Luke has the saying in a different setting and without the exception (Luke 16:18).",
       "The Greek word in the exception, porneia, covers a range of sexual sins.",
+      "The divorce question was put to Jesus in [[perea|Perea]], the territory of Herod Antipas, who had divorced his first wife to marry Herodias.",
     ],
     connections: [
       { id: "law-and-prophets", label: "The Law it comes from" },
@@ -387,7 +409,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Hypocrites",
     role: "Play-actors in religion",
     aliases: [
-      { t: "hypocrites", in: ["mt 6", "mt 22-24", "mt 15:7", "mk 7:6"] },
+      { t: "hypocrites", in: ["mt 6", "mt 22-24", "mt 15:7", "mk 7:6", "lk 12:56", "lk 13:15"] },
       { t: "hypocrite", in: ["mt 7", "lk 6"] },
     ],
     summary: "The Greek hypokritēs was a stage actor. Jesus uses the word for people whose religion is a performance: giving, praying and fasting to be seen, or correcting others while ignoring their own faults.",
@@ -424,7 +446,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "The Lord’s Prayer",
     role: "The prayer Jesus taught his disciples",
-    aliases: ["Our Father in heaven"],
+    aliases: ["Our Father in heaven", { t: "teach us to pray", in: ["lk 11:1"] }],
     summary: "The prayer Jesus gave his disciples as a pattern: “Our Father in heaven, hallowed be Your name.” Matthew places it at the center of the sermon; Luke gives a shorter form in another setting. It has been prayed by Christians every day for nearly two thousand years.",
     sections: [
       { h: "What it says", p: [
@@ -435,6 +457,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Jesus gives the prayer as an example of how to pray without babbling on “like pagans,” who think their many words will be heard (see [[gentiles]]). The [[heavenly-father|Father]] already knows what his children need. “Debts” is the language of Aramaic, where the same word means a debt and a sin, and the request for forgiveness is tied to forgiving others: Jesus adds at once that if you do not forgive, neither will your Father (Matthew 6:14–15).",
         "The rare Greek word translated “daily” (epiousios) is found almost nowhere outside this prayer. It may mean bread “for today,” “for tomorrow,” or “needed to live”; the church father Origen thought the evangelists had coined it.",
       ]},
+      { h: "In “At the Feasts in Jerusalem”", p: [
+        "Luke’s setting is different from Matthew’s. Jesus had been praying “in a certain place,” and when he finished, one of his disciples asked, “Lord, teach us to pray, just as John taught his disciples” (Luke 11:1). A teacher’s own prayer marked out his followers, as the [[john-disciples|disciples of John]] had theirs.",
+        "Luke’s form is shorter: “Father,” without “our” or “in heaven,” and without “Your will be done” or “deliver us from the evil one.” Luke asks forgiveness of “sins” but keeps the language of debt in the second half, literally “for we ourselves forgive everyone who is indebted to us” (Luke 11:4). Jesus follows the prayer with the story of a friend who knocks at midnight and the promise that the Father will “give the Holy Spirit to those who ask Him” (Luke 11:5–13).",
+      ]},
       { h: "Afterward", p: [
         "The Didache, an early Christian manual (c. late first or early second century), gives the prayer in Matthew’s form and tells believers to say it three times a day. In Latin it is known by its first words, Pater Noster. Christians of almost every tradition share it.",
       ]},
@@ -443,6 +469,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "Matthew sets the prayer at the heart of the sermon’s middle section, on giving, prayer and fasting.",
       "Matthew 6:13 can be translated “deliver us from evil” or “from the evil one”; the Greek allows both.",
       "Luke places the prayer on Jesus’ journey to Jerusalem, after he was praying “in a certain place” (Luke 11:1).",
+      "On the Mount of Olives the Church of the Pater Noster stands beside the ruins of the Eleona, a church built under Constantine in the fourth century over a cave where Jesus was remembered as teaching his disciples (Eusebius, Life of Constantine 3.43). The tradition that he taught the Lord’s Prayer there is first attested in the Crusader period. Its walls now carry the prayer on tiles in more than a hundred languages.",
     ],
     connections: [
       { id: "heavenly-father", label: "The one addressed" },
@@ -462,7 +489,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Your Father in heaven",
     role: "How Jesus speaks of God in the sermon",
     aliases: [
-      { t: "your Father in heaven", in: ["mt 5-7", "mk 11:25"] },
+      { t: "your Father in heaven", in: ["mt 5-7", "mk 11:25", "lk 11:13"] },
       { t: "your heavenly Father", in: ["mt 5-7"] },
       { t: "My Father in heaven", in: ["mt 7:21", "mt 10:32-33", "mt 12:50"] },
     ],
@@ -494,9 +521,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Gentiles",
     role: "The nations outside Israel",
     aliases: [
-      { t: "Gentiles", in: ["mt 5-7", "mt 10:5", "mt 10:18", "lk 2:32", "lk 21:24", "lk 22:25"] },
+      { t: "Gentiles", in: ["mt 5-7", "mt 10:5", "mt 10:18", "lk 2:32", "lk 21:24", "lk 22:25", "lk 12:30"] },
       { t: "pagans", in: ["mt 6:7"] },
       { t: "pagan", in: ["mt 18:17"] },
+      { t: "Gentiles", in: ["lk 18:32", "mk 10:33", "mk 10:42", "mt 20:19", "mt 20:25"] },
     ],
     summary: "The non-Jewish peoples, in Hebrew the goyim, “the nations.” In the Sermon on the Mount they stand for people who do not know the God of Israel: they greet only their own, babble in prayer and chase after food and clothing.",
     sections: [
@@ -510,6 +538,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "In “Who Do You Say I Am?”", p: [
         "Much of this story takes place on Gentile ground: the region of [[tyre-sidon|Tyre]], where a Syrophoenician woman begged for her daughter, the [[decapolis|Decapolis]], and [[caesarea-philippi|Caesarea Philippi]]. In Matthew 18:17 Jesus uses the word in its ordinary Jewish sense: a brother who refuses even the church’s correction is to be treated “as a pagan or a tax collector,” that is, as an outsider to the community. Matthew’s readers knew, though, that Jesus had welcomed both tax collectors and Gentiles.",
+      ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "On the way up to Jerusalem Jesus foretold that the Son of Man would be condemned by the chief priests and scribes and then “delivered over to the Gentiles” – the Roman authorities – to be mocked, flogged and killed. When James and John asked for the best seats, He pointed to the Gentile model of power as the one His followers must not copy: “those regarded as rulers of the Gentiles lord it over them, and their superiors exercise authority over them. But it shall not be this way among you.” Earlier, the one leper of ten who came back to give thanks was a Samaritan, whom Jesus called “this foreigner.”",
       ]},
     ],
     facts: [
@@ -532,7 +563,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Treasure in heaven",
     role: "Wealth that moth and rust cannot destroy",
-    aliases: ["treasures on earth", "treasures in heaven"],
+    aliases: ["treasures on earth", "treasures in heaven", { t: "treasure in heaven", in: ["lk 12:33"] }],
     summary: "“Do not store up for yourselves treasures on earth, where moth and rust destroy, and where thieves break in and steal.” Jesus urges a wealth stored with God instead, “for where your treasure is, there your heart will be also.”",
     sections: [
       { h: "What it was", p: [
@@ -562,7 +593,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Mammon",
     role: "Money as a rival master",
-    aliases: [{ t: "money", in: ["mt 6:24"] }],
+    aliases: [{ t: "money", in: ["mt 6:24", "lk 16:13"] }, { t: "worldly wealth", in: ["lk 16:9-11"] }],
     summary: "“You cannot serve both God and money.” The word behind “money” is the Aramaic mamon, wealth or property, left untranslated in the Greek and rendered “mammon” in older English Bibles. Jesus pictures it as a master competing with God for a slave’s loyalty.",
     sections: [
       { h: "What it was", p: [
@@ -571,6 +602,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Sermon on the Mount", p: [
         "“No one can serve two masters” is a saying about slavery. A slave might belong to two owners, but could never be equally devoted to both. Jesus makes wealth a rival lord, as if money could own a person. The saying stands between [[treasure-in-heaven|treasure in heaven]] and the call not to worry, and it explains both: whoever serves God need not hoard or fret.",
         "Luke places the saying after the parable of the shrewd manager (Luke 16:9–13), where Jesus also speaks of “worldly wealth,” literally “the mammon of unrighteousness.”",
+      ]},
+      { h: "In “The Road to Jerusalem”", p: [
+        "Money runs through the teaching on the last journey. After the parable of the [[unjust-steward|shrewd manager]] Jesus says, “use worldly wealth to make friends for yourselves,” and asks, “if you have not been faithful with worldly wealth, who will entrust you with true riches?” before concluding, “You cannot serve both God and money” (Luke 16:9–13). Luke adds that the Pharisees, “who were lovers of money,” scoffed (Luke 16:14), and Jesus answered with the parable of the rich man and Lazarus (see [[hades]]).",
+        "Later a rich man asks what he must do to inherit eternal life and goes away sad when told to sell everything and give to the poor, and Jesus says it is easier for a camel to go through the [[eye-of-a-needle|eye of a needle]] (Mark 10:17–25). At Jericho the chief tax collector Zacchaeus gives half his goods to the poor without being asked (Luke 19:8).",
       ]},
     ],
     facts: [
@@ -582,8 +617,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "treasure-in-heaven", label: "The saying before it" },
       { id: "lilies-birds", label: "The saying after it: do not worry" },
       { id: "denarius", label: "The coin of everyday wages" },
+      { id: "eye-of-a-needle", label: "How hard it is for the rich" },
+      { id: "hades", label: "Where the rich man found himself" },
     ],
-    refs: ["Matthew 6:24", "Luke 16:9–13", "1 Timothy 6:10"],
+    refs: ["Matthew 6:24", "Luke 16:9–14", "Mark 10:17–25", "1 Timothy 6:10"],
   },
   {
     id: "lilies-birds",
@@ -591,7 +628,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Lilies of the field, birds of the air",
     role: "Jesus’ answer to worry",
-    aliases: [{ t: "birds of the air", not: ["mt 13", "mk 4", "lk 8"] }, "lilies of the field"],
+    aliases: [{ t: "birds of the air", not: ["mt 13", "mk 4", "lk 8", "lk 13:19"] }, "lilies of the field", { t: "ravens", in: ["lk 12:24"] }, { t: "lilies", in: ["lk 12:27"] }],
     summary: "“Look at the birds of the air… Consider how the lilies of the field grow.” Jesus points to the birds God feeds and the wild flowers God dresses, finer than Solomon, as reasons not to worry about food and clothing.",
     sections: [
       { h: "What they were", p: [

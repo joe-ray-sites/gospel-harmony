@@ -1,0 +1,86 @@
+/*
+ * Images for "The Road to Jerusalem" places, customs and objects (data/glossary/road-places-things.js).
+ * All from Wikimedia Commons; file pages and licenses checked through the Commons API.
+ */
+window.GLOSSARY_IMAGES = Object.assign(window.GLOSSARY_IMAGES || {}, {
+  "jericho": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Jericho-Hasmonean-Herodian-Palace-702.jpg/960px-Jericho-Hasmonean-Herodian-Palace-702.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Jericho-Hasmonean-Herodian-Palace-702.jpg",
+    alt: "Low excavated walls on a broad, flat-topped earthen mound, with palm groves, greenhouses and the modern town spreading behind it toward bare desert hills",
+    caption: "The excavated Hasmonean and Herodian palaces at Tulul Abu el-Alayiq, by the Wadi Qelt southwest of modern Jericho: the Jericho of Jesus’ day.",
+    credit: "Bukvoed",
+    license: "CC BY 4.0",
+  },
+  "ephraim": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/2010-08_Taybeh_05.jpg/960px-2010-08_Taybeh_05.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:2010-08_Taybeh_05.jpg",
+    alt: "White stone houses climbing a hillside among olive trees, with a church bell tower near the top",
+    caption: "Taybeh (et-Taiyibeh), northeast of Ramallah, the village most often identified with the Ephraim of John 11:54.",
+    credit: "Ralf Lotys (Sicherlich)",
+    license: "CC BY 3.0",
+  },
+  "lazarus-tomb": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lazarus_Tomb.jpg/960px-Lazarus_Tomb.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Lazarus_Tomb.jpg",
+    alt: "Inside a dim rock-cut chamber, a narrow rectangular opening in the floor edged with rough stone blocks leads down to a lower burial chamber",
+    caption: "Inside the traditional Tomb of Lazarus at al-Eizariya (Bethany): the opening down into the inner burial chamber.",
+    credit: "Thomasccnawiki",
+    license: "CC BY-SA 4.0",
+  },
+  "hades": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Dives_and_Lazarus_-_Tilliot_Hours_%28c.1500%29%2C_f.70v_-_BL_Yates_Thompson_MS_5.jpg/960px-Dives_and_Lazarus_-_Tilliot_Hours_%28c.1500%29%2C_f.70v_-_BL_Yates_Thompson_MS_5.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Dives_and_Lazarus_-_Tilliot_Hours_(c.1500),_f.70v_-_BL_Yates_Thompson_MS_5.jpg",
+    alt: "Illuminated manuscript page: in a town street a ragged beggar is driven off by a servant while dogs run about and a rich couple watch from a balcony; below, a small picture of Abraham holding a soul, and at the bottom a man tormented by demons in flames",
+    caption: "The rich man and Lazarus, from the Tilliot Hours (c. 1500), painted by Jean Poyer: Lazarus at the gate, his soul in Abraham’s bosom, and the rich man in torment.",
+    credit: "Jean Poyer; British Library, Yates Thompson MS 5",
+    license: "Public domain (CC0)",
+  },
+  "lost-and-found": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Silver_drachm_of_Aretas_IV_with_Shaqilat.jpg/960px-Silver_drachm_of_Aretas_IV_with_Shaqilat.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Silver_drachm_of_Aretas_IV_with_Shaqilat.jpg",
+    alt: "Two sides of a small worn silver coin: a laureate male head on one side, and two overlapping portrait heads on the other, with lettering around the edges",
+    caption: "A silver drachm of the Nabatean king Aretas IV and his queen Shaqilat, struck in AD 21, about 14 mm across: the kind of coin the woman in the parable swept her house to find.",
+    credit: "Classical Numismatic Group, Inc.",
+    license: "CC BY-SA 3.0",
+  },
+  "carob": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Carob_pods_and_leaves_in_majorca_arp.jpg/960px-Carob_pods_and_leaves_in_majorca_arp.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Carob_pods_and_leaves_in_majorca_arp.jpg",
+    alt: "Two long green bean-like pods laid on a white cloth, with a sprig of rounded leaves between them",
+    caption: "Unripe carob pods and leaves, about 6 inches (15 cm) long. Ripe pods turn dark brown and sweet.",
+    credit: "Arpingstone",
+    license: "Public domain",
+  },
+  "banquet": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fresco_showing_guests_at_a_banquet%2C_from_the_House_of_the_Triclinium_in_Pompeii%2C_AD_40-79%2C_National_Archaeological_Museum_of_Naples_%2849197773156%29.jpg/960px-Fresco_showing_guests_at_a_banquet%2C_from_the_House_of_the_Triclinium_in_Pompeii%2C_AD_40-79%2C_National_Archaeological_Museum_of_Naples_%2849197773156%29.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Fresco_showing_guests_at_a_banquet,_from_the_House_of_the_Triclinium_in_Pompeii,_AD_40-79,_National_Archaeological_Museum_of_Naples_(49197773156).jpg",
+    alt: "Faded wall painting of men and women reclining together on draped couches under an awning, raising cups, with a small round table in front and a young servant standing at the right",
+    caption: "Guests reclining at a banquet, a fresco from the House of the Triclinium in Pompeii (AD 40–79), now in the National Archaeological Museum, Naples.",
+    credit: "Carole Raddato",
+    license: "CC BY-SA 2.0",
+  },
+  "mina": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Haematite_weights_OB_period_BM.jpg/960px-Haematite_weights_OB_period_BM.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Haematite_weights_OB_period_BM.jpg",
+    alt: "A row of polished dark-grey stone weights shaped like elongated barrels, graded in size, with the largest in the middle",
+    caption: "Haematite weights from Uruk in the British Museum, from the Old Babylonian period (c. 2000–1600 BC). The largest weighs one mina, about 500 grams; the others are fractions of it.",
+    credit: "Zunkir",
+    license: "CC BY-SA 4.0",
+  },
+  "sycamore-fig": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ficus_sycomorus_in_Tel_Aviv-Yafo_01.jpg/960px-Ficus_sycomorus_in_Tel_Aviv-Yafo_01.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_in_Tel_Aviv-Yafo_01.jpg",
+    alt: "Looking up a thick, pale tree trunk and its low branches, covered with dense clusters of small round figs among broad green leaves",
+    caption: "A sycamore-fig in Tel Aviv-Yafo, its figs growing in clusters straight from the trunk and branches.",
+    credit: "Biberbaer",
+    license: "CC BY-SA 4.0",
+  },
+  "eye-of-a-needle": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bone_needle_MET_DP121106.jpg/960px-Bone_needle_MET_DP121106.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Bone_needle_MET_DP121106.jpg",
+    alt: "A long, slender, pale bone needle tapering to a point, with a small slot-shaped eye near its rounded top",
+    caption: "A Roman bone needle in the Metropolitan Museum of Art, New York.",
+    credit: "Metropolitan Museum of Art",
+    license: "Public domain (CC0)",
+  },
+});

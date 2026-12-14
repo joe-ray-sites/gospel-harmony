@@ -432,6 +432,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "pharisees", label: "Answered the next healing with a charge of collusion with demons" },
       { id: "john-baptist", label: "Jesus pointed him to the healing of the blind" },
       { id: "gerasene-demoniac", label: "Another pair in Matthew where others tell of one" },
+      { id: "bartimaeus", label: "The blind man of Jericho, who cried out the same words" },
     ],
     refs: ["Matthew 9:27–31", "Matthew 20:29–34", "Mark 10:46–52", "Isaiah 35:5", "Matthew 11:5"],
     debated: "Many scholars think this is a doublet of the Jericho story, told early so that Jesus’ reply to John – “the blind receive sight” (Matthew 11:5) – would rest on a miracle already narrated. Others take it as a separate healing, since the Gospels say Jesus healed many blind people (Matthew 15:30; 21:14).",
@@ -663,6 +664,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "After the Beelzebul dispute some [[scribes]] and [[pharisees]] said, “Teacher, we want to see a sign from You.” Jesus refused: “A wicked and adulterous generation demands a sign, but none will be given it except the sign of the prophet Jonah.” In Matthew He explains it two ways. Jonah’s three days and nights in the fish point to the [[son-of-man|Son of Man]]’s three days “in the heart of the earth” – His death and resurrection. And Jonah’s preaching brought the pagan [[ninevites|men of Nineveh]] to repentance, while “One greater than Jonah is here” and His own generation would not listen.",
         ],
       },
+      {
+        h: "In “At the Feasts in Jerusalem”",
+        p: [
+          "Luke gives the saying in a different setting and a simpler form. After the Beelzebul dispute, “as the crowds were increasing,” Jesus called His hearers “a wicked generation” that demanded a sign, and said that none would be given “except the sign of Jonah. For as Jonah was a sign to the [[ninevites|Ninevites]], so the Son of Man will be a sign to this generation.” Luke says nothing of three days in the fish: in his version the sign is Jonah himself, a prophet who came with God’s warning and was heeded by pagans. Luke also names the [[queen-of-the-south|Queen of the South]] first and the men of Nineveh second, the reverse of Matthew’s order.",
+        ],
+      },
     ],
     facts: [
       "Since Jonah came from Galilee, the claim that “no prophet comes out of Galilee” (John 7:52) overlooked at least one.",
@@ -688,7 +695,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     type: "group",
     name: "The men of Nineveh",
     role: "The pagan city that repented at Jonah’s preaching",
-    aliases: ["men of Nineveh"],
+    aliases: ["men of Nineveh", { t: "Ninevites", in: ["lk 11:30"] }],
     summary: "The people of Nineveh, capital of the Assyrian empire, who repented in sackcloth when Jonah warned that their city would be overthrown. Jesus said they would rise at the judgment and condemn His own generation, “for they repented at the preaching of Jonah, and now One greater than Jonah is here.”",
     sections: [
       {
@@ -769,6 +776,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "In the story",
         p: [
           "Marveling at the faith of the Gentile [[centurion-capernaum|centurion]], Jesus says that many will come “from the east and the west to share the banquet with [[abraham|Abraham]], Isaac, and Jacob in the kingdom of heaven,” while “the sons of the kingdom” are thrown out. The picture draws on Isaiah’s feast for all peoples on God’s mountain (Isaiah 25:6) – with a startling reversal of who sits at the table.",
+        ],
+      },
+      {
+        h: "In “The Road to Jerusalem”",
+        p: [
+          "Asked whether only a few will be saved, Jesus warns of a door that will be shut: “There will be weeping and gnashing of teeth when you see Abraham, Isaac, Jacob, and all the prophets in the kingdom of God, but you yourselves are thrown out.” The patriarchs are the guests already seated at the banquet; the question is who will join them.",
         ],
       },
     ],

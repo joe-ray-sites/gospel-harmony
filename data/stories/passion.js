@@ -22,12 +22,12 @@ window.STORIES = (window.STORIES || []).concat([{
   era: "c. AD 30 · Jerusalem",
   act: "passion",
   order: 90,
-  sub: "From Bethany to the empty tomb.",
-  blurb: "Jesus' last week in Jerusalem, told by all four Gospels: the entry on a colt, the Last Supper, the trials, the cross, and the empty tomb on the first Easter Sunday.",
-  lede: "Matthew, Mark, Luke, and John each tell of Jesus' final week — sometimes the same moments, often moments only one of them remembers. Here their accounts are woven into a single narrative, from the anointing at Bethany to the evening of the first Easter Sunday. Where the Gospels describe the same event, it is told once, drawing the distinctive details from each.",
+  sub: "From Bethany to the sealed tomb.",
+  blurb: "Jesus' last week in Jerusalem, told by all four Gospels: the entry on a colt, the Last Supper, Gethsemane, the trials, the cross, and the sealed tomb.",
+  lede: "Matthew, Mark, Luke, and John each tell of Jesus' final week — sometimes the same moments, often moments only one of them remembers. Here their accounts are woven into a single narrative, from the anointing at Bethany to the guard set at the sealed tomb. Where the Gospels describe the same event, it is told once, drawing the distinctive details from each.",
   colophon: "Section divisions were checked against Kurt Aland's <i>Synopsis of the Four Gospels</i> and A. T. Robertson's <i>Harmony of the Gospels</i>. The order of events follows a traditional harmony; where the Gospels arrange events differently, the notes explain. Some placements — the timing of the anointing, the Greeks seeking Jesus, the exact hour of each trial — are matters on which careful readers differ.",
   start: "triumphal-entry",
-  range: { mt: [[[21, 1], [28, 15]]], mk: [[[11, 1], [16, 14]]], lk: [[[19, 28], [24, 43]]], jn: [[[11, 55], [20, 23]]] },
+  range: { mt: [[[21, 1], [27, 66]]], mk: [[[11, 1], [15, 47]]], lk: [[[19, 28], [23, 56]]], jn: [[[11, 55], [19, 42]]] },
 
   days: [
     {
@@ -61,10 +61,6 @@ window.STORIES = (window.STORIES || []).concat([{
     {
       id: "sat2", kicker: "Day 8", short: "Sat", label: "Saturday", theme: "The Sabbath",
       desc: "The women rest according to the commandment. The authorities seal the tomb and set a guard.",
-    },
-    {
-      id: "sun2", kicker: "Day 9", short: "Sun", label: "Sunday", theme: "He Is Risen",
-      desc: "At dawn the women find the stone rolled away. Through the day the risen Jesus appears to Mary Magdalene, to the women, to two travelers on the Emmaus road, and in the evening to the disciples.",
     },
   ],
 
@@ -551,50 +547,6 @@ window.STORIES = (window.STORIES || []).concat([{
     {
       id: "guard", day: "sat2", title: "The Guard at the Tomb",
       mt: "27:62-66",
-    },
-
-    /* ───────────── SUNDAY ───────────── */
-    {
-      id: "empty-tomb", day: "sun2", title: "The Empty Tomb",
-      mt: "28:1-8", mk: "16:1-8", lk: "24:1-11", jn: "20:1",
-      weave: [
-        ["mk", "16:1-4"], ["mt", "28:2-4"], ["lk", "24:3-7"], ["mk", "16:7"],
-        ["lk", "24:8"], ["mt", "28:8"], ["lk", "24:9-11"],
-      ],
-      notes: [
-        "Matthew and Mark mention one angel (Mark: “a young man dressed in a white robe”); Luke and John mention two.",
-        "The Gospels name different women; together they include Mary Magdalene, Mary the mother of James, Salome, and Joanna. John focuses on Mary Magdalene alone.",
-      ],
-    },
-    {
-      id: "peter-john-run", day: "sun2", title: "Peter and John Run to the Tomb",
-      lk: "24:12", jn: "20:2-10",
-      weave: [["jn", "20:2-10"]],
-    },
-    {
-      id: "mary-magdalene", day: "sun2", title: "Jesus Appears to Mary Magdalene",
-      mk: "16:9-11", jn: "20:11-18",
-      weave: [["jn", "20:11-18"]],
-      notes: ["Mark 16:9–20 does not appear in the earliest manuscripts; many scholars regard it as a later summary of the resurrection appearances."],
-    },
-    {
-      id: "women-meet", day: "sun2", title: "Jesus Meets the Women",
-      mt: "28:9-10",
-    },
-    {
-      id: "guards-report", day: "sun2", title: "The Guards' Report",
-      mt: "28:11-15",
-    },
-    {
-      id: "emmaus", day: "sun2", title: "On the Road to Emmaus",
-      mk: "16:12-13", lk: "24:13-35",
-      weave: [["lk", "24:13-35"]],
-    },
-    {
-      id: "to-disciples", day: "sun2", title: "Jesus Appears to the Disciples",
-      mk: "16:14", lk: "24:36-43", jn: "20:19-23",
-      weave: [["jn", "20:19"], ["lk", "24:37-43"], ["jn", "20:21-23"]],
-      notes: ["Only Luke records Jesus eating broiled fish to show He was not a spirit; only John records Him breathing on the disciples: “Receive the Holy Spirit.”"],
     },
   ],
 }]);
