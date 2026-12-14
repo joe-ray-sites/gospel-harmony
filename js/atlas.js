@@ -58,8 +58,13 @@
     temptation: { map: "region", lat: 31.700, lng: 35.360, name: "Wilderness", sub: "the temptation", term: "wilderness", lab: "b", minor: true },
     cana: { map: "region", lat: 32.746, lng: 35.342, name: "Cana", term: "cana", lab: "r" },
     capernaum: { map: "region", lat: 32.881, lng: 35.575, name: "Capernaum", term: "capernaum", lab: "l" },
-    "mount-beatitudes": { map: "region", lat: 32.882, lng: 35.556, name: "Mount of Beatitudes", sub: "traditional site", term: "mount-beatitudes", lab: "b" },
+    "mount-beatitudes": { map: "region", lat: 32.882, lng: 35.556, name: "Mount of Beatitudes", sub: "traditional site", term: "mount-beatitudes", lab: "b", minor: true },
     bethsaida: { map: "region", lat: 32.910, lng: 35.630, name: "Bethsaida", term: "bethsaida", lab: "r", minor: true },
+    nain: { map: "region", lat: 32.630, lng: 35.347, name: "Nain", term: "nain", lab: "l", minor: true },
+    magdala: { map: "region", lat: 32.825, lng: 35.517, name: "Magdala", term: "magdala", lab: "l", minor: true },
+    chorazin: { map: "region", lat: 32.911, lng: 35.564, name: "Chorazin", term: "chorazin", lab: "t", minor: true },
+    kursi: { map: "region", lat: 32.826, lng: 35.650, name: "Kursi", sub: "the Gerasenes", term: "gerasenes", lab: "r", minor: true },
+    machaerus: { map: "region", lat: 31.564, lng: 35.626, name: "Machaerus", sub: "Herod’s fortress", term: "machaerus", lab: "r", minor: true },
     "jacobs-well": { map: "region", lat: 32.209, lng: 35.285, name: "Jacob’s Well", sub: "Sychar", term: "jacobs-well", lab: "r", minor: true },
     gerizim: { map: "region", lat: 32.199, lng: 35.273, name: "Mount Gerizim", term: "mount-gerizim", lab: "l", minor: true },
     aenon: { map: "region", lat: 32.380, lng: 35.530, name: "Aenon near Salim", sub: "one proposed site", term: "aenon", lab: "l", minor: true },
@@ -122,6 +127,13 @@
     },
   };
 
+  journeys.risen = {
+    map: "region", name: "The forty days",
+    steps: [
+      { from: "jerusalem", to: "sea-of-tiberias", via: [[32.05, 35.52], [32.55, 35.56]], label: "The disciples return to Galilee, as Jesus told them; breakfast on the shore", scene: "breakfast" },
+      { from: "sea-of-tiberias", to: "bethany-r", via: [[32.45, 35.30], [32.00, 35.27]], label: "Back in Jerusalem, Jesus leads them out as far as Bethany and is taken up into heaven", scene: "ascension" },
+    ],
+  };
   journeys.birth = {
     map: "levant", name: "The birth and childhood of Jesus",
     steps: [
@@ -153,6 +165,15 @@
       { from: "nazareth", to: "capernaum", via: [[32.76, 35.40], [32.84, 35.50]], label: "He goes down to Capernaum and makes it His home", scene: "capernaum-home" },
       { from: "capernaum", to: "jerusalem", via: [[32.62, 35.565], [32.10, 35.555], [31.90, 35.48], [31.83, 35.36]], label: "Up to Jerusalem for a feast; a lame man healed at Bethesda", scene: "bethesda" },
       { from: "jerusalem", to: "capernaum", via: [[32.05, 35.25], [32.45, 35.30], [32.75, 35.47]], label: "Back in Galilee, the Sabbath controversies and the choice of the Twelve", scene: "grain-fields" },
+    ],
+  };
+  journeys.parables = {
+    map: "region", name: "Parables and power",
+    steps: [
+      { from: "capernaum", to: "nain", via: [[32.80, 35.50], [32.70, 35.40]], label: "Jesus goes to Nain and raises a widow's only son", scene: "widow-of-nain" },
+      { from: "capernaum", to: "kursi", via: [[32.875, 35.625]], label: "Crossing the lake, Jesus stills the storm; on the far shore He frees the man called Legion", scene: "storm-stilled" },
+      { from: "kursi", to: "capernaum", via: [[32.835, 35.595]], label: "Back across the lake: Jairus' daughter and the woman who touched His cloak", scene: "jairus-daughter" },
+      { from: "capernaum", to: "nazareth", via: [[32.84, 35.48], [32.76, 35.37]], label: "Rejected again at Nazareth; the Twelve are sent out through Galilee", scene: "nazareth-again" },
     ],
   };
   journeys.magi = {
@@ -232,6 +253,13 @@
     nathanael: { map: "region", points: ["cana", "bethany-beyond", "bethsaida", "nazareth"], journeys: ["forerunner"], steps: [F(2)] },
     "samaritan-woman": { map: "region", points: ["jacobs-well", "gerizim", "samaria"], journeys: ["forerunner"], steps: [F(5)] },
     "money-changers": { map: "city", points: ["temple", "antonia", "treasury"], journeys: [] },
+
+    // Parables and Power
+    nain: { map: "region", points: ["nain", "nazareth", "capernaum", "sea-of-tiberias"], journeys: ["parables"], steps: [["parables", 0]] },
+    magdala: { map: "region", points: ["magdala", "capernaum", "tiberias", "sea-of-tiberias"], journeys: [] },
+    chorazin: { map: "region", points: ["chorazin", "capernaum", "bethsaida", "sea-of-tiberias"], journeys: [] },
+    gerasenes: { map: "region", points: ["kursi", "capernaum", "sea-of-tiberias"], journeys: ["parables"], steps: [["parables", 1], ["parables", 2]] },
+    machaerus: { map: "region", points: ["machaerus", "jerusalem", "bethany-beyond", "wilderness"], journeys: [] },
 
     // The Kingdom Comes to Galilee
     bethesda: { map: "city", points: ["bethesda", "temple", "antonia"], journeys: [] },

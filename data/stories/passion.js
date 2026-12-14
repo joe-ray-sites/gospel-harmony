@@ -23,11 +23,11 @@ window.STORIES = (window.STORIES || []).concat([{
   act: "passion",
   order: 90,
   sub: "From Bethany to the empty tomb.",
-  blurb: "Jesus' last week in Jerusalem, told by all four Gospels: the entry on a colt, the Last Supper, the trials, the cross, the empty tomb, and the days that followed.",
-  lede: "Matthew, Mark, Luke, and John each tell of Jesus' final week — sometimes the same moments, often moments only one of them remembers. Here their accounts are woven into a single narrative, from the anointing at Bethany to the Ascension. Where the Gospels describe the same event, it is told once, drawing the distinctive details from each.",
+  blurb: "Jesus' last week in Jerusalem, told by all four Gospels: the entry on a colt, the Last Supper, the trials, the cross, and the empty tomb on the first Easter Sunday.",
+  lede: "Matthew, Mark, Luke, and John each tell of Jesus' final week — sometimes the same moments, often moments only one of them remembers. Here their accounts are woven into a single narrative, from the anointing at Bethany to the evening of the first Easter Sunday. Where the Gospels describe the same event, it is told once, drawing the distinctive details from each.",
   colophon: "Section divisions were checked against Kurt Aland's <i>Synopsis of the Four Gospels</i> and A. T. Robertson's <i>Harmony of the Gospels</i>. The order of events follows a traditional harmony; where the Gospels arrange events differently, the notes explain. Some placements — the timing of the anointing, the Greeks seeking Jesus, the exact hour of each trial — are matters on which careful readers differ.",
   start: "triumphal-entry",
-  range: { mt: [[[21, 1], [28, 20]]], mk: [[[11, 1], [16, 20]]], lk: [[[19, 28], [24, 53]]], jn: [[[11, 55], [21, 25]]] },
+  range: { mt: [[[21, 1], [28, 15]]], mk: [[[11, 1], [16, 14]]], lk: [[[19, 28], [24, 43]]], jn: [[[11, 55], [20, 23]]] },
 
   days: [
     {
@@ -65,18 +65,6 @@ window.STORIES = (window.STORIES || []).concat([{
     {
       id: "sun2", kicker: "Day 9", short: "Sun", label: "Sunday", theme: "He Is Risen",
       desc: "At dawn the women find the stone rolled away. Through the day the risen Jesus appears to Mary Magdalene, to the women, to two travelers on the Emmaus road, and in the evening to the disciples.",
-    },
-    {
-      id: "later", kicker: "After the Resurrection", sep: true, short: "+8", label: "Eight Days Later", theme: "Thomas",
-      desc: "A week after the resurrection, Jesus appears again to the disciples — this time with Thomas present.",
-    },
-    {
-      id: "galilee", kicker: "After the Resurrection", short: "Galilee", label: "In Galilee", theme: "By the Sea and on the Mountain",
-      desc: "As He promised, Jesus meets His disciples in Galilee: a breakfast by the sea, Peter's restoration, and the commission to make disciples of all nations.",
-    },
-    {
-      id: "ascension", kicker: "After the Resurrection", short: "40th", label: "The Ascension", theme: "Forty Days Later",
-      desc: "After appearing to His followers over forty days (Acts 1:3), Jesus leads them out near Bethany, blesses them, and is taken up into heaven.",
     },
   ],
 
@@ -607,47 +595,6 @@ window.STORIES = (window.STORIES || []).concat([{
       mk: "16:14", lk: "24:36-43", jn: "20:19-23",
       weave: [["jn", "20:19"], ["lk", "24:37-43"], ["jn", "20:21-23"]],
       notes: ["Only Luke records Jesus eating broiled fish to show He was not a spirit; only John records Him breathing on the disciples: “Receive the Holy Spirit.”"],
-    },
-
-    /* ───────────── EIGHT DAYS LATER ───────────── */
-    {
-      id: "thomas", day: "later", title: "Jesus and Thomas",
-      jn: "20:24-29",
-    },
-    {
-      id: "johns-purpose", day: "later", title: "That You May Believe",
-      jn: "20:30-31",
-    },
-
-    /* ───────────── GALILEE ───────────── */
-    {
-      id: "breakfast", day: "galilee", title: "Breakfast by the Sea",
-      jn: "21:1-14",
-    },
-    {
-      id: "peter-restored", day: "galilee", title: "“Do You Love Me?”",
-      jn: "21:15-19",
-    },
-    {
-      id: "beloved-disciple", day: "galilee", title: "The Beloved Disciple",
-      jn: "21:20-25",
-    },
-    {
-      id: "great-commission", day: "galilee", title: "The Great Commission",
-      mt: "28:16-20", mk: "16:15-18",
-      weave: [["mt", "28:16-20"]],
-    },
-
-    /* ───────────── ASCENSION ───────────── */
-    {
-      id: "you-are-witnesses", day: "ascension", title: "“You Are Witnesses”",
-      lk: "24:44-49",
-      notes: ["Luke compresses the forty days into a single chapter; in Acts 1 he describes this final teaching and the ascension in more detail."],
-    },
-    {
-      id: "ascension", day: "ascension", title: "The Ascension",
-      mk: "16:19-20", lk: "24:50-53",
-      weave: [["lk", "24:50-53"], ["mk", "16:20"]],
     },
   ],
 }]);

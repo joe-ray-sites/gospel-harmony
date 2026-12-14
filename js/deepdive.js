@@ -388,7 +388,35 @@
       { a: "pharisees", b: "tax-collectors", text: "“Why does He eat with tax collectors and sinners?” Jesus’ table at Levi’s house scandalized those who kept themselves apart (Mark 2:16)." },
       { a: "scribes", b: "sanhedrin", text: "Pharisees and teachers of the law came from every village of Galilee and Judea, and from Jerusalem, to hear Jesus (Luke 5:17)." },
     ];
+    const POWER_PARABLES = [
+      { key: "herod", title: "Herod’s court", sub: "Tiberias and the fortress of Machaerus", nodes: [
+        { id: "herod-antipas", note: "Tetrarch of Galilee & Perea; Mark calls him “King Herod”", key: true },
+        { arrow: "married" },
+        { id: "herodias", note: "Held a grudge against John", also: ["herodias-daughter"] },
+        { arrow: "had beheaded" },
+        { id: "john-baptist", note: "Imprisoned and executed at Machaerus" },
+      ] },
+      { key: "temple", title: "Religious leaders", sub: "From Galilee and Jerusalem", nodes: [
+        { id: "scribes", note: "Came down from Jerusalem: “He is possessed by Beelzebul”", key: true },
+        { arrow: "alongside" },
+        { id: "pharisees", note: "Demanded a sign; a Pharisee named Simon hosted Jesus", also: ["simon-pharisee"] },
+        { arrow: "yet among them" },
+        { id: "jairus", note: "A synagogue leader who fell at Jesus’ feet" },
+      ] },
+      { key: "rome", title: "Soldiers & officials", sub: "Gentiles and Herod’s servants", nodes: [
+        { id: "centurion-capernaum", note: "A Gentile officer, probably in Herod’s service", key: true },
+        { arrow: "and in Herod’s household" },
+        { id: "joanna", note: "Wife of Chuza, Herod’s household manager; supported Jesus" },
+      ] },
+    ];
+    const LINKS_PARABLES = [
+      { a: "herodias", b: "john-baptist", text: "John had told Herod, “It is not lawful for you to have your brother’s wife.” Herodias nursed a grudge and waited for her chance (Mark 6:18–19)." },
+      { a: "herod-antipas", b: "john-baptist", text: "Herod feared John as a righteous and holy man, and liked to listen to him, though he was greatly puzzled (Mark 6:20)." },
+      { a: "herod-antipas", b: "joanna", text: "Jesus’ support reached into Herod’s own household: Joanna’s husband managed it (Luke 8:3)." },
+      { a: "centurion-capernaum", b: "jairus", text: "Two men of standing who came to Jesus for help: a Gentile officer who loved the nation and built its synagogue (Luke 7:5), and the leader of a synagogue." },
+    ];
     const POWERS = {
+      parables: { cols: POWER_PARABLES, links: LINKS_PARABLES },
       galilee: { cols: POWER_GALILEE, links: LINKS_GALILEE },
       passion: { cols: POWER_PASSION, links: LINKS_PASSION },
       birth: { cols: POWER_BIRTH, links: LINKS_BIRTH },
@@ -542,6 +570,23 @@
         label: "Map of the start of the Galilean ministry",
       },
       power: "Galilee was not ruled by Rome directly but by Herod Antipas, one of Herod the Great’s sons. Daily religious life centered on the synagogue, where the Pharisees and scribes were respected teachers. As Jesus’ fame spreads, observers come from Jerusalem — and by the end of this story, the Pharisees and Herod’s supporters are plotting together.",
+    };
+    GUIDES.risen = {
+      lede: "Who was Thomas, and who was the disciple Jesus loved? Why did the disciples go back to fishing, and why does Jesus ask Peter three times, “Do you love Me?” Where did the Ascension take place?",
+      journeys: {
+        intro: "The appearances move between Jerusalem and Galilee. Jesus told the disciples to meet Him in Galilee (Matthew 28:7, 10), and John and Matthew describe appearances there; Luke stays in and around Jerusalem, ending at Bethany on the Mount of Olives. The routes are approximate. Select a place to read more.",
+        map: "region", journeys: ["risen"], points: ["jerusalem", "sea-of-tiberias", "bethany-r", "capernaum", "tiberias"], pad: 1.25, steps: "risen",
+        label: "Map of the appearances after the resurrection",
+      },
+    };
+    GUIDES.parables = {
+      lede: "Who was the centurion, and why did Jewish elders plead for him? What did it mean to be unclean, and why did pigs graze on the far shore? Where was John imprisoned, and who were the women who traveled with Jesus?",
+      journeys: {
+        intro: "Jesus works from Capernaum, crossing the lake by boat and walking into the hill country. Herod’s fortress at Machaerus, where John was executed, lies far to the south across the Jordan. The routes are approximate. Select a place to read more.",
+        map: "region", journeys: ["parables"], points: ["capernaum", "nain", "kursi", "nazareth", "magdala", "chorazin", "sea-of-tiberias"], pad: 1.4, steps: "parables",
+        label: "Map of Jesus’ journeys around the Sea of Galilee",
+      },
+      power: "Galilee belonged to Herod Antipas, whose court reached from his new capital at Tiberias to the desert fortress of Machaerus. In this story opposition comes from Jerusalem’s scribes and from Herod’s family, but faith comes from unexpected people of standing: a Gentile centurion, a synagogue leader, and a woman from Herod’s own household.",
     };
     GUIDES.sermon = {
       lede: "What did the Beatitudes mean to Galilean farmers and fishermen? Who were the scribes and Pharisees whose righteousness Jesus said His followers must surpass, and what lies behind salt that loses its taste, a lamp under a basket, moth and rust, and a house on the rock?",

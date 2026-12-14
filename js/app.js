@@ -564,9 +564,9 @@
   // The three acts of the library's timeline; stories name theirs with `act`.
   const ACTS = [
     { id: "beginnings", kicker: "Act I", title: "Beginnings", era: "c. 7 BC – AD 8" },
-    { id: "ministry", kicker: "Act II", title: "The Ministry", era: "c. AD 27–30",
+    { id: "ministry", kicker: "Act II", title: "Ministry", era: "c. AD 27–30",
       note: "About three years. John's Gospel counts three Passovers (John 2:13, 6:4, 11:55); the first three Gospels follow Jesus from Galilee to Jerusalem." },
-    { id: "passion", kicker: "Act III", title: "The Last Week", era: "c. AD 30" },
+    { id: "passion", kicker: "Act III", title: "Final Days", era: "c. AD 30" },
   ];
   const LATER = [
     { act: "ministry", order: 30, title: "The Kingdom Comes to Galilee", blurb: "Fishermen called, a day in Capernaum, healings, Levi, the Sabbath, the Twelve chosen" },
@@ -600,7 +600,7 @@
         return `<span class="g-${g}${k ? "" : " none"}" title="${GN[g].name}: ${k ? k + " event" + (k > 1 ? "s" : "") : "not in this story"}"><i></i>${GN[g].abbr} ${k || "—"}</span>`;
       }).join("");
       const last = S.last[st.id] && pById.get(S.last[st.id]);
-      const resume = last && last.idx > 0
+      const resume = last && last.story === st.id && last.idx > 0
         ? `<a class="lib-resume" href="${url("story", last.id, st)}">Continue: ${esc(last.title)} <span aria-hidden="true">→</span></a>` : "";
       return `<li class="lib-item">
         <span class="lib-dot" aria-hidden="true"></span>
@@ -673,8 +673,11 @@
       return { legacy: true, story, view: a, id: a === "guide" ? b : p ? p.id : null };
     }
     if (storyById.has(a)) {
-      if (b === "compare" || b === "guide") return { story: a, view: b, id: c || null };
-      return { story: a, view: "story", id: b || null };
+      if (b === "guide") return { story: a, view: b, id: c || null };
+      const id = (b === "compare" ? c : b) || null, view = b === "compare" ? "compare" : "story";
+      const p = id && pById.get(id);
+      if (p && p.story !== a) return { legacy: true, story: p.story, view, id }; // an event that moved to another story
+      return { story: a, view, id };
     }
     if (pById.has(a)) return { legacy: true, story: pById.get(a).story, view: "story", id: a };
     return { view: "library" };

@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
 // Chapter ranges per book (one entry per story's span): birth & childhood, then the Passion Week.
-const RANGES = { MAT: [[1, 12], [21, 28]], MRK: [[1, 3], [11, 16]], LUK: [[1, 6], [19, 24]], JHN: [[1, 5], [11, 21]] };
+const RANGES = { MAT: [[1, 14], [21, 28]], MRK: [[1, 6], [11, 16]], LUK: [[1, 9], [19, 24]], JHN: [[1, 5], [11, 21]] };
 const KEY = { MAT: "mt", MRK: "mk", LUK: "lk", JHN: "jn" };
 // Small typographic fixes: a continued speech that starts a new paragraph gets its opening quote.
 const FIXES = { "lk 22:31": (s) => "“" + s };
