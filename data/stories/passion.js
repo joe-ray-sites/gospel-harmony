@@ -23,7 +23,7 @@ window.STORIES = (window.STORIES || []).concat([{
   order: 3,
   sub: "From Bethany to the empty tomb.",
   blurb: "Jesus' last week in Jerusalem, told by all four Gospels: the entry on a colt, the Last Supper, the trials, the cross, the empty tomb, and the days that followed.",
-  lede: "Matthew, Mark, Luke, and John each tell of Jesus' final week — sometimes the same moments, often moments only one of them remembers. Here their accounts are woven into a single narrative, from the anointing at Bethany to the Ascension. Where the Gospels describe the same event, it is told once, drawing the distinctive details from each; a colored rule shows which Gospel every passage comes from.",
+  lede: "Matthew, Mark, Luke, and John each tell of Jesus' final week — sometimes the same moments, often moments only one of them remembers. Here their accounts are woven into a single narrative, from the anointing at Bethany to the Ascension. Where the Gospels describe the same event, it is told once, drawing the distinctive details from each.",
   colophon: "Section divisions were checked against Kurt Aland's <i>Synopsis of the Four Gospels</i> and A. T. Robertson's <i>Harmony of the Gospels</i>. The order of events follows a traditional harmony; where the Gospels arrange events differently, the notes explain. Some placements — the timing of the anointing, the Greeks seeking Jesus, the exact hour of each trial — are matters on which careful readers differ.",
   start: "triumphal-entry",
   range: { mt: [[[21, 1], [28, 20]]], mk: [[[11, 1], [16, 20]]], lk: [[[19, 28], [24, 53]]], jn: [[[11, 55], [21, 25]]] },
