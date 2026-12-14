@@ -1,0 +1,336 @@
+/* Atlas: hand-drawn SVG maps of first-century Jerusalem and the region, built from real coordinates.
+ * Positions of ancient features (walls, palaces) are approximate; several sites are debated, and are marked so.
+ * Exposes window.ATLAS = { maps, points, journeys, focus, svg(mapId, opts) }.
+ */
+(function () {
+  "use strict";
+
+  /* ───────────── Maps (projection bounds) ───────────── */
+  const maps = {
+    city: { n: 31.7872, s: 31.7655, w: 35.2245, e: 35.2650, minW: 820, unit: "m" },
+    region: { n: 33.02, s: 31.55, w: 34.55, e: 35.78, minW: 38000, unit: "km" },
+  };
+
+  /* ───────────── Points ─────────────
+   * term: glossary id (clickable). lab: label side (t/b/l/r). minor: only drawn when focused or zoomed in.
+   */
+  const points = {
+    // Jerusalem
+    temple: { map: "city", lat: 31.7780, lng: 35.2354, name: "Temple", term: "temple", lab: "t" },
+    treasury: { map: "city", lat: 31.7776, lng: 35.2362, name: "Treasury (Court of the Women)", term: "treasury", lab: "b", minor: true },
+    antonia: { map: "city", lat: 31.7803, lng: 35.2338, name: "Antonia Fortress", lab: "t", note: "alt" },
+    praetorium: { map: "city", lat: 31.7757, lng: 35.2282, name: "Herod’s Palace (Praetorium)", term: "praetorium", lab: "l" },
+    gabbatha: { map: "city", lat: 31.7764, lng: 35.2290, name: "The Stone Pavement", term: "gabbatha", lab: "r", minor: true },
+    hasmonean: { map: "city", lat: 31.7768, lng: 35.2324, name: "Hasmonean Palace", sub: "Herod Antipas’ likely lodging", lab: "t", minor: true },
+    "upper-room": { map: "city", lat: 31.7718, lng: 35.2290, name: "Upper Room", sub: "traditional site", term: "upper-room", lab: "l" },
+    "high-priest-house": { map: "city", lat: 31.7714, lng: 35.2318, name: "High Priest’s House", sub: "traditional site", term: "high-priest-house", lab: "b" },
+    gethsemane: { map: "city", lat: 31.7795, lng: 35.2398, name: "Gethsemane", term: "gethsemane", lab: "r" },
+    "mount-of-olives": { map: "city", lat: 31.7787, lng: 35.2446, name: "Mount of Olives", term: "mount-of-olives", lab: "t" },
+    kidron: { map: "city", lat: 31.7728, lng: 35.2380, name: "Kidron Valley", term: "kidron", lab: "r", kind: "label" },
+    golgotha: { map: "city", lat: 31.7786, lng: 35.2296, name: "Golgotha", term: "golgotha", lab: "l" },
+    tomb: { map: "city", lat: 31.7781, lng: 35.2293, name: "The Tomb", term: "tomb", lab: "b", minor: true },
+    "field-of-blood": { map: "city", lat: 31.7683, lng: 35.2330, name: "Field of Blood", sub: "Akeldama", term: "field-of-blood", lab: "b" },
+    siloam: { map: "city", lat: 31.7705, lng: 35.2353, name: "Pool of Siloam", lab: "r", minor: true },
+    bethphage: { map: "city", lat: 31.7801, lng: 35.2515, name: "Bethphage", term: "bethphage", lab: "t" },
+    bethany: { map: "city", lat: 31.7712, lng: 35.2614, name: "Bethany", term: "bethany", lab: "b" },
+
+    // Region
+    jerusalem: { map: "region", lat: 31.778, lng: 35.235, name: "Jerusalem", term: "jerusalem", lab: "r" },
+    "bethany-r": { map: "region", lat: 31.771, lng: 35.261, name: "Bethany", term: "bethany", lab: "b", minor: true },
+    emmaus: { map: "region", lat: 31.839, lng: 34.990, name: "Emmaus", sub: "Nicopolis — one candidate", term: "emmaus", lab: "l" },
+    motza: { map: "region", lat: 31.793, lng: 35.161, name: "Motza", sub: "another Emmaus candidate", lab: "b", minor: true },
+    caesarea: { map: "region", lat: 32.500, lng: 34.892, name: "Caesarea Maritima", sub: "Pilate’s capital", lab: "r" },
+    tiberias: { map: "region", lat: 32.795, lng: 35.531, name: "Tiberias", sub: "Antipas’ capital", lab: "l" },
+    sepphoris: { map: "region", lat: 32.753, lng: 35.280, name: "Sepphoris", lab: "l", minor: true },
+    nazareth: { map: "region", lat: 32.701, lng: 35.303, name: "Nazareth", term: "nazareth", lab: "b" },
+    "sea-of-tiberias": { map: "region", lat: 32.80, lng: 35.59, name: "Sea of Galilee", sub: "Sea of Tiberias", term: "sea-of-tiberias", lab: "r", kind: "water" },
+    galilee: { map: "region", lat: 32.88, lng: 35.22, name: "GALILEE", term: "galilee", kind: "label" },
+    samaria: { map: "region", lat: 32.26, lng: 35.18, name: "SAMARIA", kind: "label" },
+    judea: { map: "region", lat: 31.66, lng: 35.00, name: "JUDEA", term: "judea", kind: "label" },
+    jordan: { map: "region", lat: 32.30, lng: 35.60, name: "Jordan R.", kind: "label", rot: 80 },
+    "dead-sea": { map: "region", lat: 31.62, lng: 35.62, name: "Dead Sea", kind: "label" },
+    "great-sea": { map: "region", lat: 32.15, lng: 34.62, name: "Mediterranean Sea", kind: "label", rot: -72 },
+  };
+
+  /* ───────────── Journeys ───────────── */
+  const journeys = {
+    entry: {
+      map: "city", name: "Sunday: the Triumphal Entry",
+      steps: [
+        { from: "bethany", to: "bethphage", via: [[31.7742, 35.2588], [31.7778, 35.2548]], label: "From Bethany to Bethphage, where the colt is found", scene: "triumphal-entry" },
+        { from: "bethphage", to: "temple", via: [[31.7797, 35.2470], [31.7790, 35.2425], [31.7786, 35.2392], [31.7783, 35.2372]], label: "Over the Mount of Olives, down across the Kidron, and into the temple", scene: "who-is-this" },
+      ],
+    },
+    passion: {
+      map: "city", name: "Thursday night to Friday",
+      steps: [
+        { from: "upper-room", to: "gethsemane", via: [[31.7710, 35.2328], [31.7707, 35.2352], [31.7728, 35.2376], [31.7772, 35.2388]], label: "After supper: down through the city, across the Kidron, to Gethsemane", scene: "gethsemane", time: "Thu ~11 p.m." },
+        { from: "gethsemane", to: "high-priest-house", via: [[31.7766, 35.2391], [31.7724, 35.2381], [31.7709, 35.2358], [31.7710, 35.2332]], label: "Arrested and led bound to Annas, then to Caiaphas and the council", scene: "annas", time: "Fri, after midnight" },
+        { from: "high-priest-house", to: "praetorium", via: [[31.7726, 35.2302], [31.7746, 35.2288]], label: "At daybreak, delivered to Pilate at the Praetorium", scene: "to-pilate", time: "Fri ~6 a.m." },
+        { from: "praetorium", to: "hasmonean", via: [[31.7752, 35.2306]], label: "Sent across the Upper City to Herod Antipas", scene: "herod", time: "Fri morning" },
+        { from: "hasmonean", to: "praetorium", via: [[31.7772, 35.2305]], label: "Sent back to Pilate; Barabbas released; Jesus condemned", scene: "handed-over", time: "Fri morning" },
+        { from: "praetorium", to: "golgotha", via: [[31.7767, 35.2292], [31.7774, 35.2301]], label: "Led out of the city gate to Golgotha", scene: "via-dolorosa", time: "Fri ~9 a.m." },
+        { from: "golgotha", to: "tomb", via: [], label: "Laid in a new tomb in a nearby garden", scene: "burial", time: "Fri before sunset" },
+      ],
+    },
+    dolorosa: {
+      map: "city", name: "The traditional Via Dolorosa", alt: true,
+      steps: [
+        { from: "antonia", to: "golgotha", via: [[31.7806, 35.2324], [31.7804, 35.2310], [31.7793, 35.2306]], label: "The traditional route from the Antonia Fortress (a later tradition)", scene: "via-dolorosa" },
+      ],
+    },
+    after: {
+      map: "region", name: "After the resurrection",
+      steps: [
+        { from: "jerusalem", to: "emmaus", via: [[31.81, 35.10]], label: "Sunday: two disciples walk to Emmaus and meet a stranger", scene: "emmaus" },
+        { from: "jerusalem", to: "sea-of-tiberias", via: [[32.05, 35.52], [32.55, 35.56]], label: "Later: the disciples return to Galilee, as Jesus told them", scene: "breakfast" },
+      ],
+    },
+  };
+
+  /* ───────────── What each deep dive shows ───────────── */
+  const P = (k) => ["passion", k];
+  const focus = {
+    jerusalem: { map: "city", points: ["temple", "praetorium", "golgotha", "gethsemane", "upper-room", "high-priest-house", "mount-of-olives"], journeys: ["passion"] },
+    temple: { map: "city", points: ["temple", "antonia", "treasury", "praetorium", "mount-of-olives"], journeys: ["entry"], steps: [["entry", 1]] },
+    treasury: { map: "city", points: ["temple", "treasury", "antonia"], journeys: [] },
+    "mount-of-olives": { map: "city", points: ["mount-of-olives", "gethsemane", "temple", "bethphage"], journeys: ["entry", "passion"], steps: [["entry", 1], P(0)] },
+    bethphage: { map: "city", points: ["bethany", "bethphage", "temple"], journeys: ["entry"], steps: [["entry", 0], ["entry", 1]] },
+    bethany: { map: "city", points: ["bethany", "bethphage", "temple"], journeys: ["entry"], steps: [["entry", 0]] },
+    kidron: { map: "city", points: ["kidron", "gethsemane", "temple", "upper-room", "high-priest-house"], journeys: ["passion", "entry"], steps: [P(0), P(1), ["entry", 1]] },
+    gethsemane: { map: "city", points: ["upper-room", "gethsemane", "high-priest-house", "kidron"], journeys: ["passion"], steps: [P(0), P(1)] },
+    "upper-room": { map: "city", points: ["upper-room", "gethsemane", "high-priest-house"], journeys: ["passion"], steps: [P(0)] },
+    "high-priest-house": { map: "city", points: ["high-priest-house", "gethsemane", "praetorium", "upper-room"], journeys: ["passion"], steps: [P(1), P(2)] },
+    praetorium: { map: "city", points: ["praetorium", "gabbatha", "antonia", "hasmonean", "high-priest-house", "golgotha"], journeys: ["passion", "dolorosa"], steps: [P(2), P(3), P(4), P(5)] },
+    gabbatha: { map: "city", points: ["praetorium", "gabbatha", "antonia", "golgotha"], journeys: ["passion", "dolorosa"], steps: [P(4), P(5)] },
+    golgotha: { map: "city", points: ["golgotha", "tomb", "praetorium", "antonia"], journeys: ["passion", "dolorosa"], steps: [P(5), P(6)] },
+    tomb: { map: "city", points: ["golgotha", "tomb", "praetorium"], journeys: ["passion"], steps: [P(6)] },
+    "field-of-blood": { map: "city", points: ["field-of-blood", "temple", "siloam", "high-priest-house"], journeys: [] },
+    emmaus: { map: "region", points: ["jerusalem", "emmaus", "motza"], journeys: ["after"], steps: [["after", 0]] },
+    galilee: { map: "region", points: ["galilee", "nazareth", "sea-of-tiberias", "tiberias", "jerusalem"], journeys: ["after"], steps: [["after", 1]] },
+    "sea-of-tiberias": { map: "region", points: ["sea-of-tiberias", "tiberias", "nazareth", "jerusalem"], journeys: ["after"], steps: [["after", 1]] },
+    nazareth: { map: "region", points: ["nazareth", "sepphoris", "sea-of-tiberias", "jerusalem"], journeys: [] },
+    judea: { map: "region", points: ["judea", "jerusalem", "caesarea", "emmaus"], journeys: [] },
+
+    // People & things tied to places
+    pilate: { map: "city", points: ["praetorium", "gabbatha", "antonia", "hasmonean", "golgotha"], journeys: ["passion"], steps: [P(2), P(3), P(4), P(5)] },
+    "pilates-wife": { map: "city", points: ["praetorium", "gabbatha"], journeys: ["passion"], steps: [P(4)] },
+    caiaphas: { map: "city", points: ["high-priest-house", "temple", "praetorium", "gethsemane"], journeys: ["passion"], steps: [P(1), P(2)] },
+    annas: { map: "city", points: ["high-priest-house", "temple", "gethsemane"], journeys: ["passion"], steps: [P(1)] },
+    "herod-antipas": { map: "city", points: ["hasmonean", "praetorium"], journeys: ["passion"], steps: [P(3), P(4)] },
+    sanhedrin: { map: "city", points: ["high-priest-house", "temple", "praetorium"], journeys: ["passion"], steps: [P(1), P(2)] },
+    judas: { map: "city", points: ["upper-room", "gethsemane", "temple", "field-of-blood"], journeys: ["passion"], steps: [P(0), P(1)] },
+    peter: { map: "city", points: ["upper-room", "gethsemane", "high-priest-house", "tomb"], journeys: ["passion"], steps: [P(0), P(1)] },
+    malchus: { map: "city", points: ["gethsemane", "high-priest-house"], journeys: ["passion"], steps: [P(1)] },
+    barabbas: { map: "city", points: ["praetorium", "gabbatha", "antonia"], journeys: ["passion"], steps: [P(4)] },
+    "simon-cyrene": { map: "city", points: ["praetorium", "golgotha"], journeys: ["passion"], steps: [P(5)] },
+    "joseph-arimathea": { map: "city", points: ["golgotha", "tomb", "praetorium"], journeys: ["passion"], steps: [P(6)] },
+    nicodemus: { map: "city", points: ["golgotha", "tomb"], journeys: ["passion"], steps: [P(6)] },
+    "mary-magdalene": { map: "city", points: ["golgotha", "tomb"], journeys: ["passion"], steps: [P(6)] },
+    lazarus: { map: "city", points: ["bethany", "bethphage", "temple"], journeys: ["entry"] },
+    "mary-bethany": { map: "city", points: ["bethany", "bethphage", "temple"], journeys: ["entry"] },
+    martha: { map: "city", points: ["bethany", "bethphage", "temple"], journeys: ["entry"] },
+    "simon-leper": { map: "city", points: ["bethany", "bethphage", "temple"], journeys: ["entry"] },
+    cleopas: { map: "region", points: ["jerusalem", "emmaus", "motza"], journeys: ["after"], steps: [["after", 0]] },
+    crucifixion: { map: "city", points: ["golgotha", "praetorium"], journeys: ["passion"], steps: [P(5)] },
+    flogging: { map: "city", points: ["praetorium", "gabbatha"], journeys: ["passion"], steps: [P(4)] },
+    "crown-of-thorns": { map: "city", points: ["praetorium", "gabbatha"], journeys: ["passion"], steps: [P(4)] },
+    "purple-robe": { map: "city", points: ["praetorium", "gabbatha"], journeys: ["passion"], steps: [P(4)] },
+    "thirty-silver": { map: "city", points: ["temple", "field-of-blood"], journeys: [] },
+    "temple-veil": { map: "city", points: ["temple", "golgotha"], journeys: [] },
+  };
+
+  /* ───────────── Geography (lat, lng) ───────────── */
+  const city = {
+    kidron: [[31.7872, 35.2368], [31.7820, 35.2377], [31.7785, 35.2383], [31.7750, 35.2381], [31.7720, 35.2373], [31.7690, 35.2362], [31.7655, 35.2358]],
+    hinnom: [[31.7800, 35.2245], [31.7778, 35.2257], [31.7750, 35.2264], [31.7722, 35.2268], [31.7700, 35.2280], [31.7688, 35.2305], [31.7684, 35.2332], [31.7688, 35.2357]],
+    tyropoeon: [[31.7840, 35.2302], [31.7810, 35.2315], [31.7785, 35.2330], [31.7755, 35.2338], [31.7725, 35.2344], [31.7705, 35.2352]],
+    firstWall: [[31.7770, 35.2277], [31.7772, 35.2300], [31.7769, 35.2322], [31.7766, 35.2342], [31.7760, 35.2343], [31.7756, 35.2367],
+      [31.7735, 35.2369], [31.7715, 35.2363], [31.7701, 35.2358], [31.7692, 35.2338], [31.7692, 35.2312], [31.7700, 35.2287],
+      [31.7728, 35.2272], [31.7752, 35.2270], [31.7770, 35.2277]],
+    secondWall: [[31.7772, 35.2302], [31.7789, 35.2307], [31.7803, 35.2317], [31.7805, 35.2335]],
+    templeMount: [[31.7806, 35.2336], [31.7797, 35.2370], [31.7756, 35.2367], [31.7760, 35.2342]],
+    palace: [[31.7769, 35.2276], [31.7769, 35.2291], [31.7745, 35.2291], [31.7745, 35.2276]],
+    antonia: [[31.7808, 35.2333], [31.7808, 35.2346], [31.7800, 35.2346], [31.7800, 35.2333]],
+    sanctuary: [[31.7783, 35.2350], [31.7783, 35.2357], [31.7777, 35.2357], [31.7777, 35.2350]],
+    olivesRidge: { lat: 31.7787, lng: 35.2446 },
+  };
+  const region = {
+    coast: [[33.10, 35.10], [32.92, 35.07], [32.83, 34.98], [32.80, 34.95], [32.70, 34.93], [32.50, 34.89], [32.32, 34.85], [32.08, 34.77], [31.95, 34.70], [31.80, 34.63], [31.65, 34.55], [31.50, 34.45]],
+    galileeSea: [[32.89, 35.60], [32.88, 35.64], [32.84, 35.65], [32.78, 35.64], [32.72, 35.59], [32.70, 35.57], [32.75, 35.54], [32.81, 35.52], [32.86, 35.53], [32.88, 35.56]],
+    jordan: [[32.70, 35.57], [32.60, 35.56], [32.45, 35.575], [32.30, 35.55], [32.12, 35.535], [31.95, 35.52], [31.85, 35.545], [31.765, 35.56]],
+    deadSea: [[31.765, 35.555], [31.745, 35.475], [31.60, 35.465], [31.50, 35.45], [31.50, 35.58], [31.70, 35.585], [31.765, 35.565]],
+  };
+
+  /* ───────────── Projection ───────────── */
+  function proj(mapId) {
+    const m = maps[mapId];
+    const lat0 = ((m.n + m.s) / 2) * Math.PI / 180;
+    const kx = 111320 * Math.cos(lat0), ky = 110540;
+    return {
+      W: (m.e - m.w) * kx, H: (m.n - m.s) * ky,
+      xy: (lat, lng) => [(lng - m.w) * kx, (m.n - lat) * ky],
+    };
+  }
+  const f = (n) => Math.round(n * 10) / 10;
+  const pathOf = (pr, pts, close) => pts.map(([la, ln], i) => { const [x, y] = pr.xy(la, ln); return (i ? "L" : "M") + f(x) + " " + f(y); }).join("") + (close ? "Z" : "");
+  function smoothPath(xy) { // Catmull-Rom → cubic bezier for gentle routes
+    if (xy.length < 3) return xy.map((p, i) => (i ? "L" : "M") + f(p[0]) + " " + f(p[1])).join("");
+    let d = `M${f(xy[0][0])} ${f(xy[0][1])}`;
+    for (let i = 0; i < xy.length - 1; i++) {
+      const p0 = xy[i - 1] || xy[i], p1 = xy[i], p2 = xy[i + 1], p3 = xy[i + 2] || p2;
+      const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6];
+      const c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
+      d += `C${f(c1[0])} ${f(c1[1])} ${f(c2[0])} ${f(c2[1])} ${f(p2[0])} ${f(p2[1])}`;
+    }
+    return d;
+  }
+  const escX = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  /* ───────────── Render ─────────────
+   * opts: { points: [ids] (focus), journeys: [ids], steps: [[journey, index]] (highlighted), nameOf(term) }
+   */
+  let uid = 0;
+  function svg(mapId, opts) {
+    opts = opts || {};
+    const m = maps[mapId];
+    const pr = proj(mapId);
+    const id = "m" + (++uid);
+
+    // viewBox from focus points (or whole map)
+    const fpts = (opts.points || []).map((k) => points[k]).filter((p) => p && p.map === mapId);
+    let vx = 0, vy = 0, vw = pr.W, vh = pr.H;
+    if (fpts.length && !opts.full) {
+      const xy = fpts.map((p) => pr.xy(p.lat, p.lng));
+      let x0 = Math.min(...xy.map((p) => p[0])), x1 = Math.max(...xy.map((p) => p[0]));
+      let y0 = Math.min(...xy.map((p) => p[1])), y1 = Math.max(...xy.map((p) => p[1]));
+      const pad = opts.pad || 1.5;
+      vw = Math.max(m.minW, (x1 - x0) * pad);
+      vh = Math.max(vw * (opts.aspect || 0.72), (y1 - y0) * pad);
+      vw = Math.max(vw, vh / 1.4);
+      vx = (x0 + x1) / 2 - vw / 2;
+      vy = (y0 + y1) / 2 - vh / 2;
+      vw = Math.min(vw, pr.W); vh = Math.min(vh, pr.H);
+      vx = Math.max(0, Math.min(pr.W - vw, vx));
+      vy = Math.max(0, Math.min(pr.H - vh, vy));
+    }
+    const u = vw / (opts.px || 460); // one screen pixel, given the width the map will be shown at
+    const zoomed = mapId === "city" ? vw < 2200 : vw < 90000;
+    const fs = 12.5 * u;
+
+    const out = [];
+    out.push(`<svg class="atlas atlas-${mapId}" viewBox="${f(vx)} ${f(vy)} ${f(vw)} ${f(vh)}" role="img" aria-label="${escX(opts.label || "Map")}" xmlns="http://www.w3.org/2000/svg">`);
+    out.push(`<defs>
+      <marker id="${id}-a" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--route)"/></marker>
+      <marker id="${id}-af" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--route-faint)"/></marker>
+      <radialGradient id="${id}-ridge"><stop offset="0" stop-color="var(--ridge)" stop-opacity=".9"/><stop offset="1" stop-color="var(--ridge)" stop-opacity="0"/></radialGradient>
+      <pattern id="${id}-hatch" width="${f(6 * u)}" height="${f(6 * u)}" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="${f(6 * u)}" stroke="var(--wall)" stroke-width="${f(1 * u)}" opacity=".35"/></pattern>
+    </defs>`);
+    out.push(`<rect x="${f(vx - vw)}" y="${f(vy - vh)}" width="${f(vw * 3)}" height="${f(vh * 3)}" fill="var(--land)"/>`);
+
+    if (mapId === "city") {
+      // Mount of Olives ridge (soft shading + contours)
+      const [rx, ry] = pr.xy(city.olivesRidge.lat, city.olivesRidge.lng);
+      out.push(`<ellipse cx="${f(rx)}" cy="${f(ry)}" rx="${f(700)}" ry="${f(1300)}" fill="url(#${id}-ridge)"/>`);
+      [300, 520, 760].forEach((r, i) => out.push(`<ellipse cx="${f(rx)}" cy="${f(ry)}" rx="${f(r * 0.6)}" ry="${f(r)}" fill="none" stroke="var(--contour)" stroke-width="${f(1 * u)}" opacity="${0.5 - i * 0.12}"/>`));
+      // valleys
+      [["kidron", 34], ["hinnom", 30], ["tyropoeon", 16]].forEach(([k, w]) => {
+        const xy = city[k].map(([la, ln]) => pr.xy(la, ln));
+        out.push(`<path d="${smoothPath(xy)}" fill="none" stroke="var(--valley)" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>`);
+        out.push(`<path d="${smoothPath(xy)}" fill="none" stroke="var(--valley-line)" stroke-width="${f(1.2 * u)}" stroke-dasharray="${f(5 * u)} ${f(4 * u)}" opacity=".8"/>`);
+      });
+      // city fill + walls
+      out.push(`<path d="${pathOf(pr, city.firstWall, true)}" fill="var(--city)" stroke="none"/>`);
+      const nw = [[31.7772, 35.2302], [31.7789, 35.2307], [31.7803, 35.2317], [31.7806, 35.2336], [31.7760, 35.2342], [31.7769, 35.2322]];
+      out.push(`<path d="${pathOf(pr, nw, true)}" fill="var(--city)" opacity=".75"/>`);
+      out.push(`<path d="${pathOf(pr, city.firstWall, false)}" fill="none" stroke="var(--wall)" stroke-width="${f(2.4 * u)}" stroke-linejoin="round"/>`);
+      out.push(`<path d="${pathOf(pr, city.secondWall, false)}" fill="none" stroke="var(--wall)" stroke-width="${f(2.4 * u)}" stroke-linejoin="round"/>`);
+      // temple mount, sanctuary, palace, fortress
+      out.push(`<path d="${pathOf(pr, city.templeMount, true)}" fill="var(--temple)" stroke="var(--wall)" stroke-width="${f(2 * u)}"/>`);
+      out.push(`<path d="${pathOf(pr, city.sanctuary, true)}" fill="var(--sanctuary)"/>`);
+      out.push(`<path d="${pathOf(pr, city.palace, true)}" fill="url(#${id}-hatch)" stroke="var(--wall)" stroke-width="${f(1.4 * u)}"/>`);
+      out.push(`<path d="${pathOf(pr, city.antonia, true)}" fill="url(#${id}-hatch)" stroke="var(--wall)" stroke-width="${f(1.4 * u)}"/>`);
+      if (zoomed) {
+        const [lx, ly] = pr.xy(31.7744, 35.2312);
+        out.push(`<text x="${f(lx)}" y="${f(ly)}" class="area-label" font-size="${f(fs * 0.8)}">UPPER CITY</text>`);
+      }
+    } else {
+      out.push(`<path d="${pathOf(pr, region.coast, false)}L${f(-pr.W)} ${f(pr.H * 2)}L${f(-pr.W)} ${f(-pr.H)}Z" fill="var(--water)"/>`);
+      out.push(`<path d="${pathOf(pr, region.coast, false)}" fill="none" stroke="var(--water-line)" stroke-width="${f(1.5 * u)}"/>`);
+      out.push(`<path d="${pathOf(pr, region.galileeSea, true)}" fill="var(--water)" stroke="var(--water-line)" stroke-width="${f(1.2 * u)}"/>`);
+      out.push(`<path d="${pathOf(pr, region.deadSea, true)}" fill="var(--water)" stroke="var(--water-line)" stroke-width="${f(1.2 * u)}"/>`);
+      out.push(`<path d="${smoothPath(region.jordan.map(([a, b]) => pr.xy(a, b)))}" fill="none" stroke="var(--water-line)" stroke-width="${f(2 * u)}"/>`);
+    }
+
+    // Journeys
+    const hi = new Set((opts.steps || []).map(([j, i]) => j + ":" + i));
+    const anyHi = hi.size > 0;
+    const stepNums = [];
+    (opts.journeys || []).forEach((jk) => {
+      const j = journeys[jk];
+      if (!j || j.map !== mapId) return;
+      j.steps.forEach((s, i) => {
+        const a = points[s.from], b = points[s.to];
+        const xy = [pr.xy(a.lat, a.lng), ...s.via.map(([la, ln]) => pr.xy(la, ln)), pr.xy(b.lat, b.lng)];
+        const on = !anyHi || hi.has(jk + ":" + i);
+        const cls = j.alt ? "route alt" : on ? "route on" : "route off";
+        const w = on && !j.alt ? 3.2 : 2;
+        out.push(`<path class="${cls}" d="${smoothPath(xy)}" fill="none" stroke-width="${f(w * u)}" ${j.alt ? `stroke-dasharray="${f(6 * u)} ${f(5 * u)}"` : ""} stroke-linecap="round" marker-end="url(#${id}-${on && !j.alt ? "a" : "af"})"><title>${escX(s.label)}</title></path>`);
+        if (!j.alt && (on || !anyHi)) {
+          const mid = xy[Math.floor(xy.length / 2)];
+          const mx = xy.length === 2 ? (xy[0][0] + xy[1][0]) / 2 : mid[0];
+          const my = xy.length === 2 ? (xy[0][1] + xy[1][1]) / 2 : mid[1];
+          stepNums.push(`<g class="step-num${on ? " on" : ""}" data-scene="${s.scene}"><circle cx="${f(mx)}" cy="${f(my)}" r="${f(9 * u)}"/><text x="${f(mx)}" y="${f(my + 3.6 * u)}" font-size="${f(10.5 * u)}">${i + 1}</text></g>`);
+        }
+      });
+    });
+
+    // Points
+    const focusSet = new Set(opts.points || []);
+    Object.entries(points).forEach(([k, p]) => {
+      if (p.map !== mapId) return;
+      if (p.minor && !focusSet.has(k)) return;
+      const [x, y] = pr.xy(p.lat, p.lng);
+      if (x < vx - vw * 0.05 || x > vx + vw * 1.05 || y < vy - vh * 0.05 || y > vy + vh * 1.05) return;
+      const isF = focusSet.has(k) && (opts.highlight || []).includes(k);
+      const term = p.term ? ` data-term="${p.term}" tabindex="0" role="button"` : "";
+      const name = escX(p.name);
+      if (p.kind === "label" || p.kind === "water") {
+        const big = p.kind === "label" && /^[A-Z ]+$/.test(p.name);
+        out.push(`<text x="${f(x)}" y="${f(y)}" class="${big ? "region-label" : "feature-label"}${p.term ? " linked" : ""}${isF ? " focus" : ""}" font-size="${f(fs * (big ? 1.05 : 0.85))}" text-anchor="${p.lab === "r" ? "start" : p.lab === "l" ? "end" : "middle"}"${p.rot ? ` transform="rotate(${p.rot} ${f(x)} ${f(y)})"` : ""}${term}>${name}</text>`);
+        return;
+      }
+      const r = (isF ? 6.5 : 4.5) * u;
+      const off = 10 * u;
+      let tx = x, ty = y, anchor = "middle";
+      let lab = p.lab;
+      const estW = p.name.length * fs * 0.64 + 6 * u; // keep labels inside the frame
+      if (lab === "l" && x - off - estW < vx) lab = "r";
+      else if (lab === "r" && x + off + estW > vx + vw) lab = "l";
+      else if ((lab === "t" || lab === "b") && x - estW / 2 < vx) lab = "r";
+      else if ((lab === "t" || lab === "b") && x + estW / 2 > vx + vw) lab = "l";
+      if (lab === "r") { tx = x + off; ty = y + fs * 0.35; anchor = "start"; }
+      else if (lab === "l") { tx = x - off; ty = y + fs * 0.35; anchor = "end"; }
+      else if (lab === "t") { ty = y - off; }
+      else { ty = y + off + fs * 0.75; }
+      const sub = p.sub && (zoomed || isF) ? `<tspan x="${f(tx)}" dy="${f(fs * 1.05)}" class="pt-sub" font-size="${f(fs * 0.72)}">${escX(p.sub)}</tspan>` : "";
+      out.push(`<g class="pt${p.term ? " linked" : ""}${isF ? " focus" : ""}${p.note === "alt" ? " alt" : ""}"${term}>
+        ${isF ? `<circle cx="${f(x)}" cy="${f(y)}" r="${f(14 * u)}" class="pt-halo"/>` : ""}
+        <circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" class="pt-dot"/>
+        <text x="${f(tx)}" y="${f(ty)}" text-anchor="${anchor}" font-size="${f(fs)}" class="pt-label">${name}${sub}</text>
+      </g>`);
+    });
+    out.push(stepNums.join(""));
+
+    // Scale bar + north
+    const sb = mapId === "city" ? (vw > 2500 ? 500 : 200) : (vw > 120000 ? 20000 : 10000);
+    const sx = vx + vw - 30 * u - sb, sy = vy + vh - 22 * u;
+    out.push(`<g class="scale"><line x1="${f(sx)}" y1="${f(sy)}" x2="${f(sx + sb)}" y2="${f(sy)}" stroke-width="${f(2 * u)}"/>
+      <text x="${f(sx + sb / 2)}" y="${f(sy - 6 * u)}" font-size="${f(fs * 0.7)}" text-anchor="middle">${m.unit === "m" ? sb + " m" : sb / 1000 + " km"}</text></g>`);
+    out.push(`<g class="north" transform="translate(${f(vx + 26 * u)} ${f(vy + 30 * u)})"><path d="M0 ${f(-14 * u)}L${f(6 * u)} ${f(6 * u)}L0 ${f(2 * u)}L${f(-6 * u)} ${f(6 * u)}Z"/><text y="${f(20 * u)}" font-size="${f(fs * 0.7)}" text-anchor="middle">N</text></g>`);
+    out.push(`</svg>`);
+    return out.join("");
+  }
+
+  window.ATLAS = { maps, points, journeys, focus, svg };
+})();

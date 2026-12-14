@@ -1,0 +1,693 @@
+/* Gospel Harmony — a harmony of the Passion Week.
+ * Plain script (no build step, no modules) so it runs straight from file://.
+ */
+(function () {
+  "use strict";
+
+  const H = window.HARMONY;
+  const T = window.GOSPEL_TEXT;
+  const GOS = ["mt", "mk", "lk", "jn"];
+  const GN = H.gospels;
+  const P = H.pericopes;
+  const DAYS = H.days;
+
+  P.forEach((p, i) => {
+    p.idx = i;
+    p.present = GOS.filter((g) => p[g]);
+  });
+  const byId = new Map(P.map((p) => [p.id, p]));
+  const dayById = new Map(DAYS.map((d, i) => [d.id, Object.assign(d, { n: i })]));
+
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const mqPhone = window.matchMedia("(max-width: 760px)");
+  let DD = null; // deep dives (set up at start)
+
+  /* ───────────────────────── Settings ───────────────────────── */
+  const SIZES = [0.94, 1.03, 1.125, 1.24, 1.38];
+  const DEFAULTS = { size: 2, theme: "auto", verseNums: true, sources: true, highlight: false, terms: true, hidden: [], split: false, pair: ["mt", "mk"], lastId: null };
+  let S = Object.assign({}, DEFAULTS);
+  try { Object.assign(S, JSON.parse(localStorage.getItem("fw-settings") || "{}")); } catch (e) { /* ignore */ }
+  const save = () => { try { localStorage.setItem("fw-settings", JSON.stringify(S)); } catch (e) { /* ignore */ } };
+
+  const mqDark = window.matchMedia("(prefers-color-scheme: dark)");
+  function applySettings() {
+    const root = document.documentElement;
+    const dark = S.theme === "dark" || (S.theme === "auto" && mqDark.matches);
+    root.dataset.theme = dark ? "dark" : "light";
+    $('meta[name="theme-color"]').setAttribute("content", dark ? "#16130f" : "#f6f2ea");
+    root.style.setProperty("--scale", SIZES[S.size]);
+    document.body.classList.toggle("no-vn", !S.verseNums);
+    document.body.classList.toggle("no-src", !S.sources);
+    document.body.classList.toggle("no-terms", !S.terms);
+    $$("#settings [data-set=theme]").forEach((b) => b.classList.toggle("on", b.dataset.val === S.theme));
+    $$("#settings input[data-set]").forEach((i) => { i.checked = !!S[i.dataset.set]; });
+    $$("input[data-hl]").forEach((i) => { i.checked = S.highlight; });
+  }
+  mqDark.addEventListener("change", applySettings);
+
+  /* ───────────────────────── Scripture helpers ───────────────────────── */
+  // "26:57, 59-68" → [[26,57,57],[26,59,68]];  "15:18-27; 16:1-4" → two chapters
+  function parseRef(ref) {
+    const out = [];
+    let ch = null;
+    ref.split(";").forEach((chunk) => {
+      chunk.split(",").forEach((part) => {
+        part = part.trim();
+        if (!part) return;
+        let m = part.match(/^(\d+):(\d+)(?:-(\d+))?$/);
+        if (m) { ch = +m[1]; out.push([ch, +m[2], +(m[3] || m[2])]); return; }
+        m = part.match(/^(\d+)(?:-(\d+))?$/);
+        if (m && ch) out.push([ch, +m[1], +(m[2] || m[1])]);
+      });
+    });
+    return out;
+  }
+  function versesOf(g, ref) {
+    const out = [];
+    parseRef(ref).forEach(([c, a, b]) => {
+      for (let v = a; v <= b; v++) {
+        const raw = T[g][c] && T[g][c][v];
+        if (raw !== undefined) out.push({ c, v, raw });
+      }
+    });
+    return out;
+  }
+  const fmtRef = (ref) => ref.replace(/-/g, "–").replace(/\s*;\s*/g, "; ");
+  const weaveOf = (p) => p.weave || [[p.present[0], p[p.present[0]]]];
+
+  /* Words that appear in only one account (for "highlight unique wording") */
+  const STOP = new Set(
+    ("the and a an of to in he him his they them their that this is was were be been for with on at as by it its you your yours i me my mine we us our " +
+      "not but so then said says from who whom what all will would shall have had has are there when into out up which one if or do did no also now " +
+      "because those these she her hers is am about after before over under upon than very just let may might can could should must how why where " +
+      "yet even any some each every himself themselves yourselves itself unto o oh").split(" ").map(norm)
+  );
+  function norm(w) {
+    w = w.toLowerCase().replace(/[’']s$/, "").replace(/[’']/g, "");
+    if (w.length > 5) w = w.replace(/(ing|ed)$/, "");
+    if (w.length > 3) w = w.replace(/(es|s)$/, "");
+    return w;
+  }
+  function uniqueWords(p, gospels) {
+    const res = {};
+    if (gospels.length < 2) return res;
+    const sets = {};
+    gospels.forEach((g) => {
+      const set = new Set();
+      versesOf(g, p[g]).forEach((x) => (x.raw.match(/[A-Za-z’']+/g) || []).forEach((w) => set.add(norm(w))));
+      sets[g] = set;
+    });
+    gospels.forEach((g) => {
+      const others = new Set();
+      gospels.forEach((o) => { if (o !== g) sets[o].forEach((w) => others.add(w)); });
+      res[g] = new Set(Array.from(sets[g]).filter((w) => w.length > 2 && !STOP.has(w) && !others.has(w)));
+    });
+    return res;
+  }
+  function words(s, uniq) {
+    if (!uniq) return esc(s);
+    return s.split(/([A-Za-z’']+)/).map((t, i) => (i % 2 && uniq.has(norm(t)) ? `<mark class="u">${esc(t)}</mark>` : esc(t))).join("");
+  }
+
+  // Text with unique-word marks and deep-dive links. o.link = { g, used } (used: Set, first mention only)
+  function richText(s, o, x) {
+    if (!o.link || !DD || !DD.ready) return words(s, o.uniq);
+    return DD.segment(s, o.link.g, x.c, x.v, o.link.used).map((p) => p.id
+      ? `<span class="term" data-term="${p.id}" role="button" tabindex="0">${words(p.t, o.uniq)}</span>`
+      : words(p.t, o.uniq)).join("");
+  }
+
+  /* Render a run of verses as paragraphs, honoring paragraph (¶) and poetry (♪) marks */
+  function renderPassage(verses, o) {
+    o = o || {};
+    let html = "";
+    let open = false;
+    let lastC = verses.length ? verses[0].c : null;
+    verses.forEach((x, i) => {
+      let s = x.raw;
+      let para = false;
+      let poem = false;
+      if (s[0] === "¶") { para = true; s = s.slice(1); }
+      if (s[0] === "♪") { poem = true; s = s.slice(1); }
+      let label = String(x.v);
+      if (i === 0 && o.start) { const k = s.indexOf(o.start); if (k >= 0) s = s.slice(k); label += "b"; }
+      if (i === verses.length - 1 && o.end) { const k = s.indexOf(o.end); if (k >= 0) s = s.slice(0, k + o.end.length); label += "a"; }
+      if (i === 0 && o.cap) s = s.replace(/^([“‘"(]*)([a-z])/, (m, q, ch) => q + ch.toUpperCase());
+      const newCh = x.c !== lastC;
+      lastC = x.c;
+      const num = `<sup class="vn">${newCh ? x.c + ":" : ""}${label}</sup>`;
+      if (poem) {
+        if (open) { html += "</p>"; open = false; }
+        const lines = s.split("\n").map((l, j) => `<span class="pl">${j === 0 ? num : ""}${richText(l, o, x)}</span>`).join("");
+        html += `<p class="poem">${lines}</p>`;
+        return;
+      }
+      if (!open || (para && i > 0)) {
+        if (open) html += "</p>";
+        html += "<p>";
+        open = true;
+      }
+      html += `<span class="v">${num}${richText(s, o, x).replace(/\n/g, "<br>")}</span> `;
+    });
+    if (open) html += "</p>";
+    return html;
+  }
+
+  function segLabel(g, ref, o) {
+    let r = fmtRef(ref);
+    if (o && (o.start || o.end) && /^\d+:\d+$/.test(ref)) r += (o.start ? "b" : "") + (o.end ? "a" : "");
+    return `${GN[g].name} ${r}`;
+  }
+
+  /* ───────────────────────── Columns (shared by story + compare) ───────────────────────── */
+  function columnsHTML(p, opt) {
+    opt = opt || {};
+    const full = !!opt.full;
+    let shown = full ? GOS.filter((g) => !S.hidden.includes(g)) : p.present.slice();
+    if (!shown.length) shown = GOS.slice();
+    const present = shown.filter((g) => p[g]);
+    const uniq = S.highlight ? uniqueWords(p, present) : {};
+    const tabs = present.length > 1
+      ? `<div class="tabs" role="tablist">${present.map((g, i) => `<button class="tab g-${g}${i === 0 ? " active" : ""}" data-g="${g}" role="tab">${GN[g].name}</button>`).join("")}</div>`
+      : "";
+    const cols = shown.map((g) => p[g]
+      ? `<section class="col g-${g}" data-g="${g}">
+           <header class="col-head"><span class="col-name">${GN[g].name}</span><span class="col-ref">${fmtRef(p[g])}</span></header>
+           <div class="col-body">${renderPassage(versesOf(g, p[g]), { uniq: uniq[g], link: { g, used: new Set() } })}</div>
+         </section>`
+      : `<section class="col absent g-${g}" data-g="${g}" title="Not recorded in ${GN[g].name}"><div class="absent-label">Not in ${GN[g].name}</div></section>`
+    ).join("");
+    return `<div class="colset">${tabs}<div class="cols">${cols}</div></div>`;
+  }
+
+  // Carousel tab ↔ scroll sync (phones)
+  function focusColumn(colset, g, smooth) {
+    if (!colset) return;
+    const cols = $(".cols", colset);
+    const col = cols && $(`.col[data-g="${g}"]`, cols);
+    if (!col) return;
+    cols.scrollTo({ left: col.offsetLeft - cols.offsetLeft, behavior: smooth ? "smooth" : "auto" });
+    setActiveTab(colset, g);
+  }
+  function setActiveTab(colset, g) {
+    if (!colset) return;
+    $$(".tab", colset).forEach((t) => t.classList.toggle("active", t.dataset.g === g));
+    // Inline panels on phones: fit the height to the account being shown
+    const cols = $(".cols", colset);
+    if (cols && colset.closest(".inline-compare")) {
+      const col = mqPhone.matches && $(`.col[data-g="${g}"]`, cols);
+      cols.style.height = col ? col.scrollHeight + "px" : "";
+    }
+  }
+  document.addEventListener("scroll", (e) => {
+    const el = e.target;
+    if (!(el instanceof Element) || !el.classList.contains("cols")) return;
+    const cols = $$(".col:not(.absent)", el);
+    const x = el.scrollLeft + el.clientWidth / 2;
+    const hit = cols.find((c) => c.offsetLeft - el.offsetLeft <= x && c.offsetLeft - el.offsetLeft + c.offsetWidth > x);
+    if (hit) setActiveTab(el.closest(".colset"), hit.dataset.g);
+  }, true);
+
+  /* ───────────────────────── Story view ───────────────────────── */
+  const viewStory = $("#view-story");
+  let storyBuilt = false;
+  let currentScene = P[0].id;
+
+  function harmonyMapHTML() {
+    const rows = GOS.map((g) => {
+      let cells = "";
+      let prevDay = P[0].day;
+      P.forEach((p) => {
+        if (p.day !== prevDay) { cells += '<span class="gap"></span>'; prevDay = p.day; }
+        cells += `<button class="map-cell${p[g] ? " on" : ""}" data-goto="${p.id}" title="${esc(p.title)}${p[g] ? " — " + GN[g].name + " " + fmtRef(p[g]) : ""}" aria-label="${esc(p.title)}"></button>`;
+      });
+      return `<span class="map-label g-${g}">${GN[g].abbr}</span><div class="map-row g-${g}">${cells}</div>`;
+    }).join("");
+    const dayCounts = DAYS.map((d) => ({ d, n: P.filter((p) => p.day === d.id).length }));
+    const days = dayCounts.map(({ d, n }, i) => `${i ? '<span class="gap"></span>' : ""}<span style="flex:${n} 1 0" title="${esc(d.label)}">${esc(d.short)}</span>`).join("");
+    return `<div class="map">
+      <div class="map-head"><b>How the accounts fit together</b><span>Each column is one event; each row is a Gospel. Select any to read it.</span></div>
+      <div class="map-scroll"><div class="map-grid">${rows}<span></span><div class="map-days">${days}</div></div></div>
+    </div>`;
+  }
+
+  function sceneHTML(p) {
+    const used = new Set();
+    const segs = weaveOf(p).map(([g, ref, o]) => {
+      o = o || {};
+      return `<div class="seg g-${g}"><div class="seg-label">${segLabel(g, ref, o)}</div>
+        <div class="seg-text">${renderPassage(versesOf(g, ref), { start: o.start, end: o.end, cap: true, link: { g, used } })}</div></div>`;
+    }).join("");
+
+    const multi = p.present.length > 1;
+    const chips = p.present.map((g) =>
+      multi
+        ? `<button class="ref-chip g-${g}" data-compare="${p.id}" data-g="${g}" title="Compare all accounts"><b>${GN[g].name}</b> ${fmtRef(p[g])}</button>`
+        : `<span class="ref-chip only g-${g}"><b>${GN[g].name}</b> ${fmtRef(p[g])}</span><span class="only-tag">Only in ${GN[g].name}</span>`
+    ).join("");
+
+    let notes = "";
+    if ((p.notes && p.notes.length) || p.see) {
+      const items = (p.notes || []).map((n) => `<li>${esc(n)}</li>`);
+      if (p.see && byId.get(p.see)) items.push(`<li>See also: <button class="see-link" data-goto="${p.see}">${esc(byId.get(p.see).title)}</button></li>`);
+      notes = `<aside class="notes"><div class="notes-title">On the accounts</div><ul>${items.join("")}</ul></aside>`;
+    }
+
+    const foot = multi
+      ? `<div class="scene-foot">
+          <button class="compare-btn" data-compare="${p.id}" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="7.5" height="16" rx="1.5"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.5"/></svg>
+            Compare the ${p.present.length} accounts
+            <span class="count">${p.present.map((g) => `<i class="g-${g}"></i>`).join("")}</span>
+          </button>
+        </div>
+        <div class="compare-slot"></div>`
+      : "";
+
+    return `<article class="scene" id="s-${p.id}" data-id="${p.id}">
+      <header class="scene-head">
+        <div class="scene-num">${p.idx + 1} of ${P.length}</div>
+        <h3>${esc(p.title)}</h3>
+        <div class="witnesses">${chips}</div>
+      </header>
+      <div class="scene-body"><div class="weave">${segs}</div>${notes}</div>
+      ${foot}
+    </article>`;
+  }
+
+  function buildStory() {
+    const lede = `Matthew, Mark, Luke, and John each tell of Jesus' final week — sometimes the same moments, often moments only one of them remembers.
+      Here their accounts are woven into a single narrative, from the anointing at Bethany to the Ascension.
+      Where the Gospels describe the same event, it is told once, drawing the distinctive details from each; a colored rule shows which Gospel every passage comes from.`;
+    let html = `<div class="story">
+      <section class="hero">
+        <div class="eyebrow">A Harmony of the Four Gospels</div>
+        <h1>The Passion Week</h1>
+        <p class="sub">One story, four witnesses.</p>
+        <p class="lede">${lede}</p>
+        <div class="legend">${GOS.map((g) => `<span class="g-${g}">${GN[g].name} <em>${P.filter((p) => p[g]).length} events</em></span>`).join("")}</div>
+        ${harmonyMapHTML()}
+        <div class="hero-actions">
+          <button class="btn primary" data-goto="${P[0].id}">Begin reading
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+          <a class="btn" href="#/compare/triumphal-entry">Read side by side</a>
+        </div>
+      </section>
+      <div class="story-body">`;
+    DAYS.forEach((d, i) => {
+      const ps = P.filter((p) => p.day === d.id);
+      if (!ps.length) return;
+      const kicker = i < 9 ? `Day ${i + 1}` : "After the Resurrection";
+      html += `<section class="day" id="d-${d.id}" data-day="${d.id}">
+        <header class="day-head">
+          <div class="day-kicker">${kicker}</div>
+          <h2>${esc(d.label)}</h2>
+          <p class="day-theme">${esc(d.theme)}</p>
+          <p class="day-desc">${esc(d.desc)}</p>
+        </header>
+        ${ps.map(sceneHTML).join("")}
+      </section>`;
+    });
+    html += `</div>
+      <footer class="colophon">
+        Scripture text: ${esc(H.translation)}. Section divisions were checked against Kurt Aland's
+        <i>Synopsis of the Four Gospels</i> and A. T. Robertson's <i>Harmony of the Gospels</i>. The order of events follows a traditional harmony;
+        where the Gospels arrange events differently, the notes explain. Some placements — the timing of the anointing,
+        the Greeks seeking Jesus, the exact hour of each trial — are matters on which careful readers differ.
+      </footer>
+    </div>`;
+    viewStory.innerHTML = html;
+    storyBuilt = true;
+    observeStory();
+  }
+
+  function toggleInlineCompare(id, focusG) {
+    const scene = $(`#s-${id}`);
+    if (!scene) return;
+    const btn = $(".compare-btn", scene);
+    const slot = $(".compare-slot", scene);
+    const isOpen = btn.getAttribute("aria-expanded") === "true";
+    if (isOpen && !focusG) {
+      slot.innerHTML = "";
+      btn.setAttribute("aria-expanded", "false");
+      return;
+    }
+    if (!isOpen) {
+      slot.innerHTML = inlineCompareHTML(byId.get(id));
+      btn.setAttribute("aria-expanded", "true");
+    }
+    const panel = $(".inline-compare", slot);
+    focusColumn($(".colset", panel), focusG || byId.get(id).present[0], isOpen);
+    const r = panel.getBoundingClientRect();
+    if (r.top > window.innerHeight * 0.75 || r.top < 0) {
+      panel.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+  function inlineCompareHTML(p) {
+    return `<div class="inline-compare">
+      <div class="ic-head"><b>All accounts, side by side</b>
+        <label class="mini-toggle"><input type="checkbox" data-hl ${S.highlight ? "checked" : ""}> Highlight unique wording</label>
+        <a href="#/compare/${p.id}">Open full view ↗</a></div>
+      ${columnsHTML(p)}
+    </div>`;
+  }
+  function refreshInlineCompares() {
+    $$(".compare-slot .inline-compare").forEach((panel) => {
+      const id = panel.closest(".scene").dataset.id;
+      const active = $(".tab.active", panel);
+      panel.outerHTML = inlineCompareHTML(byId.get(id));
+      if (active) {
+        const fresh = $(`#s-${id} .inline-compare .colset`);
+        focusColumn(fresh, active.dataset.g, false);
+      }
+    });
+  }
+
+  // Day bar + scroll spy
+  function buildDaybar() {
+    const bar = $("#daybar");
+    bar.innerHTML = DAYS.map((d, i) => `${i === 9 ? '<span class="sep"></span>' : ""}<button data-day="${d.id}" title="${esc(d.label + " — " + d.theme)}">${esc(d.short)}</button>`).join("");
+  }
+  // Scroll spy: the current event is the last one whose top has crossed the "reading line"
+  let scenes = [];
+  let spyQueued = false;
+  function observeStory() {
+    scenes = $$(".scene", viewStory);
+    spyCheck();
+  }
+  function spyCheck() {
+    spyQueued = false;
+    if (mode !== "story" || !scenes.length) return;
+    const line = window.innerHeight * 0.3;
+    let lo = 0, hi = scenes.length - 1, found = 0;
+    while (lo <= hi) { // scenes are in document order, so binary search on their tops
+      const mid = (lo + hi) >> 1;
+      if (scenes[mid].getBoundingClientRect().top <= line) { found = mid; lo = mid + 1; } else hi = mid - 1;
+    }
+    setCurrentScene(scenes[found].dataset.id);
+  }
+  window.addEventListener("scroll", () => { if (!spyQueued) { spyQueued = true; requestAnimationFrame(spyCheck); } }, { passive: true });
+  let hashTimer;
+  function setCurrentScene(id) {
+    if (id === currentScene) return;
+    currentScene = id;
+    const p = byId.get(id);
+    $$("#daybar button").forEach((b) => b.classList.toggle("active", b.dataset.day === p.day));
+    const active = $("#daybar button.active");
+    if (active && mqPhone.matches) active.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+    clearTimeout(hashTimer);
+    hashTimer = setTimeout(() => {
+      if (mode === "story") history.replaceState(null, "", `#/story/${id}`);
+      S.lastId = id; save();
+    }, 400);
+  }
+  function updateProgress() {
+    if (mode !== "story") return;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    $(".progress i").style.width = (max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0) + "%";
+  }
+  window.addEventListener("scroll", updateProgress, { passive: true });
+
+  function scrollToScene(id, smooth) {
+    const el = $(`#s-${id}`);
+    if (!el) return;
+    el.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+    currentScene = null;
+    setCurrentScene(id);
+  }
+
+  /* ───────────────────────── Compare view ───────────────────────── */
+  const viewCompare = $("#view-compare");
+  let compareBuilt = false;
+  let cur = null;
+
+  function indexHTML() {
+    return DAYS.map((d) => {
+      const ps = P.filter((p) => p.day === d.id);
+      return `<div class="ix-day" data-day="${d.id}"><div class="ix-day-head">${esc(d.label)}<span>${esc(d.theme)}</span></div>
+        ${ps.map((p) => `<button class="ix-item" data-goto="${p.id}">
+          <span class="ix-dots">${GOS.map((g) => `<i class="g-${g}${p[g] ? " on" : ""}"></i>`).join("")}</span>
+          <span class="ix-title">${esc(p.title)}</span></button>`).join("")}
+      </div>`;
+    }).join("");
+  }
+  function filterIndex(root, q) {
+    q = q.trim().toLowerCase();
+    $$(".ix-item", root).forEach((b) => { b.hidden = q && !b.textContent.toLowerCase().includes(q); });
+    $$(".ix-day", root).forEach((d) => { d.hidden = !$$(".ix-item", d).some((b) => !b.hidden); });
+  }
+
+  function buildCompare() {
+    viewCompare.innerHTML = `<div class="pv">
+      <aside class="pv-index">
+        <div class="index-search"><input type="search" placeholder="Search events…" aria-label="Search events"></div>
+        <div class="index-list">${indexHTML()}</div>
+      </aside>
+      <section class="pv-main">
+        <header class="pv-head">
+          <button class="nav-btn" data-step="-1" aria-label="Previous event"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="pv-titles"><div class="pv-kicker"></div><h2></h2></div>
+          <button class="nav-btn" data-step="1" aria-label="Next event"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+          <div class="pv-tools">
+            <div class="gtoggles">${GOS.map((g) => `<button class="gtoggle g-${g}" data-toggle-g="${g}" title="Show or hide ${GN[g].name}">${GN[g].name}</button>`).join("")}</div>
+            <label class="mini-toggle"><input type="checkbox" data-hl> Highlight unique wording</label>
+            <a class="link" data-story-link href="#/story">Read in the story →</a>
+          </div>
+        </header>
+        <details class="pv-notes" hidden><summary><b>Notes</b><span></span></summary><ul></ul></details>
+        <div class="pv-body"></div>
+        <nav class="pv-bottom">
+          <button class="icon-btn" data-open-contents aria-label="Contents"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
+          <button class="nav-btn" data-step="-1" aria-label="Previous event"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <span class="count"></span>
+          <button class="nav-btn" data-step="1" aria-label="Next event"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+          <button class="split-btn" data-split aria-pressed="false" title="Read two accounts at once, stacked">
+            <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="7.5" rx="1.5"/><rect x="4" y="13.5" width="16" height="7.5" rx="1.5"/></svg>Split</button>
+        </nav>
+      </section>
+    </div>`;
+    compareBuilt = true;
+    applySettings();
+  }
+
+  function splitHTML(p) {
+    const present = p.present;
+    let [a, b] = S.pair;
+    if (!p[a]) a = present.find((g) => g !== b) || present[0];
+    if (!p[b] || b === a) b = present.find((g) => g !== a);
+    const uniq = S.highlight ? uniqueWords(p, [a, b]) : {};
+    const pane = (g, n) => `<section class="pane g-${g}">
+      <div class="pane-tabs">${GOS.map((x) => `<button class="g-${x}${x === g ? " active" : ""}" data-pane="${n}" data-g="${x}" ${p[x] ? "" : "disabled"}>${GN[x].name}</button>`).join("")}</div>
+      <div class="col-body">${renderPassage(versesOf(g, p[g]), { uniq: uniq[g], link: { g, used: new Set() } })}</div>
+    </section>`;
+    return `<div class="split">${pane(a, 0)}${pane(b, 1)}</div>`;
+  }
+
+  function renderCompare(id) {
+    if (!compareBuilt) buildCompare();
+    const p = byId.get(id) || byId.get(S.lastId) || P[0];
+    const changed = cur !== p.id;
+    cur = p.id;
+    S.lastId = p.id; save();
+    const d = dayById.get(p.day);
+    $(".pv-kicker", viewCompare).textContent = `${d.label} · ${d.theme}`;
+    $(".pv-titles h2", viewCompare).textContent = p.title;
+    $(".pv-bottom .count", viewCompare).textContent = `${p.idx + 1} of ${P.length}`;
+    $$("[data-step='-1']", viewCompare).forEach((b) => { b.disabled = p.idx === 0; });
+    $$("[data-step='1']", viewCompare).forEach((b) => { b.disabled = p.idx === P.length - 1; });
+    $$(".gtoggle", viewCompare).forEach((b) => {
+      const g = b.dataset.toggleG;
+      b.classList.toggle("off", S.hidden.includes(g));
+      b.classList.toggle("missing", !p[g]);
+    });
+    $("[data-story-link]", viewCompare).setAttribute("href", `#/story/${p.id}`);
+
+    const notes = $(".pv-notes", viewCompare);
+    const items = (p.notes || []).map((n) => `<li>${esc(n)}</li>`);
+    if (p.see && byId.get(p.see)) items.push(`<li>See also: <button class="see-link" data-goto="${p.see}">${esc(byId.get(p.see).title)}</button></li>`);
+    if (p.present.length === 1) items.unshift(`<li>This event is recorded only in ${GN[p.present[0]].name}.</li>`);
+    notes.hidden = !items.length;
+    $("ul", notes).innerHTML = items.join("");
+    $("summary span", notes).textContent = items.length ? (p.present.length === 1 ? `Only in ${GN[p.present[0]].name}` : (p.notes || [])[0] || "") : "";
+
+    const useSplit = mqPhone.matches && S.split && p.present.length > 1;
+    const splitBtn = $("[data-split]", viewCompare);
+    splitBtn.setAttribute("aria-pressed", String(useSplit));
+    splitBtn.disabled = p.present.length < 2;
+    const body = $(".pv-body", viewCompare);
+    const keepTab = $(".tab.active", body);
+    body.innerHTML = useSplit ? splitHTML(p) : columnsHTML(p, { full: true });
+    if (!changed && keepTab) focusColumn($(".colset", body), keepTab.dataset.g, false);
+
+    $$(".ix-item", viewCompare).forEach((b) => b.classList.toggle("active", b.dataset.goto === p.id));
+    $$("#drawer .ix-item").forEach((b) => b.classList.toggle("active", b.dataset.goto === p.id));
+    if (changed) {
+      const act = $(".pv-index .ix-item.active", viewCompare);
+      if (act) act.scrollIntoView({ block: "nearest" });
+    }
+    history.replaceState(null, "", `#/compare/${p.id}`);
+  }
+
+  function step(n) {
+    const p = byId.get(cur);
+    const next = P[Math.max(0, Math.min(P.length - 1, p.idx + n))];
+    renderCompare(next.id);
+  }
+
+  /* ───────────────────────── Router ───────────────────────── */
+  let mode = null;
+  function route() {
+    const m = location.hash.match(/^#\/(story|compare|guide)(?:\/([\w-]+))?/);
+    const view = m ? m[1] : "story";
+    const id = m && m[2] && byId.has(m[2]) ? m[2] : null;
+    setMode(view);
+    if (view === "guide") {
+      if (!viewGuide.firstChild) viewGuide.innerHTML = DD.guideHTML();
+      const sec = m && m[2] && document.getElementById("g-" + m[2]);
+      requestAnimationFrame(() => (sec ? sec.scrollIntoView({ block: "start" }) : window.scrollTo(0, 0)));
+    } else if (view === "compare") {
+      renderCompare(id || currentScene || S.lastId);
+    } else {
+      if (!storyBuilt) buildStory();
+      if (id) requestAnimationFrame(() => scrollToScene(id, false));
+      else if (!m && S.lastId && S.lastId !== P[0].id) { /* fresh visit: start at the top (hero) */ }
+    }
+  }
+  function setMode(view) {
+    if (mode === view) return;
+    mode = view;
+    document.body.classList.toggle("mode-compare", view === "compare");
+    viewStory.hidden = view !== "story";
+    viewCompare.hidden = view !== "compare";
+    viewGuide.hidden = view !== "guide";
+    document.body.classList.toggle("mode-guide", view === "guide");
+    $$(".viewswitch a").forEach((a) => a.classList.toggle("active", a.dataset.nav === view));
+    closeOverlays();
+    if (DD) DD.close();
+    if (view === "story") updateProgress();
+  }
+  window.addEventListener("hashchange", route);
+  const viewGuide = $("#view-guide");
+
+  /* ───────────────────────── Drawer & settings ───────────────────────── */
+  const drawer = $("#drawer");
+  const scrim = $("#scrim");
+  const settings = $("#settings");
+  function openDrawer() {
+    if (!$(".ix-item", drawer)) $(".index-list", drawer).innerHTML = indexHTML();
+    const activeId = mode === "compare" ? cur : currentScene;
+    $$(".ix-item", drawer).forEach((b) => b.classList.toggle("active", b.dataset.goto === activeId));
+    drawer.hidden = false; scrim.hidden = false;
+    const act = $(".ix-item.active", drawer);
+    if (act) act.scrollIntoView({ block: "center" });
+  }
+  function closeOverlays() { drawer.hidden = true; settings.hidden = true; scrim.hidden = true; }
+
+  function goTo(id) {
+    closeOverlays();
+    if (mode === "guide") { location.hash = "#/story/" + id; return; }
+    if (mode === "compare") renderCompare(id);
+    else scrollToScene(id, true);
+  }
+
+  /* ───────────────────────── Events ───────────────────────── */
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest("button, a, [data-goto]");
+    if (!t) {
+      if (!settings.hidden && !e.target.closest("#settings")) closeOverlays();
+      return;
+    }
+    if (t.matches("[data-nav]")) {
+      // Carry the current event across views
+      e.preventDefault();
+      const id = t.dataset.nav === "guide" ? null : t.dataset.nav === "compare" ? (mode === "story" ? currentScene : cur) : (mode === "compare" ? cur : null);
+      location.hash = `#/${t.dataset.nav}${id ? "/" + id : ""}`;
+      if (t.classList.contains("brand") && mode === "story") window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    if (t.id === "btn-contents" || t.matches("[data-open-contents]")) return openDrawer();
+    if (t.id === "btn-settings") {
+      const show = settings.hidden;
+      closeOverlays();
+      settings.hidden = !show;
+      return;
+    }
+    if (t.matches("[data-close]")) return closeOverlays();
+    if (t.matches("[data-goto]")) return goTo(t.dataset.goto);
+    if (t.matches("[data-compare]")) return toggleInlineCompare(t.dataset.compare, t.classList.contains("ref-chip") ? t.dataset.g : null);
+    if (t.matches(".tab")) return focusColumn(t.closest(".colset"), t.dataset.g, true);
+    if (t.matches("[data-step]")) return step(+t.dataset.step);
+    if (t.matches("[data-toggle-g]")) {
+      const g = t.dataset.toggleG;
+      S.hidden = S.hidden.includes(g) ? S.hidden.filter((x) => x !== g) : S.hidden.concat(g);
+      if (S.hidden.length === GOS.length) S.hidden = [];
+      save(); return renderCompare(cur);
+    }
+    if (t.matches("[data-split]")) { S.split = !S.split; save(); return renderCompare(cur); }
+    if (t.matches("[data-pane]")) {
+      const n = +t.dataset.pane;
+      S.pair[n] = t.dataset.g;
+      if (S.pair[0] === S.pair[1]) S.pair[1 - n] = byId.get(cur).present.find((g) => g !== t.dataset.g);
+      save(); return renderCompare(cur);
+    }
+    if (t.matches("#settings [data-set]")) {
+      const k = t.dataset.set;
+      if (k === "size") S.size = Math.max(0, Math.min(SIZES.length - 1, S.size + +t.dataset.val));
+      if (k === "theme") S.theme = t.dataset.val;
+      save(); applySettings();
+    }
+  });
+  scrim.addEventListener("click", closeOverlays);
+
+  document.addEventListener("change", (e) => {
+    const t = e.target;
+    if (t.matches("input[data-hl]") || t.matches("#settings input[data-set=highlight]")) {
+      S.highlight = t.checked; save(); applySettings();
+      refreshInlineCompares();
+      if (mode === "compare") renderCompare(cur);
+      return;
+    }
+    if (t.matches("#settings input[data-set]")) {
+      S[t.dataset.set] = t.checked; save(); applySettings();
+    }
+  });
+  document.addEventListener("input", (e) => {
+    if (e.target.matches(".index-search input")) filterIndex(e.target.closest(".drawer, .pv-index"), e.target.value);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { if (DD && DD.close()) return; return closeOverlays(); }
+    if (e.target.matches("input, textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (mode === "compare" && (e.key === "ArrowRight" || e.key === "j")) { e.preventDefault(); step(1); }
+    if (mode === "compare" && (e.key === "ArrowLeft" || e.key === "k")) { e.preventDefault(); step(-1); }
+    if (e.key === "/") {
+      const input = mode === "compare" && !mqPhone.matches ? $(".pv-index input", viewCompare) : null;
+      e.preventDefault();
+      if (input) input.focus(); else { openDrawer(); $("input", drawer).focus(); }
+    }
+  });
+
+  $("#daybar").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-day]");
+    if (!b) return;
+    const el = $(`#d-${b.dataset.day}`);
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  mqPhone.addEventListener("change", () => { if (mode === "compare") renderCompare(cur); });
+
+  /* ───────────────────────── Deep dives ───────────────────────── */
+  DD = window.makeDeepDive ? window.makeDeepDive({
+    esc, P, byId, GN, versesOf,
+    goScene: (id) => (mode === "story" ? scrollToScene(id, true) : goTo(id)),
+    goGuide: (sec) => { location.hash = "#/guide/" + sec; },
+  }) : null;
+
+  /* ───────────────────────── Start ───────────────────────── */
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  applySettings();
+  buildDaybar();
+  route();
+})();

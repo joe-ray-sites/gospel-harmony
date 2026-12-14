@@ -1,0 +1,450 @@
+/* Deep dives: links people, places and things in the text to a panel of background, maps and connections.
+ * window.makeDeepDive(api) → { ready, segment, open, close, guideHTML, … }.  Data: window.GLOSSARY_PARTS, GLOSSARY_IMAGES, ATLAS.
+ */
+(function () {
+  "use strict";
+
+  window.makeDeepDive = function (api) {
+    const { esc, P, byId, GN, versesOf, goScene } = api;
+    const $ = (s, r = document) => r.querySelector(s);
+    const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+    const IMG = window.GLOSSARY_IMAGES || {};
+    const A = window.ATLAS;
+
+    /* ───────────── Entries ───────────── */
+    const E = new Map();
+    (window.GLOSSARY_PARTS || []).forEach((e) => { if (e && e.id && !E.has(e.id)) E.set(e.id, e); });
+    const ready = E.size > 0;
+    const TYPE = {
+      person: { label: "Person", plural: "People" },
+      group: { label: "Group", plural: "Groups" },
+      place: { label: "Place", plural: "Places" },
+      thing: { label: "Custom & object", plural: "Customs & objects" },
+    };
+
+    /* ───────────── Matching ───────────── */
+    // scope "jn 12" | "jn 12-13" | "mk 15:43" | "mt 27:52-53" → test(g, c, v)
+    function scopeTest(s) {
+      const m = String(s).trim().match(/^(mt|mk|lk|jn)\s+(\d+)(?:-(\d+))?(?::(\d+)(?:[-–](\d+))?)?$/);
+      if (!m) return () => false;
+      const g = m[1], c0 = +m[2], c1 = m[3] ? +m[3] : c0, v0 = m[4] ? +m[4] : null, v1 = m[5] ? +m[5] : v0;
+      return (gg, c, v) => gg === g && c >= c0 && c <= c1 && (v0 === null || (v >= v0 && v <= v1));
+    }
+    const byText = new Map();
+    E.forEach((e) => (e.aliases || []).forEach((a) => {
+      const o = typeof a === "string" ? { t: a } : a;
+      if (!o || !o.t) return;
+      const ins = [].concat(o.in || []).map(scopeTest);
+      const nots = [].concat(o.not || []).map(scopeTest);
+      const rule = { id: e.id, ok: (g, c, v) => (!ins.length || ins.some((f) => f(g, c, v))) && !nots.some((f) => f(g, c, v)) };
+      if (!byText.has(o.t)) byText.set(o.t, []);
+      byText.get(o.t).push(rule);
+    }));
+    const alts = Array.from(byText.keys()).sort((a, b) => b.length - a.length)
+      .map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/'/g, "['’]"));
+    const RX = alts.length ? new RegExp(`(?<![\\p{L}\\p{N}])(${alts.join("|")})(?![\\p{L}\\p{N}])`, "gu") : null;
+    const ruleFor = (t) => byText.get(t) || byText.get(t.replace(/’/g, "'")) || byText.get(t.replace(/'/g, "’"));
+
+    // Split text into [{t}, {t, id}] pieces. `used` (a Set) limits each entry to its first mention.
+    function segment(text, g, c, v, used) {
+      if (!RX) return [{ t: text }];
+      const out = [];
+      let last = 0;
+      RX.lastIndex = 0;
+      let m;
+      while ((m = RX.exec(text))) {
+        const rules = ruleFor(m[1]) || [];
+        const r = rules.find((x) => x.ok(g, c, v));
+        if (!r || (used && used.has(r.id))) continue;
+        if (used) used.add(r.id);
+        if (m.index > last) out.push({ t: text.slice(last, m.index) });
+        out.push({ t: m[1], id: r.id });
+        last = m.index + m[1].length;
+      }
+      if (last < text.length) out.push({ t: text.slice(last) });
+      return out;
+    }
+
+    /* ───────────── Indexes: where each entry appears; which event holds a verse ───────────── */
+    let appears = null;
+    const verseHome = new Map();
+    P.forEach((p) => p.present.forEach((g) => versesOf(g, p[g]).forEach((x) => {
+      const k = `${g} ${x.c}:${x.v}`;
+      if (!verseHome.has(k)) verseHome.set(k, p.id);
+    })));
+    function appearsIn(id) {
+      if (!appears) {
+        appears = new Map();
+        P.forEach((p) => {
+          const seen = new Set();
+          p.present.forEach((g) => versesOf(g, p[g]).forEach((x) => {
+            segment(x.raw.replace(/^[¶♪]+/, ""), g, x.c, x.v, null).forEach((s) => { if (s.id) seen.add(s.id); });
+          }));
+          seen.forEach((k) => { if (!appears.has(k)) appears.set(k, []); appears.get(k).push(p.id); });
+        });
+      }
+      return appears.get(id) || [];
+    }
+    const BOOK = { Matthew: "mt", Mark: "mk", Luke: "lk", John: "jn" };
+    function refHome(ref) {
+      const m = String(ref).match(/^(Matthew|Mark|Luke|John)\s+(\d+):(\d+)/);
+      return m ? verseHome.get(`${BOOK[m[1]]} ${+m[2]}:${+m[3]}`) || null : null;
+    }
+
+    /* ───────────── Rich text: [[id]] and [[id|text]] cross-links ───────────── */
+    function rich(s) {
+      return esc(s).replace(/\[\[([\w-]+)(?:\|([^\]]+))?\]\]/g, (m, id, label) => {
+        const e = E.get(id);
+        const text = label || (e ? e.name : id);
+        return e ? `<button class="xref" data-term="${id}">${text}</button>` : text;
+      });
+    }
+    const nameOf = (id) => (E.get(id) ? E.get(id).name : id);
+
+    /* ───────────── Panel ───────────── */
+    document.body.insertAdjacentHTML("beforeend", `
+      <div class="dive-scrim" hidden></div>
+      <aside class="dive" id="dive" role="dialog" aria-labelledby="dive-title" hidden>
+        <div class="dive-bar">
+          <span class="dive-grip" aria-hidden="true"></span>
+          <button class="icon-btn dive-back" aria-label="Back" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <span class="dive-crumb"></span>
+          <button class="icon-btn dive-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="dive-scroll"></div>
+      </aside>
+      <div class="dive-peek" hidden></div>`);
+    const panel = $("#dive");
+    const scroller = $(".dive-scroll", panel);
+    const dscrim = $(".dive-scrim");
+    const peek = $(".dive-peek");
+    let stack = [];
+    let current = null;
+    const phone = () => window.matchMedia("(max-width: 760px)").matches;
+    const panelWidth = () => (phone() ? window.innerWidth : Math.min(440, window.innerWidth));
+
+    function open(id, opts) {
+      const e = E.get(id);
+      if (!e) return;
+      opts = opts || {};
+      if (opts.push && current && current !== id) stack.push({ id: current, y: scroller.scrollTop });
+      if (!opts.push && !opts.back) stack = [];
+      current = id;
+      scroller.innerHTML = entryHTML(e);
+      scroller.scrollTop = opts.y || 0;
+      $(".dive-back", panel).hidden = !stack.length;
+      $(".dive-crumb", panel).textContent = stack.length ? "Back to " + nameOf(stack[stack.length - 1].id) : "Deep dive";
+      panel.dataset.type = e.type;
+      const wasHidden = panel.hidden;
+      panel.hidden = false;
+      dscrim.hidden = !phone();
+      document.body.classList.add("dive-open");
+      hidePeek();
+      $$(".term.on").forEach((t) => t.classList.remove("on"));
+      if (opts.from) opts.from.classList.add("on");
+      if (wasHidden) requestAnimationFrame(() => panel.classList.add("in"));
+      if (!opts.keepFocus) $(".dive-close", panel).focus({ preventScroll: true });
+    }
+    function close() {
+      if (panel.hidden) return false;
+      panel.classList.remove("in");
+      panel.hidden = true;
+      dscrim.hidden = true;
+      document.body.classList.remove("dive-open");
+      $$(".term.on").forEach((t) => t.classList.remove("on"));
+      stack = []; current = null;
+      return true;
+    }
+    function back() {
+      const prev = stack.pop();
+      if (prev) open(prev.id, { back: true, y: prev.y });
+    }
+    $(".dive-close", panel).addEventListener("click", close);
+    $(".dive-back", panel).addEventListener("click", back);
+    dscrim.addEventListener("click", close);
+
+    // Swipe the sheet down to close (phones)
+    let drag = null;
+    $(".dive-bar", panel).addEventListener("touchstart", (ev) => { drag = { y: ev.touches[0].clientY, dy: 0 }; panel.style.transition = "none"; }, { passive: true });
+    $(".dive-bar", panel).addEventListener("touchmove", (ev) => {
+      if (!drag) return;
+      drag.dy = Math.max(0, ev.touches[0].clientY - drag.y);
+      panel.style.transform = `translateY(${drag.dy}px)`;
+    }, { passive: true });
+    $(".dive-bar", panel).addEventListener("touchend", () => {
+      if (!drag) return;
+      panel.style.transition = ""; panel.style.transform = "";
+      if (drag.dy > 90) close();
+      drag = null;
+    });
+
+    /* ───────────── Entry content ───────────── */
+    function figureHTML(id) {
+      const im = IMG[id];
+      if (!im) return "";
+      return `<figure class="dive-fig">
+        <a href="${esc(im.page)}" target="_blank" rel="noopener"><img src="${esc(im.src)}" alt="${esc(im.alt || "")}" loading="lazy" onerror="this.closest('figure').remove()"></a>
+        <figcaption>${esc(im.caption || "")} <span class="credit">${esc(im.credit || "")}${im.license ? " · " + esc(im.license) : ""} · <a href="${esc(im.page)}" target="_blank" rel="noopener">Wikimedia Commons</a></span></figcaption>
+      </figure>`;
+    }
+    function mapHTML(id, px) {
+      const fo = A && A.focus[id];
+      if (!fo) return "";
+      const svg = A.svg(fo.map, { points: fo.points, journeys: fo.journeys, steps: fo.steps, highlight: [pointFor(id)].concat(fo.highlight || []), px: px || panelWidth(), label: `Map: ${nameOf(id)}` });
+      const steps = (fo.steps || []).map(([j, i]) => ({ j, i, s: A.journeys[j].steps[i] }));
+      const legend = steps.length
+        ? `<ol class="map-steps">${steps.map(({ j, i, s }) => `<li><span class="n">${i + 1}</span><span class="t">${s.time ? `<b>${esc(s.time)}</b> ` : ""}${esc(s.label)}</span>${byId.has(s.scene) ? `<button class="go" data-goto-scene="${s.scene}">Read</button>` : ""}</li>`).join("")}</ol>`
+        : "";
+      const alt = (fo.journeys || []).includes("dolorosa") ? `<p class="map-note"><i class="dash"></i> Dashed: the traditional Via Dolorosa, from the Antonia Fortress. Hollow dot: a site favored by tradition rather than by most historians.</p>` : "";
+      return `<div class="dive-map">${svg}${legend}${alt}</div>`;
+    }
+    function pointFor(id) {
+      if (A.points[id]) return id;
+      const k = Object.keys(A.points).find((p) => A.points[p].term === id);
+      return k || null;
+    }
+    function connectionsHTML(e) {
+      const cs = (e.connections || []).filter((c) => E.has(c.id));
+      if (!cs.length) return "";
+      const card = (c) => {
+        const o = E.get(c.id);
+        return `<li><button class="conn-card" data-term="${c.id}"><span class="av t-${o.type}">${esc(initials(o.name))}</span><span class="who"><b>${esc(o.name)}</b><small>${esc(c.label)}</small></span></button></li>`;
+      };
+      const N = 5;
+      const more = cs.length > N + 1
+        ? `<details class="conn-more"><summary>${cs.length - N} more connections</summary><ul class="conn">${cs.slice(N).map(card).join("")}</ul></details>`
+        : "";
+      return `<section class="dive-sec"><h3>Connections</h3><ul class="conn">${(more ? cs.slice(0, N) : cs).map(card).join("")}</ul>${more}</section>`;
+    }
+    const initials = (n) => n.replace(/^(the|The)\s+/, "").split(/\s+/).filter((w) => /^[A-Z]/.test(w)).slice(0, 2).map((w) => w[0]).join("") || n[0];
+    function entryHTML(e) {
+      const t = TYPE[e.type] || TYPE.thing;
+      const sections = (e.sections || []).map((s) => `<section class="dive-sec"><h3>${esc(s.h)}</h3>${(s.p || []).map((p) => `<p>${rich(p)}</p>`).join("")}</section>`).join("");
+      const facts = (e.facts || []).length ? `<section class="dive-sec facts"><h3>Worth knowing</h3><ul>${e.facts.map((f) => `<li>${rich(f)}</li>`).join("")}</ul></section>` : "";
+      const debated = e.debated ? `<div class="dive-debate"><b>Scholars differ</b><p>${rich(e.debated)}</p></div>` : "";
+      const refs = (e.refs || []).length ? `<section class="dive-sec"><h3>Key passages</h3><div class="refs">${e.refs.map((r) => {
+        const home = refHome(r);
+        return home ? `<button class="ref" data-goto-scene="${home}">${esc(r)}</button>` : `<span class="ref">${esc(r)}</span>`;
+      }).join("")}</div></section>` : "";
+      const ap = appearsIn(e.id);
+      const appearsH = ap.length ? `<section class="dive-sec"><h3>In this week’s story <small>${ap.length} event${ap.length > 1 ? "s" : ""}</small></h3><div class="refs">${ap.map((pid) => `<button class="ref ev" data-goto-scene="${pid}">${esc(byId.get(pid).title)}</button>`).join("")}</div></section>` : "";
+      const head = `<header class="dive-head t-${e.type}">
+          <div class="dive-kind">${esc(t.label)}</div>
+          <h2 id="dive-title">${esc(e.name)}</h2>
+          ${e.role ? `<div class="dive-role">${esc(e.role)}</div>` : ""}
+        </header>
+        <p class="dive-lead">${rich(e.summary || "")}</p>`;
+      const fig = figureHTML(e.id);
+      const map = mapHTML(e.id);
+      const mapBlock = map ? `<section class="dive-sec"><h3>${e.type === "place" ? "On the map" : "Where it happened"}</h3>${map}</section>` : "";
+      const powerLink = POWER_IDS.has(e.id) ? `<button class="power-link" data-guide="power">See how ${esc(e.name)} fits among those who held power <span aria-hidden="true">→</span></button>` : "";
+      if (e.type === "place") return head + mapBlock + fig + debated + sections + connectionsHTML(e) + facts + refs + appearsH;
+      if (e.type === "thing") return head + fig + debated + sections + facts + mapBlock + refs + appearsH;
+      return head + fig + connectionsHTML(e) + powerLink + debated + sections + mapBlock + facts + refs + appearsH;
+    }
+
+    /* ───────────── Hover preview (mouse only) ───────────── */
+    let peekTimer = null;
+    function showPeek(el) {
+      const e = E.get(el.dataset.term);
+      if (!e || !panel.hidden && current === e.id) return;
+      peek.innerHTML = `<div class="pk-kind">${esc((TYPE[e.type] || TYPE.thing).label)}</div><b>${esc(e.name)}</b>${e.role ? `<small>${esc(e.role)}</small>` : ""}<p>${esc(String(e.summary || "").replace(/\[\[([\w-]+)(?:\|([^\]]+))?\]\]/g, (m, id, l) => l || nameOf(id)))}</p><span class="pk-more">Select to read more</span>`;
+      peek.hidden = false;
+      const r = el.getBoundingClientRect();
+      const w = Math.min(320, window.innerWidth - 24);
+      peek.style.width = w + "px";
+      let x = Math.max(12, Math.min(window.innerWidth - w - 12, r.left + r.width / 2 - w / 2));
+      let y = r.bottom + 8;
+      const h = peek.offsetHeight;
+      if (y + h > window.innerHeight - 12) y = r.top - h - 8;
+      peek.style.left = x + "px"; peek.style.top = y + "px";
+    }
+    function hidePeek() { clearTimeout(peekTimer); peek.hidden = true; }
+    document.addEventListener("mouseover", (ev) => {
+      if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+      const t = ev.target.closest && ev.target.closest(".term");
+      if (!t) return;
+      clearTimeout(peekTimer);
+      peekTimer = setTimeout(() => showPeek(t), 380);
+    });
+    document.addEventListener("mouseout", (ev) => {
+      const t = ev.target.closest && ev.target.closest(".term");
+      if (t && !(ev.relatedTarget && t.contains(ev.relatedTarget))) hidePeek();
+    });
+    window.addEventListener("scroll", hidePeek, { passive: true });
+
+    /* ───────────── Who held power (diagram) ───────────── */
+    const POWER = [
+      { key: "rome", title: "Rome", sub: "The occupying power", nodes: [
+        { id: "caesar", note: "Emperor Tiberius, AD 14–37" },
+        { arrow: "appointed" },
+        { id: "pilate", note: "Prefect of Judea, AD 26–36", key: true },
+        { arrow: "commanded" },
+        { id: "roman-soldiers", note: "Auxiliary troops", also: ["centurion"] },
+      ] },
+      { key: "herod", title: "Herod’s house", sub: "Client rulers under Rome", nodes: [
+        { id: "herod-antipas", note: "Tetrarch of Galilee & Perea, 4 BC–AD 39", key: true },
+        { arrow: "backed by" },
+        { id: "herodians", note: "His supporters" },
+      ] },
+      { key: "temple", title: "Temple & council", sub: "Jewish self-rule, by Rome’s leave", nodes: [
+        { id: "annas", note: "High priest AD 6–15; patriarch of the ruling family", key: true },
+        { arrow: "father-in-law of" },
+        { id: "caiaphas", note: "High priest AD 18–36", key: true },
+        { arrow: "presided over" },
+        { id: "sanhedrin", note: "The ruling council", also: ["chief-priests", "elders", "scribes"] },
+        { arrow: "included" },
+        { id: "sadducees", also: ["pharisees", "joseph-arimathea", "nicodemus"] },
+      ] },
+    ];
+    const LINKS = [
+      { a: "caiaphas", b: "pilate", text: "Worked side by side for ten years; Caiaphas needed Rome to carry out an execution (John 18:31), and Pilate needed the priests to keep the peace." },
+      { a: "pilate", b: "herod-antipas", text: "Rivals — until Pilate sent Jesus to Herod. “That day Herod and Pilate became friends” (Luke 23:12)." },
+      { a: "annas", b: "caiaphas", text: "Annas, five of his sons and his son-in-law Caiaphas all held the high priesthood; Jesus was taken to Annas first (John 18:13)." },
+      { a: "judas", b: "chief-priests", text: "Judas went to the chief priests and agreed to hand Jesus over for thirty pieces of silver." },
+      { a: "joseph-arimathea", b: "sanhedrin", text: "A council member who “had not consented to their decision” (Luke 23:51) — he buried Jesus, with Nicodemus." },
+    ];
+    const POWER_IDS = new Set();
+    POWER.forEach((c) => c.nodes.forEach((n) => { if (n.id) POWER_IDS.add(n.id); (n.also || []).forEach((x) => POWER_IDS.add(x)); }));
+    LINKS.forEach((l) => { POWER_IDS.add(l.a); POWER_IDS.add(l.b); });
+
+    function nodeBtn(id, cls) {
+      const e = E.get(id);
+      return e ? `<button class="${cls || "pnode"}" data-term="${id}">${esc(e.name)}</button>` : `<span class="${cls || "pnode"}">${esc(id)}</span>`;
+    }
+    function powerHTML() {
+      const cols = POWER.map((c) => `<div class="pcol pc-${c.key}">
+          <div class="pcol-head"><b>${esc(c.title)}</b><small>${esc(c.sub)}</small></div>
+          ${c.nodes.map((n) => n.arrow
+            ? `<div class="parrow"><span>${esc(n.arrow)}</span></div>`
+            : `<div class="pcard${n.key ? " key" : ""}">${nodeBtn(n.id)}${n.note ? `<small>${esc(n.note)}</small>` : ""}${(n.also || []).length ? `<div class="also">${n.also.map((x) => nodeBtn(x, "pchip")).join("")}</div>` : ""}</div>`).join("")}
+        </div>`).join("");
+      const links = LINKS.map((l) => `<li><span class="pair">${nodeBtn(l.a, "pchip")}<i aria-hidden="true">⇄</i>${nodeBtn(l.b, "pchip")}</span><span>${esc(l.text)}</span></li>`).join("");
+      return `<div class="power">${cols}</div><ul class="plinks">${links}</ul>`;
+    }
+
+    /* ───────────── Guide view ───────────── */
+    function stepsListHTML(jk) {
+      const j = A.journeys[jk];
+      return `<ol class="g-steps">${j.steps.map((s, i) => {
+        const from = A.points[s.from], to = A.points[s.to];
+        const place = (p) => p.term && E.has(p.term) ? `<button class="xref" data-term="${p.term}">${esc(E.get(p.term).name)}</button>` : esc(p.name);
+        return `<li><span class="n">${i + 1}</span><div>
+          ${s.time ? `<div class="when">${esc(s.time)}</div>` : ""}
+          <div class="what">${esc(s.label)}</div>
+          <div class="where">${place(from)} <span aria-hidden="true">→</span> ${place(to)}${byId.has(s.scene) ? ` <button class="go" data-goto-scene="${s.scene}">Read</button>` : ""}</div>
+        </div></li>`;
+      }).join("")}</ol>`;
+    }
+    function indexHTML() {
+      const groups = ["person", "group", "place", "thing"].map((type) => {
+        const list = Array.from(E.values()).filter((e) => e.type === type).sort((a, b) => (b.major ? 1 : 0) - (a.major ? 1 : 0) || a.name.localeCompare(b.name));
+        if (!list.length) return "";
+        return `<div class="gx-group" data-type="${type}"><h3>${TYPE[type].plural} <small>${list.length}</small></h3><div class="gx-grid">${list.map((e) => `
+          <button class="gx-card t-${e.type}${e.major ? " major" : ""}" data-term="${e.id}" data-search="${esc((e.name + " " + (e.role || "") + " " + (e.aliases || []).map((a) => (typeof a === "string" ? a : a.t)).join(" ")).toLowerCase())}">
+            ${IMG[e.id] && e.major ? `<span class="thumb" style="background-image:url('${esc(IMG[e.id].src)}')"></span>` : ""}
+            <b>${esc(e.name)}</b>${e.role ? `<small>${esc(e.role)}</small>` : ""}
+          </button>`).join("")}</div></div>`;
+      }).join("");
+      return `<div class="gx-tools">
+          <div class="gx-filter" role="tablist">${["all", "person", "group", "place", "thing"].map((k, i) => `<button class="${i ? "" : "on"}" data-gx="${k}">${k === "all" ? "All" : TYPE[k].plural}</button>`).join("")}</div>
+          <input type="search" class="gx-search" placeholder="Search names, places, customs…" aria-label="Search the guide">
+        </div>${groups}`;
+    }
+    function guideHTML() {
+      const fit = (n) => Math.min(n, window.innerWidth - 34);
+      const cityAll = ["upper-room", "gethsemane", "golgotha", "tomb", "antonia", "hasmonean", "high-priest-house", "praetorium", "temple"];
+      return `<div class="guide">
+        <section class="g-hero">
+          <div class="eyebrow">Deep dives</div>
+          <h1>People, Places &amp; Things</h1>
+          <p class="lede">Who were these people, what were these places, and why did these details matter in AD 30?
+          Throughout the story, <span class="term demo">underlined words</span> open a deep dive. Here is all of it in one place.</p>
+          <nav class="g-jump">
+            <a href="#g-night">The longest night</a><a href="#g-power">Who held power</a><a href="#g-city">Jerusalem</a><a href="#g-region">The land</a><a href="#g-index">Index</a>
+          </nav>
+        </section>
+
+        <section class="g-block" id="g-night">
+          <h2>The longest night</h2>
+          <p class="g-intro">From the supper on Thursday evening to the tomb on Friday before sunset, Jesus was led back and forth across Jerusalem.
+          Most of these sites cannot be pinned down exactly; this map follows the most widely held reconstructions. Select a place to read more.</p>
+          <div class="g-route">
+            <div class="g-map">${A.svg("city", { points: cityAll, journeys: ["passion", "dolorosa"], px: fit(640), pad: window.innerWidth < 600 ? 1.3 : 1.18, aspect: window.innerWidth < 600 ? 1.2 : 0.9, label: "Map of Jesus’ route on Thursday night and Friday" })}
+              <p class="map-note"><i class="dash"></i> Dashed: the traditional Via Dolorosa from the Antonia Fortress, a route fixed by later tradition. Most historians now place Pilate’s judgment seat at Herod’s palace.</p></div>
+            ${stepsListHTML("passion")}
+          </div>
+        </section>
+
+        <section class="g-block" id="g-power">
+          <h2>Who held power</h2>
+          <p class="g-intro">Judea in AD 30 had layers of authority: a Roman governor with the power of life and death; a Jewish high priest and council who ran the temple and daily life; and Herod Antipas, a Jewish client-king ruling Galilee for Rome. Jesus passed through the hands of all three in a single morning.</p>
+          ${powerHTML()}
+        </section>
+
+        <section class="g-block" id="g-city">
+          <h2>Jerusalem in the time of Jesus</h2>
+          <p class="g-intro">A walled city of perhaps 40,000 people, swelling several times over at Passover. The temple platform dominated the east; Herod’s palace guarded the west; the Mount of Olives rose across the Kidron Valley, with Bethany beyond.</p>
+          <div class="g-map wide">${A.svg("city", { journeys: ["entry", "passion"], full: true, px: fit(900), label: "Map of first-century Jerusalem and the Mount of Olives" })}</div>
+          ${stepsListHTML("entry")}
+        </section>
+
+        <section class="g-block" id="g-region">
+          <h2>The land</h2>
+          <p class="g-intro">After the resurrection the story widens: two disciples walk to Emmaus, and the disciples return north to Galilee, where it all began.</p>
+          <div class="g-route region">
+            <div class="g-map">${A.svg("region", { journeys: ["after"], points: ["jerusalem", "sea-of-tiberias", "caesarea", "emmaus", "nazareth"], px: fit(560), label: "Map of Judea, Samaria and Galilee" })}</div>
+            ${stepsListHTML("after")}
+          </div>
+        </section>
+
+        <section class="g-block" id="g-index">
+          <h2>Index</h2>
+          ${indexHTML()}
+        </section>
+      </div>`;
+    }
+    function filterGuide(root) {
+      const q = ($(".gx-search", root).value || "").trim().toLowerCase();
+      const k = ($(".gx-filter .on", root) || {}).dataset ? $(".gx-filter .on", root).dataset.gx : "all";
+      $$(".gx-group", root).forEach((g) => {
+        let n = 0;
+        $$(".gx-card", g).forEach((c) => { const ok = !q || c.dataset.search.includes(q); c.hidden = !ok; if (ok) n++; });
+        g.hidden = (k !== "all" && g.dataset.type !== k) || !n;
+      });
+    }
+
+    /* ───────────── Events ───────────── */
+    document.addEventListener("click", (ev) => {
+      const gx = ev.target.closest(".gx-filter button");
+      if (gx) {
+        $$("button", gx.parentNode).forEach((b) => b.classList.toggle("on", b === gx));
+        return filterGuide(gx.closest(".g-block"));
+      }
+      const sc = ev.target.closest("[data-goto-scene], .step-num[data-scene]");
+      if (sc) {
+        ev.preventDefault(); ev.stopPropagation();
+        close();
+        return goScene(sc.dataset.gotoScene || sc.dataset.scene);
+      }
+      const pl = ev.target.closest("[data-guide]");
+      if (pl) { close(); return api.goGuide(pl.dataset.guide); }
+      const t = ev.target.closest("[data-term]");
+      if (t && !t.classList.contains("demo")) {
+        ev.preventDefault(); ev.stopPropagation();
+        const inPanel = !!t.closest("#dive");
+        if (!inPanel && current === t.dataset.term) return close();
+        open(t.dataset.term, { push: inPanel, from: t.classList.contains("term") ? t : null });
+      }
+    }, true);
+    document.addEventListener("keydown", (ev) => {
+      if ((ev.key === "Enter" || ev.key === " ") && ev.target.matches && ev.target.matches(".term, .atlas [data-term]")) {
+        ev.preventDefault();
+        open(ev.target.dataset.term, { from: ev.target.classList.contains("term") ? ev.target : null });
+      }
+    });
+    document.addEventListener("input", (ev) => { if (ev.target.matches(".gx-search")) filterGuide(ev.target.closest(".g-block")); });
+
+    return { ready, entries: E, segment, open, close, isOpen: () => !panel.hidden, guideHTML, back };
+  };
+})();
