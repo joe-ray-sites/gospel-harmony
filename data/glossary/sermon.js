@@ -81,7 +81,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Salt of the earth",
     role: "Image of the disciples’ effect on the world",
-    aliases: [{ t: "salt of the earth", in: ["mt 5:13"] }],
+    aliases: [
+      { t: "salt of the earth", in: ["mt 5:13"] },
+      { t: "salted with fire", in: ["mk 9:49"] },
+      { t: "Salt", in: ["mk 9:50"] },
+    ],
     summary: "“You are the salt of the earth,” Jesus tells his followers, and warns that salt which loses its savor is good for nothing. Salt flavored and preserved food, sealed covenants and seasoned sacrifices.",
     sections: [
       { h: "What it was", p: [
@@ -90,6 +94,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Sermon on the Mount", p: [
         "Pure sodium chloride cannot lose its taste, which has led to several explanations of Jesus’ warning. Salt from the Dead Sea was often impure: if damp got in, the salt could leach away and leave a tasteless white residue that looked the same. The Greek verb for “loses its savor” also means “becomes foolish,” the same root as the fool in Matthew 5:22, so the saying may carry a play on words: disciples who lose their distinctiveness are as useless as foolish salt, fit only to be thrown on the road.",
         "The saying is paired with the [[lamp|light of the world]]. Both images assume that the disciples matter to everyone around them, not only to themselves.",
+      ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "Mark ends Jesus’ teaching in Capernaum with three sayings about salt: “For everyone will be salted with fire. Salt is good, but if the salt loses its saltiness, with what will you season it? Have salt among yourselves, and be at peace with one another” (Mark 9:49–50). The first is one of the most puzzling sentences in the Gospels. It probably recalls the Law’s command to salt every offering (Leviticus 2:13): disciples will be refined and offered to God through trial. “Have salt among yourselves” turns the image to the disciples who had just been arguing about who was greatest.",
       ]},
     ],
     facts: [
@@ -180,9 +187,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Gehenna (hell)",
     role: "The valley that became a name for final judgment",
     aliases: [
-      { t: "fire of hell", in: ["mt 5:22"] },
-      { t: "hell", in: ["mt 5", "mt 10:28", "mt 23"] },
+      { t: "fire of hell", in: ["mt 5:22", "mt 18:9"] },
+      { t: "hell", in: ["mt 5", "mt 10:28", "mt 23", "mk 9:43-47", "mt 18:9"] },
       { t: "fiery furnace", in: ["mt 13:42", "mt 13:50"] },
+      { t: "unquenchable fire", in: ["mk 9:43"] },
+      { t: "eternal fire", in: ["mt 18:8"] },
     ],
     summary: "The word translated “hell” in the Sermon on the Mount is Gehenna, from the Hebrew Ge Hinnom, the Valley of Hinnom on the south side of Jerusalem. Once the site of child sacrifice, it became in Jewish thought a name for the place of fiery punishment after the judgment.",
     sections: [
@@ -196,6 +205,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "In Parables and Power", p: [
         "Sending out the Twelve, Jesus told them not to fear those who can kill only the body: “Instead, fear the One who can destroy both soul and body in hell” (Matthew 10:28). In the parables of the [[darnel|weeds]] and the [[dragnet|net]], the wicked are thrown at the end of the age “into the fiery furnace, where there will be weeping and gnashing of teeth” (Matthew 13:42, 50). The furnace recalls Daniel 3 and the “furnace of Gehenna” of 4 Ezra. In the same story Capernaum is warned that it will be “brought down to Hades,” the realm of the dead (Matthew 11:23).",
+      ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "In Capernaum, after warning against causing little ones to stumble, Jesus said it was better to enter life maimed, lame or with one eye than to be thrown “into hell, into the unquenchable fire” (Mark 9:43). Mark adds a quotation from the last verse of Isaiah, “where ‘their worm never dies, and the fire is never quenched’” (Mark 9:48; Isaiah 66:24), which pictures the corpses of God’s enemies outside Jerusalem. Matthew has the same sayings as “the eternal fire” and “the fire of hell” (Matthew 18:8–9). As in the Sermon on the Mount, the cutting off of hand and eye is a vivid demand for decisive action against sin, not an instruction to maim oneself.",
       ]},
       { h: "Today", p: [
         "The valley, known in Hebrew as Gei Ben Hinnom, is now a park below Mount Zion and the Old City walls. Rock-cut tombs of the First Temple period line its slopes, and in one of them, at Ketef Hinnom, two tiny silver scrolls were found in 1979 bearing the priestly blessing of Numbers 6, among the oldest known texts of the Bible. Tradition places Akeldama, the [[field-of-blood|Field of Blood]] bought with Judas’s silver, on its southern side.",
@@ -213,7 +225,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "jeremiah", label: "Named it the Valley of Slaughter" },
       { id: "raca", label: "The insult that leads toward it" },
     ],
-    refs: ["Matthew 5:22", "Matthew 5:29–30", "Matthew 10:28", "Matthew 23:15", "Matthew 23:33", "Mark 9:43–48", "2 Kings 23:10", "Jeremiah 7:31–32"],
+    refs: ["Matthew 5:22", "Matthew 5:29–30", "Matthew 10:28", "Matthew 23:15", "Matthew 23:33", "Mark 9:43–48", "2 Kings 23:10", "Jeremiah 7:31–32", "Matthew 18:8–9", "Isaiah 66:24"],
     debated: "A popular explanation says Gehenna was Jerusalem’s burning rubbish dump, where fires never went out. That idea is first found in the medieval commentator David Kimhi, around AD 1200; there is no ancient text or archaeological evidence for a dump there in Jesus’ day, and most scholars now think the imagery came from the valley’s history and from prophecy, such as Isaiah 66:24, rather than from smoldering refuse.",
   },
   {
@@ -375,7 +387,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Hypocrites",
     role: "Play-actors in religion",
     aliases: [
-      { t: "hypocrites", in: ["mt 6", "mt 22-24"] },
+      { t: "hypocrites", in: ["mt 6", "mt 22-24", "mt 15:7", "mk 7:6"] },
       { t: "hypocrite", in: ["mt 7", "lk 6"] },
     ],
     summary: "The Greek hypokritēs was a stage actor. Jesus uses the word for people whose religion is a performance: giving, praying and fasting to be seen, or correcting others while ignoring their own faults.",
@@ -386,6 +398,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Sermon on the Mount", p: [
         "The hypocrites of Matthew 6 do their good works “in the synagogues and on the streets.” They [[almsgiving|give to the needy]] with fanfare, pray on street corners and make their faces gloomy when they [[fasting|fast]], all to be noticed. Jesus does not deny they are rewarded: they get the attention they wanted, and that is all they get. In chapter 7 the word turns on the listener: “You hypocrite! First take the beam out of your own eye” (see [[speck-and-beam]]).",
         "In Matthew 23 the same charge falls on the [[scribes]] and [[pharisees|Pharisees]] in seven woes. Matthew uses the word about thirteen times, far more than any other Gospel.",
+      ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "When Pharisees and scribes from Jerusalem complained that the disciples ate with unwashed hands, Jesus called them “hypocrites” and quoted Isaiah: “These people honor Me with their lips, but their hearts are far from Me” (Mark 7:6; Isaiah 29:13). The charge was that outward observance of the [[tradition-of-elders|tradition of the elders]] had taken the place of obedience from the heart, as in the vow of [[corban]] that excused a man from supporting his parents.",
       ]},
     ],
     facts: [
@@ -399,8 +414,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "speck-and-beam", label: "“You hypocrite!”" },
       { id: "pharisees", label: "Called hypocrites in Matthew 23" },
       { id: "scribes", label: "Called hypocrites in Matthew 23" },
+      { id: "tradition-of-elders", label: "The dispute where Jesus used the word" },
     ],
-    refs: ["Matthew 6:2", "Matthew 6:5", "Matthew 6:16", "Matthew 7:5", "Luke 6:42", "Matthew 23:13–29", "Isaiah 29:13"],
+    refs: ["Matthew 6:2", "Matthew 6:5", "Matthew 6:16", "Matthew 7:5", "Luke 6:42", "Matthew 23:13–29", "Isaiah 29:13", "Mark 7:6–8", "Matthew 15:7–9"],
   },
   {
     id: "lords-prayer",
@@ -480,6 +496,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     aliases: [
       { t: "Gentiles", in: ["mt 5-7", "mt 10:5", "mt 10:18", "lk 2:32", "lk 21:24", "lk 22:25"] },
       { t: "pagans", in: ["mt 6:7"] },
+      { t: "pagan", in: ["mt 18:17"] },
     ],
     summary: "The non-Jewish peoples, in Hebrew the goyim, “the nations.” In the Sermon on the Mount they stand for people who do not know the God of Israel: they greet only their own, babble in prayer and chase after food and clothing.",
     sections: [
@@ -490,6 +507,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Sermon on the Mount", p: [
         "Jesus uses the Gentiles as a standard his followers must go beyond. Even Gentiles greet their own brothers (Matthew 5:47), as even [[tax-collectors|tax collectors]] love those who love them. Do not pray like “pagans,” who heap up words (6:7). Do not worry about food and clothes, “for the Gentiles strive after all these things” (6:32), while your Father already knows your needs.",
         "The same Gospel opens with Gentile [[magi]] worshiping the child and closes with the command to make disciples “of all nations” (Matthew 28:19), the same Greek word. Simeon had already called Jesus “a light for revelation to the Gentiles” (Luke 2:32).",
+      ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "Much of this story takes place on Gentile ground: the region of [[tyre-sidon|Tyre]], where a Syrophoenician woman begged for her daughter, the [[decapolis|Decapolis]], and [[caesarea-philippi|Caesarea Philippi]]. In Matthew 18:17 Jesus uses the word in its ordinary Jewish sense: a brother who refuses even the church’s correction is to be treated “as a pagan or a tax collector,” that is, as an outsider to the community. Matthew’s readers knew, though, that Jesus had welcomed both tax collectors and Gentiles.",
       ]},
     ],
     facts: [
@@ -504,7 +524,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "greeks", label: "Gentiles who asked to see Jesus" },
       { id: "simeon", label: "Called Jesus a light for the Gentiles" },
     ],
-    refs: ["Matthew 5:47", "Matthew 6:7–8", "Matthew 6:31–32", "Luke 6:17", "Luke 2:32", "Matthew 28:19", "Isaiah 49:6"],
+    refs: ["Matthew 5:47", "Matthew 6:7–8", "Matthew 6:31–32", "Luke 6:17", "Luke 2:32", "Matthew 28:19", "Isaiah 49:6", "Matthew 18:17", "Mark 7:24–30"],
   },
   {
     id: "treasure-in-heaven",

@@ -126,6 +126,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Magdala",
     role: "Lakeside fishing town, home of Mary Magdalene",
+    aliases: [
+      { t: "Magadan", in: ["mt 15:39"] },
+    ],
     summary: "A prosperous Jewish town on the western shore of the Sea of Galilee, between Tiberias and Capernaum, best known as the home of Mary Magdalene. Excavations since 2009 have uncovered one of the very few synagogues in the land that was in use in Jesus’ day.",
     sections: [
       { h: "Then", p: [
@@ -134,6 +137,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "In Parables and Power", p: [
         "Luke introduces the women who traveled with Jesus and the Twelve: “Mary called Magdalene, from whom seven demons had gone out,” [[joanna|Joanna]], Susanna and many others, who supported them “out of their own means” (Luke 8:1–3). “Magdalene” means “from Magdala,” so [[mary-magdalene|Mary]] is identified by her hometown, much as Jesus was called “of Nazareth.” The Gospels never say Jesus visited the town, though Matthew 15:39 says he went to “the region of Magadan,” which some manuscripts read as Magdala.",
+      ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "After the feeding of the four thousand, Matthew says Jesus “went to the region of Magadan” (Matthew 15:39); Mark’s parallel names “the district of [[dalmanutha|Dalmanutha]]” (Mark 8:10). Magadan is otherwise unknown. Some manuscripts of Matthew read Magdala, and many scholars think Magdala or its neighborhood is meant, but the identification is uncertain: the unfamiliar name is more likely to be original, since copyists tended to replace strange names with familiar ones. There the Pharisees and Sadducees came demanding a sign from heaven.",
       ]},
       { h: "Today", p: [
         "In 2009, during building work for a Catholic guest house, archaeologists of the Israel Antiquities Authority found a synagogue of the first century, with mosaic floors, painted walls and stone benches. A coin minted at Tiberias around AD 29 was found in it. In the center stood a carved stone block, now called the Magdala Stone, decorated with a seven-branched menorah, one of the earliest such carvings found outside Jerusalem, and with designs that many think represent the temple. Excavations have also revealed streets, houses, ritual baths and the harbor. The Duc in Altum church, opened in 2014, stands beside the site.",
@@ -151,6 +157,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "sea-of-tiberias", label: "The lake it fished" },
       { id: "capernaum", label: "A few miles up the shore" },
       { id: "galilee-boat", label: "Found a short way to the north" },
+      { id: "dalmanutha", label: "Mark’s name for the place Matthew calls Magadan" },
     ],
     refs: ["Luke 8:1–3", "Matthew 15:39", "Mark 15:40", "John 20:1–18"],
     debated: "Whether Magdala and Josephus’s Taricheae are the same place is debated. Pliny the Elder seems to put Taricheae at the south end of the lake, and some scholars accept two separate towns; most excavators of Magdala think the identification is right.",
@@ -311,6 +318,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "Why it matters here", p: [
         "“It is like a mustard seed, which is the smallest of all seeds sown upon the earth. But after it is planted, it grows to be the largest of all garden plants and puts forth great branches, so that the birds of the air nest in its shade” (Mark 4:31–32). Matthew says it “becomes a tree” (Matthew 13:32). The birds recall the prophets’ great trees: Nebuchadnezzar’s tree, which sheltered every creature (Daniel 4:12), and the cedar God would plant on Israel’s mountain, where “birds of every kind” would nest (Ezekiel 17:23). God’s kingdom, beginning with a Galilean teacher and a handful of followers, would become a shelter for the nations.",
       ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "When the disciples could not drive out the demon from a [[demon-boy-father|father’s]] son at the foot of the mountain of the Transfiguration, they asked Jesus why. “Because you have so little faith,” he answered. “If you have faith the size of a mustard seed, you can say to this mountain, ‘Move from here to there,’ and it will move” (Matthew 17:20). The image is the same as in the parable: the smallest of seeds, with results out of all proportion to its size. What matters is not the amount of faith but its object.",
+      ]},
     ],
     facts: [
       "The mustard seed is not literally the smallest seed in the world; orchid seeds are smaller. Jesus uses the common expression of his hearers.",
@@ -324,7 +334,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "daniel", label: "Saw a great tree with birds in its branches" },
       { id: "parable", label: "One of the parables by the lake" },
     ],
-    refs: ["Mark 4:30–32", "Matthew 13:31–32", "Luke 13:18–19", "Matthew 17:20", "Ezekiel 17:22–24", "Daniel 4:10–12"],
+    refs: ["Mark 4:30–32", "Matthew 13:31–32", "Luke 13:18–19", "Matthew 17:20", "Ezekiel 17:22–24", "Daniel 4:10–12", "Luke 17:6"],
     debated: "Some interpreters think Jesus chose mustard, a fast-spreading plant rather than a noble cedar, with a touch of humor or provocation: God’s kingdom grows like a weed and takes over the garden. Others think the stress is simply on the contrast between small beginning and large result. Whether the birds stand for the Gentile nations is also debated.",
   },
   {
@@ -367,7 +377,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Leaven",
     role: "The sourdough that works through the whole batch",
-    aliases: [{ t: "leaven", in: ["mt 13:33"] }],
+    aliases: [
+      { t: "leaven", in: ["mt 13:33", "mt 16:6-12", "mk 8:15"] },
+    ],
     summary: "Leaven was a lump of old, fermented dough kept back from the last baking and worked into the next. Jesus compared the kingdom of heaven to a little leaven that a woman hid in three measures of flour until all of it rose.",
     sections: [
       { h: "What it was", p: [
@@ -376,6 +388,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "Why it matters here", p: [
         "“The kingdom of heaven is like leaven that a woman took and mixed into three measures of flour, until all of it was leavened” (Matthew 13:33). Here the hidden, spreading power of leaven is good. The Greek verb is literally “hid,” and the quantity is huge: three measures (Greek sata, Hebrew seahs) was perhaps 30 to 50 pounds of flour, bread for well over a hundred people, the amount [[abraham|Abraham]] asked Sarah to bake for his three heavenly visitors (Genesis 18:6). Like the [[mustard-seed|mustard seed]], the parable sets a small, hidden beginning against a vast result.",
+      ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "Crossing the lake after the Pharisees demanded a sign, the disciples realized they had brought only one loaf. Jesus warned them, “Beware of the leaven of the Pharisees and of Herod” (Mark 8:15), or in Matthew, “of the Pharisees and Sadducees” (Matthew 16:6). They thought he was talking about bread. He reminded them of the [[loaves-and-fishes|five loaves and the seven]] and how many basketfuls were left. Matthew explains that he meant “the teaching of the Pharisees and Sadducees” (Matthew 16:12); Luke applies the saying to hypocrisy (Luke 12:1). Here leaven has its usual negative sense: a small influence that works unseen through the whole.",
       ]},
     ],
     facts: [
@@ -390,7 +405,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "pharisees", label: "Their “leaven” Jesus warned against" },
       { id: "abraham", label: "Three measures for his guests" },
     ],
-    refs: ["Matthew 13:33", "Luke 13:20–21", "Genesis 18:6", "Exodus 12:15", "Mark 8:15", "1 Corinthians 5:6–8"],
+    refs: ["Matthew 13:33", "Luke 13:20–21", "Genesis 18:6", "Exodus 12:15", "Mark 8:15", "1 Corinthians 5:6–8", "Matthew 16:5–12", "Mark 8:13–21"],
     debated: "Because leaven usually symbolizes corruption in Scripture, a few interpreters have read the parable as a warning that false teaching would spread through the church. Most scholars reject this: the parable says the kingdom itself is like leaven, and the surprise lies in using a usually negative image for God’s quiet, pervasive work.",
   },
   {

@@ -51,7 +51,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "The Lake of Gennesaret",
     role: "Luke’s name for the Sea of Galilee",
-    aliases: ["Lake of Gennesaret"],
+    aliases: [
+      "Lake of Gennesaret",
+      { t: "Gennesaret", in: ["mt 14:34", "mk 6:53"] },
+    ],
     summary: "Luke’s name for the freshwater lake the other Gospels call the Sea of Galilee. Gennesaret was also the name of the fertile plain on its northwest shore, between Magdala and Capernaum, where Peter and his partners fished.",
     sections: [
       { h: "Then", p: [
@@ -60,6 +63,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "In the Galilean ministry", p: [
         "Luke sets the call of [[peter|Simon Peter]] here (Luke 5:1–11). With the crowd pressing on him, Jesus got into Simon’s boat and taught from a little way offshore, a natural amphitheater for the voice. Then he told the tired fishermen, who had “worked hard all night without catching anything,” to put out into deep water. Night was the usual time for net fishing on the lake, and daylight the wrong time, which makes the huge catch more striking. Simon fell at Jesus’ knees, and Jesus answered, “From now on you will catch men.” Simon, [[james-zebedee|James]] and [[john-apostle|John]] left everything and followed him.",
+      ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "After the walk on the water, Jesus and the disciples “landed at Gennesaret and moored the boat” (Mark 6:53), on the fertile plain north of Magdala rather than at Bethsaida, where they had set out for. Josephus praises this plain for its rich soil and mild climate, where walnuts, palms, figs and olives grew side by side (Jewish War 3.516–521). People recognized Jesus at once and carried the sick on mats wherever they heard he was; in villages, towns and countryside they laid them in the marketplaces and begged to touch even the fringe of his cloak, “and all who touched Him were healed” (Mark 6:56).",
       ]},
       { h: "Today", p: [
         "The plain is now farmed by Kibbutz Ginosar, which keeps the old name. Its museum displays the “Ancient Galilee Boat,” a wooden fishing boat of the first century BC or AD found in the mud nearby during a drought in 1986, about 27 feet (8 m) long. It could have carried a crew of about five and their nets, or more passengers, and gives a good idea of the boats in this story.",
@@ -76,6 +82,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "capernaum", label: "The town at its north end" },
       { id: "galilee", label: "The region around it" },
       { id: "bethsaida", label: "Another lakeside fishing town" },
+      { id: "magdala", label: "At the southern end of the plain" },
     ],
     refs: ["Luke 5:1–11", "Mark 6:53–56", "Matthew 14:34–36", "Numbers 34:11", "Joshua 12:3"],
   },
@@ -145,7 +152,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Tyre and Sidon",
     role: "Great Phoenician ports north of Galilee",
-    aliases: ["Tyre and Sidon", { t: "Sidon", in: ["lk 4:26"] }],
+    aliases: [
+      "Tyre and Sidon",
+      { t: "Sidon", in: ["lk 4:26", "mk 7:31"] },
+      { t: "Tyre", in: ["mk 7:24", "mk 7:31"] },
+    ],
     summary: "The two famous Phoenician port cities on the Mediterranean coast north of Galilee, in what is now Lebanon. People came from their neighborhood to see Jesus, and later he went there himself.",
     sections: [
       { h: "Then", p: [
@@ -158,6 +169,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ]},
       { h: "In Parables and Power", p: [
         "The woe on [[chorazin|Chorazin]] and [[bethsaida|Bethsaida]] turns the prophets upside down. Isaiah and Ezekiel had pronounced judgment on proud Tyre and Sidon (Isaiah 23; Ezekiel 26–28); now Jesus says these pagan cities would have repented “in sackcloth and ashes,” the dress of mourning and penitence, and will fare better on the day of judgment than the Jewish towns by the lake that had seen his miracles and shrugged (Matthew 11:21–22).",
+      ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "After the dispute with the Pharisees about what makes a person unclean, Jesus left Galilee for “the region of Tyre” (Mark 7:24), “the district of Tyre and Sidon” in Matthew (15:21). He entered a house, wanting no one to know he was there, but a Gentile woman found him: Mark calls her “a Greek woman of Syrophoenician origin,” Matthew uses the old biblical name “Canaanite.” Her plea for her daughter, and her answer about the [[dogs]] eating crumbs under the table, won the healing (see [[syrophoenician-woman|the Syrophoenician woman]]).",
+        "Mark then says Jesus “left the region of Tyre and went through Sidon to the Sea of Galilee and into the region of the [[decapolis|Decapolis]]” (Mark 7:31), a long loop north and then southeast around Philip’s territory. Some scholars think Mark’s geography is vague here; others that Jesus deliberately spent time outside Antipas’s territory and away from the crowds.",
       ]},
       { h: "Today", p: [
         "Tyre (Sour) and Sidon (Saida) are still coastal cities of southern Lebanon. Tyre’s Roman remains, including a long colonnaded street, an arch and one of the largest hippodromes of the Roman world, make it a UNESCO World Heritage Site. Sidon’s harbor is guarded by a thirteenth-century Crusader Sea Castle.",
@@ -174,8 +189,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "galilee", label: "Their neighbor to the southeast" },
       { id: "money-changers", label: "Changed Tyrian shekels" },
       { id: "chorazin", label: "Judged more harshly than they" },
+      { id: "syrophoenician-woman", label: "Her daughter was healed in the region of Tyre" },
+      { id: "temple-tax", label: "Its shekels paid the tax" },
     ],
-    refs: ["Mark 3:8", "Luke 4:26", "Mark 7:24–31", "Matthew 11:21–22", "1 Kings 5:1–12", "Ezekiel 26:1–28:26", "Acts 12:20"],
+    refs: ["Mark 3:8", "Luke 4:26", "Mark 7:24–31", "Matthew 11:21–22", "1 Kings 5:1–12", "Ezekiel 26:1–28:26", "Acts 12:20", "Matthew 15:21–28", "Mark 7:31"],
   },
   {
     id: "decapolis",
@@ -196,6 +213,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In Parables and Power", p: [
         "Mark tells the story at length (Mark 5:1–20). In the [[gerasenes|region of the Gerasenes]], Jesus freed a man possessed by a “legion” of demons, which went into a herd of [[pigs]]. The frightened townspeople asked Jesus to leave, and when the healed man begged to come with him, Jesus refused and sent him home: “tell them how much the Lord has done for you.” Elsewhere in Mark Jesus often tells those he heals to keep quiet, as he does with Jairus’ family a few verses later (Mark 5:43); here, in Gentile territory, he sends a witness, and the man “began to proclaim throughout the Decapolis how much Jesus had done for him. And everyone was amazed.”",
       ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "Returning from Tyre and Sidon, Jesus came “into the region of the Decapolis” (Mark 7:31). There people brought him a [[deaf-man|deaf man]] who could hardly speak; Jesus took him aside, touched his ears and tongue, looked up to heaven, sighed and said, “Ephphatha!” (“Be opened!”). The crowd, though told to keep silent, proclaimed it all the more: “He has done all things well” (Mark 7:37). Mark seems to place the feeding of the four thousand in the same region (Mark 8:1), and many readers have seen that feeding as Jesus’ provision for Gentiles, as the first had been for Israel. Earlier in this same region the man freed from Legion had told what Jesus did for him (Mark 5:20).",
+      ]},
       { h: "Today", p: [
         "Several of the cities have impressive Roman ruins. Jerash in Jordan preserves colonnaded streets, temples and theaters; Beth-shean in Israel has a whole Roman and Byzantine city center, toppled by an earthquake in 749; and the hilltop city of Hippos, or Sussita, above the eastern shore of the lake, has been excavated since 2000.",
       ]},
@@ -211,6 +231,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "sea-of-tiberias", label: "Its cities ringed the eastern shore" },
       { id: "gerasenes", label: "Where Legion was driven out" },
       { id: "gerasene-demoniac", label: "Proclaimed Jesus throughout it" },
+      { id: "deaf-man", label: "Healed here with “Ephphatha!”" },
+      { id: "loaves-and-fishes", label: "The four thousand fed nearby" },
     ],
     refs: ["Matthew 4:25", "Mark 5:1–20", "Mark 7:31"],
   },
@@ -625,7 +647,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "The Son of Man",
     role: "Jesus’ favorite way of speaking of himself",
-    aliases: [{ t: "Son of Man", in: ["mt 9", "mt 10-13", "mk 2", "lk 5-7", "jn 5"] }],
+    aliases: [
+      { t: "Son of Man", in: ["mt 9", "mt 10-13", "mk 2", "lk 5-7", "jn 5", "mt 8:20", "mt 16-17", "mk 8-9", "lk 9", "jn 6"] },
+    ],
     summary: "The title Jesus used for himself more than any other, found about eighty times in the Gospels and almost always on his own lips. In Aramaic it could simply mean “a human being,” but it also recalled the heavenly figure of Daniel 7, given everlasting dominion by God.",
     sections: [
       {
@@ -646,7 +670,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "In this story the title appears in many moods. “The Son of Man came eating and drinking,” and was called a glutton and a friend of sinners (Matthew 11:19). A word against the Son of Man can be forgiven, but not [[blasphemy-against-spirit|blasphemy against the Spirit]] (Matthew 12:32). Like Jonah in the fish, the Son of Man will be “three days and three nights in the heart of the earth” (Matthew 12:40). And in the explanation of the [[darnel|weeds]], the Son of Man is the one who sows the good seed and at the end of the age sends his angels to gather out of his kingdom everything that causes sin (Matthew 13:37–41).",
         ]
-      }
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "This story is where the title takes on its darkest meaning. Immediately after Peter’s confession, Jesus “began to teach them that the Son of Man must suffer many things and be rejected by the elders, chief priests, and scribes, and that He must be killed and after three days rise again” (Mark 8:31). He repeated it after the Transfiguration (Mark 9:31) and would do so again on the road to Jerusalem. The same Son of Man will come “in His Father’s glory with the holy angels” (Mark 8:38), in the language of Daniel 7. Jesus answered Peter’s title, “the Christ,” with this one, holding suffering and glory together.",
+          "In John 6 the Son of Man gives the food that endures to eternal life, and those who would live must eat his flesh and drink his blood (John 6:27, 53). And to a would-be follower Jesus said, “Foxes have dens and birds of the air have nests, but the Son of Man has no place to lay His head” (Matthew 8:20; Luke 9:58).",
+        ]
+      },
     ],
     facts: [
       "No one in the Gospels calls Jesus “the Son of Man” to his face; the crowd in John 12:34 asks, “Who is this Son of Man?”",
@@ -660,7 +691,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "grain-fields-law", label: "“Lord even of the Sabbath”" },
       { id: "kingdom-of-heaven", label: "The kingdom given to him in Daniel" },
     ],
-    refs: ["Mark 2:10", "Mark 2:28", "Matthew 11:19", "Matthew 12:40", "Matthew 13:37–41", "John 5:27", "Daniel 7:13–14", "Psalm 8:4", "Mark 8:31", "Mark 14:62"],
+    refs: ["Mark 2:10", "Mark 2:28", "Matthew 11:19", "Matthew 12:40", "Matthew 13:37–41", "John 5:27", "Daniel 7:13–14", "Psalm 8:4", "Mark 8:31", "Mark 14:62", "Mark 9:31", "Matthew 8:20"],
     debated: "Scholars have long argued about what Jesus meant by the phrase. Some think he used it as a modest way of saying “I” or “a man like me”; others that he deliberately took up Daniel’s figure; others that he spoke of a coming Son of Man distinct from himself and the church later identified them. In Mark 2:27–28, some take “Son of Man” to mean humanity in general.",
   },
   {

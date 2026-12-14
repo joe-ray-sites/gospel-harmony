@@ -7,7 +7,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Joseph of Nazareth",
     role: "Mary’s husband; Jesus’ legal father",
     aliases: [
-      { t: "Joseph", in: ["mt 1-2", "lk 1-2", "lk 3:23", "jn 1:45", "lk 4:22"] },
+      { t: "Joseph", in: ["mt 1-2", "lk 1-2", "lk 3:23", "jn 1:45", "lk 4:22", "jn 6:42"] },
     ],
     summary: "A craftsman of David’s line, betrothed to Mary when she was found to be pregnant. Matthew tells the birth story through him: a righteous man guided by four dreams, who took Mary as his wife, named the child Jesus, and carried the family to Egypt and back to Nazareth.",
     sections: [
@@ -24,6 +24,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Joseph is led entirely by dreams. In the first, an angel tells him not to be afraid to take Mary as his wife, since the child is from the Holy Spirit, and to name Him Jesus. He wakes and obeys, and he names the boy – in Jewish custom, the act by which a father acknowledged a son as his own.",
           "In Luke, a Roman [[census]] takes him from Nazareth to [[bethlehem]], his ancestral town, with Mary. After the birth the couple bring the child to the [[temple]] with the offering of the poor, two birds. In Matthew, after the [[magi]] leave, a second dream sends him to [[egypt]] by night; a third tells him [[herod-great|Herod]] is dead; a fourth, with news that [[archelaus]] rules Judea, steers him to Galilee.",
           "His last appearance is at the [[passover]] when Jesus is twelve. Searching for three days, Mary says, “Your father and I have been anxiously searching for You,” and Jesus answers that He had to be in His Father’s house.",
+        ],
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "In the synagogue at Capernaum, when Jesus said He was the bread that came down from heaven, His hearers objected: “Is this not Jesus, the son of Joseph, whose father and mother we know?” As at Nazareth, knowing His family seemed to settle the question of who He was. John lets the irony stand: his readers know where Jesus truly came from.",
         ],
       },
       {
@@ -56,7 +62,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "nazareth", label: "His home town" },
       { id: "bethlehem", label: "His ancestral town, where Jesus was born" },
     ],
-    refs: ["Matthew 1:16–25", "Matthew 2:13–23", "Luke 1:27", "Luke 2:4–7", "Luke 2:16", "Luke 2:22–39", "Luke 2:41–51", "Luke 3:23", "John 1:45", "Matthew 13:55", "Luke 4:22"],
+    refs: ["Matthew 1:16–25", "Matthew 2:13–23", "Luke 1:27", "Luke 2:4–7", "Luke 2:16", "Luke 2:22–39", "Luke 2:41–51", "Luke 3:23", "John 1:45", "Matthew 13:55", "Luke 4:22", "John 6:41–42"],
     debated: "Matthew names Joseph’s father Jacob; Luke calls Joseph “son of Heli.” Explanations include that Luke traces Mary’s line, or that one list follows legal heirs and the other natural descent (perhaps through a levirate marriage, as Julius Africanus proposed around AD 220).",
   },
   {
@@ -461,7 +467,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { t: "angel", in: ["lk 2:9-20"] },
       { t: "angels", in: ["lk 2"] },
       { t: "heavenly host", in: ["lk 2"] },
-      { t: "angels", in: ["mt 4", "mk 1:13", "lk 4:10", "jn 1:51"] },
+      { t: "angels", in: ["mt 4", "mk 1:13", "lk 4:10", "jn 1:51", "mt 16:27", "mt 18:10", "mk 8:38", "lk 9:26"] },
     ],
     summary: "The birth stories are full of angels: the “angel of the Lord” who speaks to Joseph in four dreams, the angel who announces the birth to shepherds, and the heavenly host who praise God over Bethlehem. Luke names one of them, Gabriel.",
     sections: [
@@ -491,6 +497,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "To [[nathanael]] Jesus promises a greater sight: “you will all see heaven open and the angels of God ascending and descending on the Son of Man” – the picture of [[jacob|Jacob]]’s dream at Bethel, with Jesus Himself as the stairway between heaven and earth.",
         ],
       },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Twice in this story angels appear in Jesus’ teaching. When the Son of Man comes “in His Father’s glory,” He will come “with His angels” – in Mark and Luke, “the holy angels” – and anyone ashamed of Him now will find Him ashamed of them then. And warning His disciples not to look down on “these little ones,” He said, “their angels in heaven always see the face of My Father in heaven”: those who seem least on earth have representatives in God’s very presence.",
+          "That saying is the main biblical root of the belief in guardian angels, along with Psalm 91:11 and the believers’ remark in Acts 12:15 that the knocking at the door must be Peter’s angel. The Gospel does not say more about how such angels work.",
+        ],
+      },
     ],
     facts: [
       "Luke says the heavenly host was “saying,” not singing, though Christian art and hymns have always pictured them singing.",
@@ -507,8 +520,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "satan", label: "Ministered to Jesus after the devil left" },
       { id: "nathanael", label: "Promised he would see them ascending and descending" },
       { id: "jacob", label: "Saw them on the stairway in his dream" },
+      { id: "son-of-man", label: "Will come with them in glory" },
     ],
-    refs: ["Matthew 1:20–24", "Matthew 2:13", "Matthew 2:19–20", "Luke 2:9–15", "Luke 2:20", "Matthew 4:6", "Matthew 4:11", "Mark 1:13", "John 1:51"],
+    refs: ["Matthew 1:20–24", "Matthew 2:13", "Matthew 2:19–20", "Luke 2:9–15", "Luke 2:20", "Matthew 4:6", "Matthew 4:11", "Mark 1:13", "John 1:51", "Matthew 16:27", "Mark 8:38", "Luke 9:26", "Matthew 18:10", "Psalm 91:11", "Acts 12:15"],
   },
   {
     id: "augustus",
@@ -667,7 +681,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Jeremiah",
     role: "Prophet of Jerusalem’s fall",
     aliases: ["Jeremiah"],
-    summary: "The prophet who warned Judah through its last decades and saw Jerusalem fall to Babylon in 586 BC. Matthew quotes his image of Rachel weeping for her children to mourn the boys killed in Bethlehem.",
+    summary: "The prophet who warned Judah through its last decades and saw Jerusalem fall to Babylon in 586 BC. Matthew quotes his image of Rachel weeping for her children to mourn the boys killed in Bethlehem, and later reports that some people thought Jesus was Jeremiah come back.",
     sections: [
       {
         h: "Why he comes up here",
@@ -676,9 +690,16 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Matthew’s choice is not only mournful. The next lines in Jeremiah tell Rachel to stop weeping, “for your children will return,” and the same chapter promises a “new covenant” – the phrase Jesus used over the cup at the Last Supper (Luke 22:20).",
         ],
       },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "At [[caesarea-philippi|Caesarea Philippi]] Jesus asked who people said the Son of Man was. In Mark and Luke the disciples name [[john-baptist|John the Baptist]], [[elijah|Elijah]] or one of the prophets; only Matthew adds “Jeremiah.” Why him is not explained. Jewish writings of the period show that some expected Jeremiah to return: in 2 Maccabees 15:13–16 he appears in a vision to Judas Maccabeus as one “who loves the brethren and prays much for the people,” handing him a golden sword, and 2 Esdras 2:18 promises the help of “Isaiah and Jeremiah.”",
+          "Readers have also seen a likeness of character. Jeremiah was the prophet who wept over Jerusalem, warned that its temple would be destroyed, and was beaten, imprisoned and rejected by his own people – a path Jesus at once begins to describe for Himself: “He must go to Jerusalem and suffer many things.”",
+        ],
+      },
     ],
     facts: [
-      "Matthew is the only Gospel that names Jeremiah. He does so again in Passion Week, citing him for the purchase of the potter’s field with Judas’s thirty pieces of silver (Matthew 27:9), a passage drawn largely from Zechariah 11 with echoes of Jeremiah.",
+      "Matthew is the only Gospel that names Jeremiah. He does so twice more: among the people’s guesses about who Jesus was (Matthew 16:14), and in Passion Week, citing him for the purchase of the potter’s field with Judas’s thirty pieces of silver (Matthew 27:9), a passage drawn largely from Zechariah 11 with echoes of Jeremiah.",
       "Matthew introduces this quotation with “then” rather than his usual “to fulfill,” perhaps avoiding the suggestion that God intended the massacre.",
     ],
     connections: [
@@ -687,8 +708,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "herod-great", label: "Whose massacre Matthew links to the prophecy" },
       { id: "field-of-blood", label: "The other prophecy Matthew credits to him" },
       { id: "isaiah", label: "Fellow prophet Matthew quotes in these chapters" },
+      { id: "peter", label: "Answered the question to which Jeremiah was one of the crowd’s answers" },
+      { id: "john-baptist", label: "Another figure people thought Jesus might be" },
+      { id: "elijah", label: "Another prophet people thought Jesus might be" },
     ],
-    refs: ["Matthew 2:17–18", "Jeremiah 31:15–17", "Jeremiah 31:31", "Matthew 27:9–10"],
+    refs: ["Matthew 2:17–18", "Jeremiah 31:15–17", "Jeremiah 31:31", "Matthew 27:9–10", "Matthew 16:13–16", "2 Maccabees 15:13–16", "Jeremiah 7:1–15", "Jeremiah 20:1–2"],
   },
   {
     id: "rachel",

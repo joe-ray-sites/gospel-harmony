@@ -26,6 +26,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Galilean ministry", p: [
         "Even while Jesus worked in Galilee, Jerusalem was not far from view. John says he went up for “a feast of the Jews” and healed a man at the Pool of [[bethesda|Bethesda]], near the [[sheep-gate|Sheep Gate]] (John 5:1–9); the healing on the Sabbath led the Jerusalem authorities to seek his death. Back in Galilee, crowds came “from Jerusalem” to hear him (Mark 3:8), and Luke notes that Pharisees and teachers of the law from Jerusalem sat watching while he taught and forgave a paralyzed man (Luke 5:17).",
       ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "Jerusalem casts its shadow over this story. Pharisees and scribes came “from Jerusalem” to question Jesus about the tradition of the elders (Mark 7:1). After Peter’s confession Jesus began to show the disciples “that He must go to Jerusalem and suffer many things” (Matthew 16:21), and at the Transfiguration Moses and Elijah spoke of the departure “He was about to accomplish at Jerusalem” (Luke 9:31). Luke marks the turn with a solemn phrase, literally “he set his face to go to Jerusalem” (Luke 9:51; compare Isaiah 50:7), and from there his Gospel becomes a long journey toward the city. In John, Jesus goes up to the Feast of Tabernacles “not publicly, but in secret” (John 7:10).",
+      ]},
       { h: "Today", p: [
         "Jesus’ warnings came true in AD 70, when Roman armies under Titus burned the Temple and much of the city; Josephus, an eyewitness, describes the siege in grim detail. After a second revolt, Hadrian refounded it around AD 135 as a Roman colony, Aelia Capitolina, and the street plan of today’s Old City still partly follows his.",
         "The walls a visitor sees now were built by the Ottoman sultan Suleiman the Magnificent between 1537 and 1541. They enclose a smaller area than the first-century city: the original City of David and much of the southwestern hill (“Mount Zion”) now lie outside them. Excavations around the Old City reveal Herodian streets, houses, and the great stones of the Temple platform.",
@@ -42,8 +45,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "caiaphas", label: "High priest who led its ruling council" },
       { id: "david", label: "King who made it his capital" },
       { id: "mount-gerizim", label: "The Samaritans’ rival holy place" },
+      { id: "tabernacles", label: "The feast he went up for in secret" },
     ],
-    refs: ["Matthew 2:1–12", "Luke 2:22–51", "Matthew 4:5–7", "John 2:13–25", "John 4:20–24", "Matthew 21:10–11", "Matthew 23:37–39", "Luke 19:41–44", "Luke 21:20–24", "Luke 24:47–53"],
+    refs: ["Matthew 2:1–12", "Luke 2:22–51", "Matthew 4:5–7", "John 2:13–25", "John 4:20–24", "Matthew 21:10–11", "Matthew 23:37–39", "Luke 19:41–44", "Luke 21:20–24", "Luke 24:47–53", "Luke 9:51", "Matthew 16:21"],
   },
   {
     id: "bethany",
@@ -615,8 +619,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     aliases: [
       "Sea of Tiberias",
       "Sea of Galilee",
-      { t: "the sea", in: ["mt 4:13", "mt 4:18", "mk 1:16", "mk 2:13", "mk 3:7", "mt 13:1", "mt 8:18", "mt 8:24-32", "mk 4:1", "mk 4:39-41", "mk 5:1", "mk 5:13", "mk 5:21"] },
+      { t: "the sea", in: ["mt 4:13", "mt 4:18", "mk 1:16", "mk 2:13", "mk 3:7", "mt 13:1", "mt 8:18", "mt 8:24-32", "mk 4:1", "mk 4:39-41", "mk 5:1", "mk 5:13", "mk 5:21", "mt 14:24-26", "mk 6:47-49", "jn 6:16-25", "mt 17:27"] },
       { t: "the lake", in: ["lk 8:22-33"] },
+      { t: "Tiberias", in: ["jn 6:23"] },
     ],
     summary: "The freshwater lake of Galilee, named by John after the city of Tiberias on its western shore. Here the risen Jesus met seven disciples, filled their nets, and restored Peter.",
     sections: [
@@ -634,6 +639,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "The lake is the stage for much of this story. Jesus sat in a [[galilee-boat|boat]] and taught the parables to a crowd standing on the shore (Matthew 13:2; Mark 4:1). That evening he said, “Let us cross to the other side,” and a violent windstorm broke over the boat while he slept. Ringed by hills and lying far below sea level, the lake is known for sudden squalls. Jesus “rebuked the wind and the sea,” and it was perfectly calm, leaving the disciples asking, “Who is this, that even the wind and the sea obey Him?” (Mark 4:35–41). In the Psalms it is God who stills the roaring seas (Psalm 65:7; 107:29).",
         "On the eastern shore, in the [[gerasenes|region of the Gerasenes]], the demons called Legion entered a herd of [[pigs]], which rushed down the steep bank into the sea and drowned. Then Jesus crossed back to the Jewish side, where Jairus was waiting (Mark 5:1–21).",
       ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "John opens his account of the feeding with both names: Jesus “crossed to the other side of the Sea of Galilee (that is, the Sea of Tiberias)” (John 6:1). The next day “boats from Tiberias,” Herod Antipas’s capital on the western shore, landed near the place, and the crowd used them to follow Jesus to Capernaum (John 6:23–24).",
+        "That night the disciples were rowing against the wind when Jesus came to them “walking on the sea,” about three or four miles out (John 6:19). They thought he was a ghost. “Take courage! It is I. Do not be afraid,” he said; Matthew adds that Peter walked toward him on the water, began to sink and was caught (Matthew 14:22–33). In the Old Testament it is God who “treads on the waves of the sea” (Job 9:8). Later Jesus sent Peter to the sea to catch the fish with the coin for the [[temple-tax|temple tax]] (Matthew 17:27).",
+      ]},
     ],
     facts: [
       "In 1986, during a drought, a fishing boat from around the time of Jesus was found in the mud near Ginosar; it is displayed nearby.",
@@ -647,8 +656,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "capernaum", label: "Jesus’ base on its north shore" },
       { id: "galilee-boat", label: "A boat of Jesus’ era found in its mud" },
       { id: "gerasenes", label: "The Gentile shore across the water" },
+      { id: "dalmanutha", label: "An unknown place on its shore" },
     ],
-    refs: ["John 21:1–23", "Matthew 4:18–22", "Mark 1:16–20", "Mark 2:13", "Mark 3:7–9", "Mark 4:35–41", "Mark 5:1–21", "John 6:1"],
+    refs: ["John 21:1–23", "Matthew 4:18–22", "Mark 1:16–20", "Mark 2:13", "Mark 3:7–9", "Mark 4:35–41", "Mark 5:1–21", "John 6:1", "Matthew 14:22–33", "Mark 6:45–52", "John 6:16–25"],
   },
   {
     id: "nazareth",

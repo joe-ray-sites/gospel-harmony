@@ -109,6 +109,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "The story opens in Capernaum. A Gentile [[centurion-capernaum|centurion]], probably an officer in Herod Antipas’s service, sent to ask Jesus to heal his servant; the Jewish elders vouched for him because “he loves our nation and has built our synagogue” (Luke 7:5). He asked Jesus only to “say the word,” and Jesus marveled that he had not found such faith in Israel (Matthew 8:5–13; Luke 7:1–10).",
         "Yet Capernaum’s privilege made its failure worse. “And you, Capernaum, will you be lifted up to heaven? No, you will be brought down to Hades!” (Matthew 11:23). The words echo Isaiah’s taunt against the king of Babylon, who thought to climb to heaven (Isaiah 14:13–15), and Jesus adds that even [[sodom|Sodom]] would have repented at what Capernaum saw. With [[chorazin|Chorazin]] and [[bethsaida|Bethsaida]], it is one of the three towns he denounced.",
       ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "Capernaum remains Jesus’ base in this story. After the feeding of the five thousand the crowd crossed the lake to find him there, and John says the discourse on the [[bread-of-life|bread of life]] was given “while teaching in the synagogue in Capernaum” (John 6:59). It ended with many disciples leaving him.",
+        "Back in Capernaum after the Transfiguration, collectors of the [[temple-tax|temple tax]] asked Peter whether his Teacher paid it (Matthew 17:24). In “the house,” probably Peter’s, Jesus asked the disciples what they had been arguing about on the road; they had been discussing who was the greatest. He sat down, called the Twelve, and set a child among them (Mark 9:33–37). Capernaum’s basalt was also the stone of the town’s [[millstone|millstones]], an image Jesus used in the same conversation.",
+      ]},
       { h: "Today", p: [
         "The site, called Tell Hum, was identified in the nineteenth century, and the Franciscans have owned and excavated its western part since 1894. Its best-known ruin is a white limestone synagogue, partly reconstructed, which most archaeologists date by coins found beneath its floor to the late fourth or fifth century; under it lie the black basalt foundations of an earlier building that its excavators believe was the synagogue of Jesus’ day.",
         "A few yards away, a fifth-century octagonal church was built over a house that had been honored by Christians since at least the fourth century, and pilgrims identified it as Peter’s house. A modern church, raised on pillars above the remains, was dedicated in 1990. The eastern part of the site belongs to a Greek Orthodox monastery with red-domed church.",
@@ -131,8 +135,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "galilean-house", label: "Its houses and the broken roof" },
       { id: "centurion-capernaum", label: "Built its synagogue" },
       { id: "chorazin", label: "Denounced with it" },
+      { id: "bread-of-life", label: "Taught in its synagogue" },
+      { id: "temple-tax", label: "Collected from Peter here" },
     ],
-    refs: ["John 2:12", "John 4:46–54", "Matthew 4:13–16", "Matthew 9:1", "Mark 1:21–34", "Mark 2:1–14", "Luke 4:31–41", "Matthew 8:5–13", "Luke 7:1–10", "John 6:59", "Matthew 11:23–24"],
+    refs: ["John 2:12", "John 4:46–54", "Matthew 4:13–16", "Matthew 9:1", "Mark 1:21–34", "Mark 2:1–14", "Luke 4:31–41", "Matthew 8:5–13", "Luke 7:1–10", "John 6:59", "Matthew 11:23–24", "John 6:24–59", "Matthew 17:24–27", "Mark 9:33–37"],
     debated: "The date of the limestone synagogue is still argued: the excavators’ fourth-to-fifth-century date is widely accepted, but some have held to an earlier date. Whether the basalt foundations beneath it belong to a first-century synagogue, and whether the venerated house really was Peter’s, cannot be proven, though both are plausible.",
   },
   {
@@ -188,6 +194,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Leaving Judea for Galilee, “He had to pass through Samaria” (John 4:4). Geography explains part of that: the alternative was a longer road down the Jordan Valley. But John often uses “had to” for God’s purpose, and the journey led to one of the longest conversations in the Gospels, with a [[samaritan-woman|Samaritan woman]] at [[jacobs-well|Jacob’s well]] near [[sychar|Sychar]]. Many from her town believed, and they called Jesus “the Savior of the world” (John 4:42).",
         "The scene opens a theme that runs through Luke and Acts as well: the Good Samaritan (Luke 10), the grateful Samaritan leper (Luke 17), and the risen Jesus sending his followers to “Judea and Samaria, and to the ends of the earth” (Acts 1:8). In Acts 8 Philip the evangelist preaches there with great success.",
       ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "When Jesus “resolutely set out for Jerusalem,” he sent messengers ahead “into a village of the Samaritans to make arrangements for Him,” but the villagers “refused to welcome Him, because He was heading for Jerusalem” (Luke 9:51–53). The quarrel over where God should be worshiped (compare John 4:20) made Samaritans unwilling to help pilgrims bound for the temple, and Josephus tells of Galileans on their way to a feast in Jerusalem being attacked at a Samaritan village some twenty years later (Jewish War 2.232). James and John asked whether to call down fire from heaven, as Elijah had in the same territory (2 Kings 1:10–12); Jesus rebuked them, and they went on to another village.",
+      ]},
       { h: "Today", p: [
         "Samaria is the northern part of the West Bank, with the Palestinian city of Nablus at its center. The ruins of Herod’s Sebaste, with a colonnaded street, theater and the remains of a temple to Augustus, lie beside the village of Sebastia, where an old tradition places the tomb of John the Baptist.",
         "A small Samaritan community survives, fewer than a thousand people, living partly on Mount Gerizim above Nablus and partly in Holon near Tel Aviv. They still keep the Law of Moses in their own form of the Hebrew script.",
@@ -205,8 +214,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "sychar", label: "The town where Jesus stayed" },
       { id: "jacobs-well", label: "Where Jesus rested" },
       { id: "judea", label: "Neighboring region to the south" },
+      { id: "james-zebedee", label: "Wanted to call down fire" },
     ],
-    refs: ["John 4:3–43", "1 Kings 16:24", "2 Kings 17:24–41", "Luke 10:30–37", "Luke 17:11–19", "Acts 1:8", "Acts 8:4–25"],
+    refs: ["John 4:3–43", "1 Kings 16:24", "2 Kings 17:24–41", "Luke 10:30–37", "Luke 17:11–19", "Acts 1:8", "Acts 8:4–25", "Luke 9:51–56", "2 Kings 1:9–12"],
   },
   {
     id: "bethany-beyond",
@@ -360,6 +370,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In Parables and Power", p: [
         "“Woe to you, Chorazin! Woe to you, Bethsaida!” (Matthew 11:21). The hometown of three of the Twelve is named with [[chorazin|Chorazin]] among the towns where most of Jesus’ miracles had been done, and which had not repented. Jesus says that the pagan ports of [[tyre-sidon|Tyre and Sidon]] would have repented “long ago in sackcloth and ashes” if they had seen the same.",
       ]},
+      { h: "In “Who Do You Say I Am?”", p: [
+        "Luke sets the feeding of the five thousand near “a town called Bethsaida” (Luke 9:10), where Jesus had taken the apostles to rest; the crowds followed on foot around the shore. Mark, by contrast, has Jesus send the disciples by boat “to Bethsaida” after the feeding (Mark 6:45), and they land at [[gennesaret|Gennesaret]] instead. Perhaps the feeding took place in the open country belonging to Bethsaida, or Mark’s phrase means “toward Bethsaida”; harmonizers have long puzzled over it.",
+        "Later Mark tells of a [[blind-man-bethsaida|blind man]] brought to Jesus at Bethsaida (Mark 8:22–26). Jesus led him out of the village, put saliva on his eyes and laid hands on him twice; at first the man saw people “like trees walking around,” then everything clearly. Mark calls the place a village (kōmē) although [[philip-tetrarch|Philip]] had made it a city named Julias, one of several small clues that feed the debate over where and what Bethsaida was.",
+      ]},
       { h: "Today", p: [
         "Two sites compete. Et-Tell, a mound about 1.5 miles (2.5 km) from the present shore, has been excavated since 1987 and has an impressive Iron Age city and some Roman-era remains. El-Araj, right by the lake, has been excavated since 2016, and its excavators report a Roman-period settlement and a Byzantine church that they suggest may be the Church of the Apostles that pilgrims linked with Peter and Andrew’s house.",
       ]},
@@ -375,8 +389,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "philip-tetrarch", label: "Rebuilt it as Julias" },
       { id: "capernaum", label: "Neighboring lakeside town" },
       { id: "chorazin", label: "Denounced with it" },
+      { id: "blind-man-bethsaida", label: "Healed in two stages here" },
+      { id: "loaves-and-fishes", label: "Luke sets the feeding nearby" },
     ],
-    refs: ["John 1:44", "John 12:21", "Mark 8:22–26", "Luke 9:10–17", "Matthew 11:21"],
+    refs: ["John 1:44", "John 12:21", "Mark 8:22–26", "Luke 9:10–17", "Matthew 11:21", "Mark 6:45"],
     debated: "Whether Bethsaida was at et-Tell or el-Araj, or both were parts of one settlement, is actively argued. The lake shore has shifted since antiquity, which complicates the question.",
   },
   {
@@ -683,7 +699,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "“The Prophet”",
     role: "The prophet like Moses whom Israel awaited",
-    aliases: [{ t: "the Prophet", in: ["jn 1"] }],
+    aliases: [
+      { t: "the Prophet", in: ["jn 1", "jn 6:14"] },
+    ],
     summary: "When the priests asked John, “Are you the Prophet?” they meant the prophet like Moses promised in Deuteronomy 18, one of several figures Jews expected at the end of the age. John said no.",
     sections: [
       {
@@ -697,7 +715,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "The delegation from Jerusalem ran through the possibilities: the [[messiah|Christ]], [[elijah|Elijah]], or the Prophet (John 1:19–25). John denied all three and called himself only “a voice.” Later, after the feeding of the five thousand, crowds said of Jesus, “Truly this is the Prophet who is to come into the world” (John 6:14), and some during the Feast of Tabernacles said the same (John 7:40). Peter and Stephen in Acts both identify Jesus as the prophet like Moses (Acts 3:22; 7:37).",
         ]
-      }
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "After the feeding of the five thousand, the people said, “Truly this is the Prophet who is to come into the world” (John 6:14). Moses had fed Israel with manna in the wilderness, and now a new Moses had fed them with bread. The next verse shows what they expected: they were about to come and “make Him king by force,” and Jesus withdrew to the mountain alone. In the Synoptic Gospels, people also told the disciples that Jesus was John the Baptist, Elijah, Jeremiah, or “one of the prophets” (Mark 8:28). At the Transfiguration the voice from the cloud said, “Listen to Him!”, echoing Moses’ words about the coming prophet (Deuteronomy 18:15).",
+        ]
+      },
     ],
     facts: [
       "John’s Gospel treats “the Prophet” and “the Christ” as different expectations (John 1:25; 7:40–41).",
@@ -708,6 +732,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "messiah", label: "A related expectation" },
       { id: "elijah", label: "Another awaited figure" },
       { id: "john-baptist", label: "Denied being him" },
+      { id: "loaves-and-fishes", label: "The sign that led to the acclamation" },
     ],
     refs: ["John 1:19–25", "Deuteronomy 18:15–19", "John 6:14", "John 7:40", "Acts 3:22–23"],
   },
@@ -980,7 +1005,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "God’s anointed king whom Israel awaited",
     aliases: [
       "Messiah",
-      { t: "the Christ", in: ["mt 3-4", "mk 1", "lk 3-4", "jn 1:19-51", "jn 2-4"] },
+      { t: "the Christ", in: ["mt 3-4", "mk 1", "lk 3-4", "jn 1:19-51", "jn 2-4", "mt 16:16", "mt 16:20", "mk 8:29"] },
+      { t: "The Christ of God", in: ["lk 9:20"] },
+      { t: "Christ", in: ["mk 9:41"] },
     ],
     summary: "Messiah (Hebrew mashiach) and Christ (Greek christos) both mean “anointed one.” By Jesus’ day many Jews hoped for an anointed king from David’s line who would restore Israel. People wondered whether John was the Christ; John said he was not, and pointed to Jesus.",
     sections: [
@@ -995,7 +1022,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "The question runs all through this story. “The people were waiting expectantly” and wondered whether [[john-baptist|John]] could be the Christ (Luke 3:15); John flatly denied it (John 1:20; 3:28). [[andrew|Andrew]] tells his brother, “We have found the Messiah” (John 1:41), and the Samaritan woman says, “I know that Messiah is coming. When He comes, He will explain everything to us,” to which Jesus answers, “I who speak to you am He” (John 4:25–26). She runs to her town asking, “Could this be the Christ?” In the other Gospels Jesus is far more guarded about the title, because of the political hopes it carried.",
         ]
-      }
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Near [[caesarea-philippi|Caesarea Philippi]] Jesus asked, “Who do you say I am?” Peter answered, “You are the Christ” (Mark 8:29); in Luke, “The Christ of God”; in Matthew, “the Christ, the Son of the living God.” It is the turning point of the Synoptic Gospels. Jesus at once ordered them to tell no one, and began to teach that the [[son-of-man|Son of Man]] must suffer and be killed. Peter took him aside and rebuked him, for a crucified Messiah was not what anyone expected, and Jesus rebuked Peter in turn: “Get behind Me, Satan! For you do not have in mind the things of God, but the things of men” (Mark 8:33).",
+          "Why the command to silence? Many scholars think Jesus avoided the title in public because it was bound up with hopes of a warrior king; the crowd in John 6 had just tried to make him king by force. Only after the Transfiguration and the resurrection, Jesus implies, could its meaning be understood (Mark 9:9).",
+        ]
+      },
     ],
     facts: [
       "John’s Gospel is the only New Testament book to use the transliterated word “Messiah” (Greek Messias), each time explained as “Christ” (John 1:41; 4:25).",
@@ -1008,8 +1042,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "andrew", label: "“We have found the Messiah”" },
       { id: "samaritan-woman", label: "Heard Jesus say “I am He”" },
       { id: "the-prophet", label: "A related expectation" },
+      { id: "caesarea-philippi", label: "Where Peter confessed him" },
+      { id: "peter", label: "Confessed him as the Christ" },
     ],
-    refs: ["Luke 3:15–16", "John 1:19–25", "John 1:41", "John 3:28", "John 4:25–29", "Psalm 2:2", "Isaiah 11:1–5"],
+    refs: ["Luke 3:15–16", "John 1:19–25", "John 1:41", "John 3:28", "John 4:25–29", "Psalm 2:2", "Isaiah 11:1–5", "Mark 8:27–33", "Matthew 16:13–23", "Luke 9:18–22"],
   },
   {
     id: "kingdom-of-heaven",
@@ -1018,8 +1054,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "The kingdom of heaven",
     role: "God’s reign, announced by John and Jesus",
     aliases: [
-      { t: "kingdom of heaven", in: ["mt 3-4", "mt 5-7", "mt 8:11", "mt 10:7", "mt 11:11-12", "mt 13"] },
-      { t: "kingdom of God", in: ["jn 3", "mk 1:15", "lk 4:43", "mt 6:33", "lk 6:20", "mt 12:28", "mk 4", "lk 7:28", "lk 8:1", "lk 8:10", "lk 9:2"] },
+      { t: "kingdom of heaven", in: ["mt 3-4", "mt 5-7", "mt 8:11", "mt 10:7", "mt 11:11-12", "mt 13", "mt 18"] },
+      { t: "kingdom of God", in: ["jn 3", "mk 1:15", "lk 4:43", "mt 6:33", "lk 6:20", "mt 12:28", "mk 4", "lk 7:28", "lk 8:1", "lk 8:10", "lk 9", "mk 9"] },
       { t: "gospel of the kingdom", in: ["mt 4:23"] },
     ],
     summary: "God’s rule breaking into the world, the central theme of Jesus’ preaching. Matthew usually says “kingdom of heaven,” following the Jewish habit of speaking reverently of God by saying “heaven”; the other Gospels say “kingdom of God.” The meaning is the same.",
@@ -1049,7 +1085,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "This story is where Jesus explains the kingdom most fully, and he does it in [[parable|parables]]. It is like seed scattered on different soils ([[sowing]]), like seed that grows while the farmer sleeps, like a [[mustard-seed|mustard seed]] and like [[leaven]]: hidden and small at first, certain and vast in the end. It is like a [[darnel|field sown with weeds]] or a [[dragnet|net]] full of good and bad fish, with the sorting left to the end of the age; and it is like [[hidden-treasure|treasure and a pearl]] worth selling everything to gain. To the disciples, Jesus says, “the mystery of the kingdom of God has been given” (Mark 4:11).",
           "The kingdom is also something done. The Twelve are sent to preach “The kingdom of heaven is near” and to heal (Matthew 10:7), and Jesus says that the least in the kingdom is greater than [[john-baptist|John the Baptist]] (Matthew 11:11). At Capernaum he promises that many will come “from the east and the west” to feast with Abraham, Isaac and Jacob in the kingdom of heaven (Matthew 8:11).",
         ]
-      }
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Jesus promised that “some who are standing here will not taste death before they see the kingdom of God arrive with power” (Mark 9:1), and the Transfiguration follows at once, as if to give three of them a glimpse of it. When the disciples asked “Who then is the greatest in the kingdom of heaven?”, he set a child among them: “unless you change and become like little children, you will never enter the kingdom of heaven” (Matthew 18:1–3). Peter is promised the [[keys-of-kingdom|keys of the kingdom]], and the parable of the unforgiving servant shows that the kingdom’s forgiveness must be passed on (Matthew 18:23–35). To those who wanted to follow later, Jesus said, “No one who puts his hand to the plow and then looks back is fit for the kingdom of God” (Luke 9:62).",
+        ]
+      },
     ],
     facts: [
       "Matthew uses “kingdom of heaven” about thirty times; it appears nowhere else in the New Testament.",
@@ -1061,8 +1103,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "born-again", label: "The way in" },
       { id: "parable", label: "How Jesus explained it" },
       { id: "mustard-seed", label: "Small beginnings, great end" },
+      { id: "keys-of-kingdom", label: "Promised to Peter" },
     ],
-    refs: ["Matthew 3:2", "Matthew 4:17", "Matthew 4:23", "Mark 1:15", "Luke 4:43", "John 3:3–5", "Mark 4:11", "Matthew 13:24–52", "Matthew 10:7", "Daniel 2:44", "Daniel 7:13–14"],
+    refs: ["Matthew 3:2", "Matthew 4:17", "Matthew 4:23", "Mark 1:15", "Luke 4:43", "John 3:3–5", "Mark 4:11", "Matthew 13:24–52", "Matthew 10:7", "Daniel 2:44", "Daniel 7:13–14", "Mark 9:1", "Matthew 18:1–4", "Matthew 18:23–35", "Luke 9:62"],
   },
   {
     id: "fasting",

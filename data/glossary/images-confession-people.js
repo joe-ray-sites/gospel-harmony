@@ -1,0 +1,51 @@
+/* Deep-dive images for the people of "“Who Do You Say I Am?”". All from Wikimedia Commons; licenses checked on each file page. */
+window.GLOSSARY_IMAGES = Object.assign(window.GLOSSARY_IMAGES || {}, {
+  "syrophoenician-woman": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Jean-Germain_Drouais_-_The_Woman_of_Canaan_at_the_Feet_of_Christ_-_WGA06696.jpg/960px-Jean-Germain_Drouais_-_The_Woman_of_Canaan_at_the_Feet_of_Christ_-_WGA06696.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Jean-Germain_Drouais_-_The_Woman_of_Canaan_at_the_Feet_of_Christ_-_WGA06696.jpg",
+    alt: "A kneeling woman stretches out her arms toward Jesus, who stands among His disciples",
+    caption: "The Woman of Canaan at the Feet of Christ by Jean-Germain Drouais, 1784, Musée du Louvre, Paris: the painting won the twenty-year-old Drouais the Prix de Rome.",
+    credit: "Jean-Germain Drouais",
+    license: "Public domain",
+  },
+  "demon-boy-father": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Transfiguration_Raphael.jpg/960px-Transfiguration_Raphael.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg",
+    alt: "Above, Jesus floats in light between Moses and Elijah over three fallen disciples; below, a crowd presses a convulsed boy toward the other disciples, who point upward",
+    caption: "The Transfiguration by Raphael, 1516–20, Vatican Pinacoteca: Raphael’s last painting sets the boy and his father beneath the mountain, where the disciples could not help.",
+    credit: "Raphael",
+    license: "Public domain",
+  },
+  "temple-tax-collectors": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Tribute_Money_by_Masaccio.jpg/960px-The_Tribute_Money_by_Masaccio.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:The_Tribute_Money_by_Masaccio.jpg",
+    alt: "A wide fresco: in the center a collector in a short tunic confronts Jesus and the apostles; at left Peter takes a coin from a fish at the lakeside; at right he pays the collector",
+    caption: "The Tribute Money by Masaccio, c. 1425–27, Brancacci Chapel, Florence: the collector appears twice, demanding the tax and receiving it from Peter.",
+    credit: "Masaccio",
+    license: "Public domain",
+  },
+  "jeremiah": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg/960px-Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Rembrandt_Harmensz._van_Rijn_-_Jeremia_treurend_over_de_verwoesting_van_Jeruzalem_-_Google_Art_Project.jpg",
+    alt: "An old man with a white beard sits leaning his head on his hand, while a city burns in the darkness behind him",
+    caption: "Jeremiah Lamenting the Destruction of Jerusalem by Rembrandt, 1630, Rijksmuseum, Amsterdam.",
+    credit: "Rembrandt",
+    license: "Public domain",
+  },
+  "deaf-man": {
+    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Philippe_de_Champaigne_-_Christ_Healing_the_Deaf-Mute_-_Google_Art_Project.jpg/960px-Philippe_de_Champaigne_-_Christ_Healing_the_Deaf-Mute_-_Google_Art_Project.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Philippe_de_Champaigne_-_Christ_Healing_the_Deaf-Mute_-_Google_Art_Project.jpg",
+    alt: "Jesus heals the deaf man brought to Him, in a painting by Philippe de Champaigne",
+    caption: "Christ Healing the Deaf-Mute by Philippe de Champaigne, mid-17th century, University of Michigan Museum of Art.",
+    credit: "Philippe de Champaigne",
+    license: "Public domain",
+  },
+  "blind-man-bethsaida": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/5/50/Frederic_Shields_-_Christ_leads_the_Blind_Man_Out_of_Bethsaida.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Frederic_Shields_-_Christ_leads_the_Blind_Man_Out_of_Bethsaida.jpg",
+    alt: "Jesus leads a blind man by the hand, in a tall, narrow watercolor",
+    caption: "Christ Leads the Blind Man out of Bethsaida by Frederic Shields, after 1882, Delaware Art Museum: “He took the blind man by the hand and led him out of the village.”",
+    credit: "Frederic Shields",
+    license: "Public domain",
+  },
+});

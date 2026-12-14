@@ -34,7 +34,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "John’s Gospel marks time by the feasts, and it mentions three Passovers: the first, when Jesus clears the temple and meets [[nicodemus|Nicodemus]] (John 2:13, 23); a second, near the feeding of the five thousand (John 6:4); and the last, at his death. That is why Jesus’ public ministry is often said to have lasted two to three years; the first three Gospels, read alone, could fit into one.",
           "At that first Passover Jesus drove the sellers of sacrificial animals and the [[money-changers|money changers]] out of the temple courts, many believed because of his signs, and Galileans who had been at the feast later welcomed him home (John 4:45). John the Baptist had already called him “the [[lamb-of-god|Lamb of God]].”"
         ]
-      }
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "“Now the Jewish Feast of the Passover was near” (John 6:4). John notes it just before the feeding of the five thousand, so that the bread in the wilderness and the discourse on the [[bread-of-life|bread of life]] are read against the exodus and the [[manna]]. It is the second Passover John mentions (John 2:13; 11:55), which is one of the reasons Jesus’ ministry is often reckoned to have lasted between two and three years. Jesus does not seem to have gone up to Jerusalem for this one; John 7:1 says he stayed in Galilee because of threats in Judea.",
+        ]
+      },
     ],
     facts: [
       "Pilate’s custom of releasing a prisoner “at the feast” (Mark 15:6) is known only from the Gospels; no Roman or Jewish source mentions it.",
@@ -47,7 +53,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "temple", label: "Where the lambs were sacrificed" },
       { id: "chief-priests", label: "Feared a riot during the feast" },
       { id: "lamb-of-god", label: "John’s title for Jesus, echoing the Passover lamb" },
-      { id: "money-changers", label: "Did a brisk trade before the feast" }
+      { id: "money-changers", label: "Did a brisk trade before the feast" },
+      { id: "bread-of-life", label: "The discourse set near this feast" },
     ],
     refs: ["Exodus 12:1–28", "John 2:13–25", "John 6:4", "Mark 14:12–16", "Luke 22:7–20", "John 18:28", "1 Corinthians 5:7"],
     debated: "Whether the Last Supper was itself a Passover meal (as the first three Gospels present it) or took place a day earlier (as John’s timing implies) is one of the longest-running questions in Gospel study."
@@ -198,7 +205,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "When [[pharisees]] and [[herodians]] asked whether paying taxes to [[caesar]] was lawful, any answer seemed to lose: yes would anger patriots, no would sound like sedition. Jesus had them produce a coin and asked, “Whose image and inscription are on it?” His questioners, not he, were carrying the emperor’s portrait in the temple courts.",
           "The coin usually identified with this scene is the denarius of Tiberius (emperor AD 14–37): his laureled head, with the legend TI CAESAR DIVI AVG F AVGVSTVS – “Tiberius Caesar, son of the divine Augustus, Augustus.” To a Jew, a coin calling the emperor son of a god was pointed. Older coins of Augustus also circulated, so the identification is likely rather than certain."
         ]
-      }
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "At the feeding of the five thousand the disciples asked whether they should spend “two hundred denarii” on bread (Mark 6:37), about eight months’ wages, and Philip said even that would not be enough (John 6:7). In the parable of the unmerciful servant, a fellow servant owed “a hundred denarii,” a real but manageable debt beside the master’s ten thousand [[talent|talents]] (Matthew 18:28).",
+        ]
+      },
     ],
     facts: [
       "The poor widow’s two coins “amounted to a small fraction of a denarius” (Mark 12:42) – a quadrans, one sixty-fourth of it.",
@@ -211,7 +224,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "herodians", label: "Joined the trap over taxes" },
       { id: "judas", label: "Priced Mary’s perfume at 300 denarii" }
     ],
-    refs: ["Matthew 20:2", "Matthew 22:15–22", "Mark 12:13–17", "Luke 20:20–26", "Mark 14:5"]
+    refs: ["Matthew 20:2", "Matthew 22:15–22", "Mark 12:13–17", "Luke 20:20–26", "Mark 14:5", "Mark 6:37", "John 6:7", "Matthew 18:28"]
   },
   {
     id: "thirty-silver",
@@ -270,7 +283,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "Told on the [[mount-of-olives]] days before the cross, the parable (Matthew 25:14–30) is about faithfulness while the master is away. The third servant’s fault is not losing the money but burying it out of fear. The English word “talent,” meaning a gift or ability, comes from medieval readings of this very parable."
         ]
-      }
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "In the parable of the unmerciful servant, a servant owed his king “ten thousand talents” (Matthew 18:24), a deliberately impossible figure: ten thousand (myrioi) was the largest number in Greek reckoning and the talent the largest unit of money, so the debt was about sixty million denarii. For comparison, Josephus says Herod Antipas’s whole territory of Galilee and Perea yielded two hundred talents a year (Antiquities 17.318). Forgiven all of it, the servant went out and seized a fellow servant who owed him “a hundred [[denarius|denarii]],” about a hundred days’ wages, roughly one six-hundred-thousandth as much. Jesus told the parable in answer to Peter’s question, “How many times shall I forgive my brother?”",
+        ]
+      },
     ],
     facts: [
       "Luke’s similar parable (19:11–27) uses the mina, one-sixtieth of a talent – a much smaller sum."
@@ -278,7 +297,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     connections: [
       { id: "denarius", label: "Worth about 6,000 of them" }
     ],
-    refs: ["Matthew 25:14–30", "Luke 19:11–27"]
+    refs: ["Matthew 25:14–30", "Luke 19:11–27", "Matthew 18:21–35"]
   },
   {
     id: "crown-of-thorns",
@@ -409,7 +428,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "For Jews, a crucified man also fell under Deuteronomy 21:23, which declares anyone hung on a tree to be under God’s curse (see Galatians 3:13). That a crucified Messiah was preached at all was astonishing – Paul calls it “a stumbling block to Jews and foolishness to Gentiles” (1 Corinthians 1:23). Even the Roman historian Tacitus records that Christ suffered the extreme penalty under Pontius Pilate."
         ]
-      }
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Long before the crucifixion, just after Peter’s confession, Jesus said, “If anyone wants to come after Me, he must deny himself and take up his cross and follow Me” (Mark 8:34). Every listener in Roman Palestine knew what it meant: a condemned man carried his own crossbeam to the place of execution, as Jesus himself later would (John 19:17). Josephus says that after the uprisings of 4 BC the Roman governor Varus crucified two thousand Jews (Antiquities 17.295). Luke adds “daily” (Luke 9:23), applying the saying to the ongoing life of discipleship.",
+        ]
+      },
     ],
     facts: [
       "During the siege of AD 70, Josephus says, Roman soldiers crucified up to five hundred Jews a day outside Jerusalem, until room ran out for the crosses.",
@@ -422,7 +447,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "centurion", label: "Commanded the execution squad" },
       { id: "simon-cyrene", label: "Forced to carry the cross" }
     ],
-    refs: ["Matthew 27:32–50", "Mark 15:21–37", "Luke 23:26–46", "John 19:16–37", "Deuteronomy 21:22–23"],
+    refs: ["Matthew 27:32–50", "Mark 15:21–37", "Luke 23:26–46", "John 19:16–37", "Deuteronomy 21:22–23", "Mark 8:34–35", "Matthew 16:24", "Luke 9:23"],
     debated: "Whether the nails went through the palms or the wrists, and exactly what caused death on a cross, are still argued; the Greek word for “hand” can include the wrist."
   },
   {

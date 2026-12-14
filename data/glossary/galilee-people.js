@@ -363,11 +363,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Unclean spirits and demons",
     role: "Evil spirits Jesus cast out in Galilee",
     aliases: [
-      { t: "unclean spirit", in: ["mk 1:23-26", "mt 12:43", "mk 3:30", "mk 5:8", "lk 8:29"] },
+      { t: "unclean spirit", in: ["mk 1:23-26", "mt 12:43", "mk 3:30", "mk 5:8", "lk 8:29", "mk 7:25", "mk 9:25", "lk 9:42"] },
       { t: "unclean spirits", in: ["mk 1:27", "lk 4:36", "mk 3:11", "lk 6:18", "mt 10:1", "mk 5:13", "mk 6:7"] },
       { t: "spirit of an unclean demon", in: ["lk 4:33"] },
-      { t: "demon", in: ["lk 4:35", "mt 9:33", "mt 11:18", "lk 7:33", "lk 8:29"] },
-      { t: "demons", in: ["mk 1:34", "mk 1:39", "lk 4:41", "mk 3:15", "mt 8:31", "mt 9:34", "mt 10:8", "mt 12:24-28", "mk 3:22", "mk 5:12-18", "mk 6:13", "lk 8:2", "lk 8:30-38", "lk 9:1"] },
+      { t: "demon", in: ["lk 4:35", "mt 9:33", "mt 11:18", "lk 7:33", "lk 8:29", "mt 15:22", "mk 7:26-30", "mt 17:18", "lk 9:42"] },
+      { t: "demons", in: ["mk 1:34", "mk 1:39", "lk 4:41", "mk 3:15", "mt 8:31", "mt 9:34", "mt 10:8", "mt 12:24-28", "mk 3:22", "mk 5:12-18", "mk 6:13", "lk 8:2", "lk 8:30-38", "lk 9:1", "mk 9:38", "lk 9:49"] },
       { t: "demon-possessed", in: ["mt 4:24", "mt 8:16", "mk 1:32"] },
       { t: "demon-possessed man", in: ["mt 9:32", "mt 12:22"] },
       { t: "evil spirits", in: ["lk 7:21", "lk 8:2"] },
@@ -396,6 +396,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         ],
       },
       {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Three scenes in this story turn on unclean spirits. In the region of Tyre a Gentile mother, the [[syrophoenician-woman|Syrophoenician woman]], begged Jesus to drive a demon out of her daughter, and He did so without going to the house. Below the mountain of the Transfiguration, the disciples could not drive out a spirit that had tormented a [[demon-boy-father|boy]] since childhood, though they had cast out demons on their mission; Jesus commanded the “deaf and mute spirit” to leave and told them, “This kind cannot come out, except by prayer.” And [[john-apostle|John]] reported a man who was driving out demons in Jesus’ name though he was not one of them; Jesus told the disciples not to stop him.",
+        ],
+      },
+      {
         h: "Why He silenced them",
         p: [
           "The demons speak the truth about Jesus, yet He will not accept their witness. The Gospels give the reason simply: “because they knew who He was.” Jesus does not let His identity be announced by His enemies or on their terms. In 1901 the scholar William Wrede called the many commands to silence in Mark the “messianic secret,” and the theme has been debated ever since.",
@@ -415,8 +421,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "synagogue", label: "Where the first one cried out" },
       { id: "gerasene-demoniac", label: "Possessed by a whole legion of them" },
       { id: "mary-magdalene", label: "Freed from seven of them" },
+      { id: "syrophoenician-woman", label: "A demon held her daughter" },
+      { id: "demon-boy-father", label: "A spirit tormented his son" },
+      { id: "john-apostle", label: "Tried to stop an outsider casting out demons in Jesus’ name" },
     ],
-    refs: ["Mark 1:21–28", "Luke 4:31–37", "Mark 1:32–34", "Luke 4:40–41", "Mark 3:11–15", "Matthew 8:16", "Mark 3:22–27", "Mark 5:1–20", "Matthew 12:22–45", "Mark 6:7–13", "Luke 8:2"],
+    refs: ["Mark 1:21–28", "Luke 4:31–37", "Mark 1:32–34", "Luke 4:40–41", "Mark 3:11–15", "Matthew 8:16", "Mark 3:22–27", "Mark 5:1–20", "Matthew 12:22–45", "Mark 6:7–13", "Luke 8:2", "Mark 7:24–30", "Mark 9:14–29", "Mark 9:38–40"],
     debated: "Modern readers differ over how to understand possession. Some take the Gospel accounts as describing real spiritual beings; others read them as ancient descriptions of illnesses such as epilepsy or mental disorders, explained in the terms of the day; many hold that the two need not exclude each other. Historians of every view agree that Jesus was widely known in His own lifetime as an exorcist – even His opponents did not deny that He cast out demons, only by whose power (Mark 3:22).",
   },
   {
@@ -676,7 +685,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "“The Jews” in John’s Gospel",
     role: "John’s name for the Jerusalem authorities who opposed Jesus",
     aliases: [
-      { t: "the Jews", in: ["jn 1:19", "jn 2:18-20", "jn 5:10-18"] },
+      { t: "the Jews", in: ["jn 1:19", "jn 2:18-20", "jn 5:10-18", "jn 6:41", "jn 6:52", "jn 7:1"] },
     ],
     summary: "John’s Gospel uses “the Jews” about seventy times. Sometimes it means the Jewish people in general, but often, as at Bethesda, it means the religious authorities in Jerusalem who challenged Jesus – even though Jesus, His disciples and the crowds were all Jews too.",
     sections: [
@@ -692,6 +701,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "After the healing at Bethesda, “the Jews” tell the healed man he may not carry his mat on the [[sabbath|Sabbath]], ask who told him to do it, and then begin to persecute Jesus. When Jesus answers, “My Father is at His work, and I too am working,” they try “all the harder to kill Him,” because He was “calling God His own Father, making Himself equal with God.” Jesus’ long reply appeals to the witnesses they ought to accept: [[john-baptist|John]], His own works, the Father, the Scriptures, and [[moses|Moses]].",
         ],
       },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "In John 6 “the Jews” are not Jerusalem officials but the Galilean crowd in the [[synagogue]] at [[capernaum]], people who had eaten the loaves the day before. When Jesus said, “I am the bread that came down from heaven,” they “began to grumble” – the word the Greek Old Testament uses for Israel grumbling in the wilderness about [[manna]] (Exodus 16:2–8) – and asked how the son of Joseph could say such a thing. When He spoke of eating His flesh, they argued among themselves. In John 7:1 the sense shifts back: Jesus stayed in Galilee because “the Jews” in Judea were trying to kill Him.",
+        ],
+      },
     ],
     facts: [
       "John three times speaks of people being put out of the synagogue for confessing Jesus (John 9:22, 12:42, 16:2), a situation many scholars think reflects the experience of John’s own community late in the first century.",
@@ -704,7 +719,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "moses", label: "Jesus said Moses would be their accuser" },
       { id: "sabbath", label: "The ground of their first charge" },
     ],
-    refs: ["John 5:10–18", "John 1:19", "John 2:18–20", "John 9:18–22", "John 4:22"],
+    refs: ["John 5:10–18", "John 1:19", "John 2:18–20", "John 9:18–22", "John 4:22", "John 6:41–52", "John 7:1", "Exodus 16:2–8"],
     debated: "Scholars debate whether John’s usage reflects Jesus’ own conflicts, the later split between church and synagogue, or both, and how best to translate the term. All agree that the phrase has been tragically misused to justify hostility to Jews, and that John’s Gospel also has Jesus say plainly, “salvation is from the Jews” (John 4:22).",
   },
 ]);

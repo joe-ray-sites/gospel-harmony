@@ -9,7 +9,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "Simon Peter",
       "Peter",
       "Simon son of John",
-      { t: "Simon", in: ["jn 1:41", "mk 14:37", "lk 22:31", "lk 22:32", "lk 24:34", "mt 4:18", "mk 1:16", "mk 1:29-36", "lk 4:38", "lk 5:3-10", "mk 3:16", "lk 6:14", "mt 10:2"] },
+      "Simon son of Jonah",
+      { t: "Simon", in: ["jn 1:41", "mk 14:37", "lk 22:31", "lk 22:32", "lk 24:34", "mt 4:18", "mk 1:16", "mk 1:29-36", "lk 4:38", "lk 5:3-10", "mk 3:16", "lk 6:14", "mt 10:2", "mt 17:25"] },
       { t: "Cephas", in: ["jn 1:42"] },
     ],
     summary: "A Galilean fisherman whom Jesus renamed “Rock,” Peter was the spokesman of the Twelve. In Passion Week he swore he would never fall away, denied Jesus three times that same night, and was afterward restored by the risen Lord.",
@@ -42,6 +43,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         ],
       },
       {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "When Jesus came to His disciples across the lake at night, walking on the sea, it was Peter, in Matthew, who called out, “Lord, if it is You, command me to come to You on the water.” He walked toward Jesus until he saw the strength of the wind, began to sink, and cried, “Lord, save me!” Jesus caught hold of him: “You of little faith, why did you doubt?” In John, when many disciples turned back after the teaching on the bread of life and Jesus asked [[the-twelve|the Twelve]] whether they would leave too, Peter answered for them all: “Lord, to whom would we go? You have the words of eternal life.”",
+          "In the villages around [[caesarea-philippi|Caesarea Philippi]] Jesus asked, “Who do you say I am?” Peter answered, “You are the Christ” – in Matthew, “the Christ, the Son of the living God.” Jesus called him blessed, “Simon son of Jonah,” because the Father had revealed it to him, and went on: “You are Peter, and on this rock I will build My church,” promising him [[keys-of-kingdom|the keys of the kingdom of heaven]]. Moments later, when Jesus began to teach that He must suffer and be killed, Peter took Him aside and rebuked Him – and Jesus turned and rebuked Peter in front of the others: “Get behind Me, [[satan|Satan]]! You are a stumbling block to Me.” The rock had become a stone to trip over.",
+          "About a week later Peter was one of the three Jesus took up the mountain, where they saw Him [[transfiguration|transfigured]] and talking with [[moses|Moses]] and [[elijah|Elijah]]. Peter, overwhelmed, offered to put up three shelters; Mark says he did not know what else to say, and Luke that he and the others had been heavy with sleep. Matthew adds two more scenes: at [[capernaum]] the [[temple-tax-collectors|collectors of the temple tax]] asked Peter whether his Teacher paid it, and Jesus sent him to find the coin in a fish’s mouth; and Peter asked how often he must forgive a brother – “Up to seven times?” – and was told, “seventy-seven times.”",
+        ],
+      },
+      {
         h: "In the Passion story",
         p: [
           "Peter is everywhere in this week. He points out the withered fig tree, asks about the temple’s fall, and with John prepares the [[passover]] meal. At the supper he first refuses to let Jesus wash his feet, then asks for his hands and head to be washed as well. When Jesus predicts desertion, Peter insists, “Even if all fall away on account of You, I never will.”",
@@ -67,6 +76,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "Papias, an early second-century bishop quoted by Eusebius, said Mark’s Gospel was based on Peter’s preaching – which may explain why Mark tells Peter’s denial so unsparingly.",
       "At Capernaum, archaeologists found a first-century house, venerated by early Christians, beneath a fifth-century octagonal church; many believe it was Peter’s home.",
       "The net he hauled ashore after the resurrection held exactly 153 large fish (John 21:11).",
+      "The keys recall Isaiah 22:22, where God gives Eliakim, the steward of King Hezekiah’s palace, “the key of the house of David” – what he opens no one can shut. “Binding” and “loosing” were terms the rabbis used for forbidding and permitting; in Matthew 18:18 Jesus gives the same power to the disciples together.",
+      "Only Matthew tells of Peter walking on the water and of the coin in the fish’s mouth, and only Matthew has Jesus’ words about the rock and the keys.",
     ],
     connections: [
       { id: "andrew", label: "His brother, who first brought him to Jesus" },
@@ -81,8 +92,15 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "simons-mother-in-law", label: "His mother-in-law, healed in his house" },
       { id: "jairus", label: "Saw Jesus raise his daughter" },
       { id: "bleeding-woman", label: "Protested when Jesus asked who had touched Him" },
+      { id: "satan", label: "Jesus called him Satan when he rejected the way of the cross" },
+      { id: "moses", label: "Saw him with Jesus at the Transfiguration" },
+      { id: "elijah", label: "Saw him with Jesus at the Transfiguration" },
+      { id: "temple-tax-collectors", label: "Asked him whether Jesus paid the temple tax" },
+      { id: "jonah", label: "Jesus called Peter “Simon son of Jonah”" },
+      { id: "blind-man-bethsaida", label: "Healed in stages just before Peter’s half-sighted confession" },
     ],
-    refs: ["John 1:40–42", "Matthew 26:31–35", "Mark 14:66–72", "Luke 22:31–34", "Luke 22:54–62", "John 13:6–9", "John 18:10–11", "John 20:2–10", "John 21:15–19", "Matthew 4:18–20", "Mark 1:16–18", "Mark 1:29–37", "Luke 5:1–11", "Mark 3:16", "Matthew 10:2", "Mark 5:37", "Luke 8:45"],
+    refs: ["John 1:40–42", "Matthew 26:31–35", "Mark 14:66–72", "Luke 22:31–34", "Luke 22:54–62", "John 13:6–9", "John 18:10–11", "John 20:2–10", "John 21:15–19", "Matthew 4:18–20", "Mark 1:16–18", "Mark 1:29–37", "Luke 5:1–11", "Mark 3:16", "Matthew 10:2", "Mark 5:37", "Luke 8:45", "Matthew 14:28–33", "John 6:66–69", "Matthew 16:13–23", "Mark 8:27–33", "Luke 9:18–22", "Mark 9:2–8", "Luke 9:28–36", "Matthew 17:24–27", "Matthew 18:21–22", "Isaiah 22:22"],
+    debated: "Jesus’ words “You are Peter (Petros), and on this rock (petra) I will build My church” have divided the churches. Roman Catholic teaching takes the rock to be Peter himself, and sees in the promise and the keys a leadership passed on to his successors, the bishops of Rome. Many Protestant and Orthodox interpreters, following some of the church fathers, have taken the rock to be Peter’s confession of faith, or Christ Himself. Many modern scholars of all traditions agree that in Aramaic the wordplay is exact – kepha and kepha – and that the rock is Peter as the confessing apostle, while differing over whether the promise implies any succession. Matthew alone records the saying, and some critical scholars think it comes from the early church rather than from Jesus.",
   },
   {
     id: "john-apostle",
@@ -91,7 +109,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "John the Apostle",
     role: "Son of Zebedee; inner-circle disciple",
     aliases: [
-      { t: "John", in: ["mk 13", "mk 14", "lk 22", "mt 4:21", "mk 1:19", "mk 1:29", "mk 3:17", "lk 5:10", "lk 6:14", "mt 10:2", "mk 5:37", "lk 8:51"] },
+      { t: "John", in: ["mk 13", "mk 14", "lk 22", "mt 4:21", "mk 1:19", "mk 1:29", "mk 3:17", "lk 5:10", "lk 6:14", "mt 10:2", "mk 5:37", "lk 8:51", "mt 17:1", "mk 9:2", "mk 9:38", "lk 9:28", "lk 9:49", "lk 9:54"] },
       "the disciple whom He loved",
       "the disciple whom Jesus loved",
       "the one whom Jesus loved",
@@ -116,6 +134,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "In the Parables story",
         p: [
           "John was one of the three Jesus allowed into the room where [[jairus|Jairus’]] daughter lay dead, with [[peter]] and his brother James – the first time Mark sets the three apart from the rest. Mark calls him “John the brother of James,” as though the younger brother were still known by the elder. In Matthew’s list of the Twelve, sent out on their first mission, the brothers are named together: “James son of Zebedee, and his brother John.”",
+        ],
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "John was one of the three who went up the mountain with Jesus and saw Him [[transfiguration|transfigured]], His clothes dazzling white, talking with [[moses|Moses]] and [[elijah|Elijah]]; on the way down they were told to tell no one until the Son of Man had risen. Two other scenes show the zeal Jesus had to correct. John reported that they had stopped a man driving out demons in Jesus’ name “because he does not accompany us,” and Jesus answered, “Do not stop him… whoever is not against us is for us.” And when a [[samaritans|Samaritan]] village refused to receive Jesus, John and his brother asked, “Lord, do You want us to call down fire from heaven to consume them?” – as [[elijah|Elijah]] had once done (2 Kings 1:10–12). Jesus turned and rebuked them.",
         ],
       },
       {
@@ -148,8 +172,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "the-twelve", label: "One of the inner three" },
       { id: "zebedee", label: "His father, left in the boat when he followed Jesus" },
       { id: "jairus", label: "Saw Jesus raise his daughter" },
+      { id: "moses", label: "Saw him with Jesus at the Transfiguration" },
+      { id: "elijah", label: "Saw him at the Transfiguration; wanted to call down fire as he had" },
+      { id: "samaritans", label: "Wanted to call down fire on their village" },
     ],
-    refs: ["John 1:35–40", "Mark 13:3", "Mark 14:33", "Luke 22:8", "John 13:23–25", "John 19:25–27", "John 20:2–8", "John 21:7", "John 21:20–24", "Mark 1:19–20", "Luke 5:10", "Mark 3:17", "Mark 5:37", "Matthew 10:2"],
+    refs: ["John 1:35–40", "Mark 13:3", "Mark 14:33", "Luke 22:8", "John 13:23–25", "John 19:25–27", "John 20:2–8", "John 21:7", "John 21:20–24", "Mark 1:19–20", "Luke 5:10", "Mark 3:17", "Mark 5:37", "Matthew 10:2", "Mark 9:2–10", "Mark 9:38–41", "Luke 9:49–56"],
     debated: "Whether the beloved disciple is John son of Zebedee is debated: tradition says yes, but some scholars propose Lazarus, a Jerusalem disciple known as John the Elder, or an unnamed follower.",
   },
   {
@@ -160,7 +187,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "Inner-circle apostle; brother of John",
     aliases: [
       "James son of Zebedee",
-      { t: "James", in: ["mk 13", "mk 14", "mk 1:29", "lk 5:10", "lk 6:14", "mk 5:37", "lk 8:51"] },
+      { t: "James", in: ["mk 13", "mk 14", "mk 1:29", "lk 5:10", "lk 6:14", "mk 5:37", "lk 8:51", "mt 17:1", "mk 9:2", "lk 9:28", "lk 9:54"] },
       "sons of Zebedee",
     ],
     summary: "A fisherman and brother of John (probably the elder), James was one of the three disciples closest to Jesus. He was with Him on the Mount of Olives and in Gethsemane, and later became the first of the Twelve to die for his faith.",
@@ -184,6 +211,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "James was one of the three who went with Jesus into [[jairus|Jairus’]] house and saw the dead girl raised – the first of several moments when Jesus took only Peter, James and John. In Matthew’s list of the Twelve, sent out two by two, “James son of Zebedee, and his brother John” come second, after Peter and Andrew. He is a different man from James the brother of Jesus, named by the people of Nazareth later in the same story (see [[jesus-brothers]]).",
         ],
       },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "With [[peter]] and his brother John, James went up the mountain and saw Jesus [[transfiguration|transfigured]] – Luke says they saw “His glory” and the two men, [[moses|Moses]] and [[elijah|Elijah]], who spoke with Him about the “departure” He would accomplish at Jerusalem. Weeks later, as Jesus set out for Jerusalem through Samaria, a village refused Him, and James and John asked whether they should call down fire from heaven on it. Jesus rebuked them. The brothers who had seen His glory had not yet understood what kind of Messiah He was.",
+        ],
+      },
     ],
     facts: [
       "James is the only one of the Twelve whose death is recorded in the New Testament.",
@@ -198,8 +231,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "james-alphaeus", label: "The other James among the Twelve" },
       { id: "jairus", label: "Saw Jesus raise his daughter" },
       { id: "jesus-brothers", label: "Another James: the Lord’s brother" },
+      { id: "moses", label: "Saw him with Jesus at the Transfiguration" },
+      { id: "elijah", label: "Saw him at the Transfiguration" },
+      { id: "samaritans", label: "Wanted to call down fire on their village" },
     ],
-    refs: ["Matthew 26:37", "Mark 13:3", "Mark 14:33", "John 21:2", "Acts 12:1–2", "Matthew 4:21–22", "Mark 1:19–20", "Luke 5:10", "Mark 3:17", "Mark 5:37", "Matthew 10:2"],
+    refs: ["Matthew 26:37", "Mark 13:3", "Mark 14:33", "John 21:2", "Acts 12:1–2", "Matthew 4:21–22", "Mark 1:19–20", "Luke 5:10", "Mark 3:17", "Mark 5:37", "Matthew 10:2", "Mark 9:2–8", "Luke 9:28–36", "Luke 9:51–56"],
     debated: "The identification of Zebedee’s wife with Salome rests on comparing Matthew 27:56 with Mark 15:40 and is likely but not certain.",
   },
   {
@@ -225,6 +261,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "In Galilee Andrew is called with his brother as they cast their nets into the lake, and he shares the house in [[capernaum]] where Jesus heals [[simons-mother-in-law|Peter’s mother-in-law]]; Mark calls it “the home of Simon and Andrew.” In Matthew and Luke he is listed second among the Twelve, beside his brother; in Mark he comes fourth, after Peter, James and John – the three Jesus took aside most often.",
         ],
       },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "At the feeding of the five thousand, when [[philip]] had worked out that two hundred denarii would not buy enough bread, Andrew came with something smaller: “Here is a [[loaves-boy|boy]] with five barley loaves and two small fish. But what difference will these make among so many?” As in the Forerunner story, Andrew’s part is to bring someone to Jesus; the doubt in his voice did not stop him.",
+        ],
+      },
     ],
     facts: [
       "“Andrew” is a Greek name, meaning “manly.” Later legend says he was crucified in Greece on an X-shaped cross – the saltire on Scotland’s flag.",
@@ -237,8 +279,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "bethsaida", label: "His home town" },
       { id: "greeks", label: "Helped bring their request to Jesus" },
       { id: "the-twelve", label: "One of the first called" },
+      { id: "loaves-boy", label: "Brought him and his loaves to Jesus" },
     ],
-    refs: ["John 1:35–42", "John 1:44", "Mark 13:3", "John 6:8–9", "John 12:20–22", "Mark 1:16–18", "Mark 1:29", "Mark 3:18"],
+    refs: ["John 1:35–42", "John 1:44", "Mark 13:3", "John 6:8–9", "John 12:20–22", "Mark 1:16–18", "Mark 1:29", "Mark 3:18", "John 6:8–13"],
   },
   {
     id: "thomas",
@@ -292,6 +335,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "His careful, literal habit of mind shows later too: faced with five thousand hungry people, he calculates that two hundred denarii of bread would not be enough (John 6:7).",
         ],
       },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Seeing the crowd coming, Jesus asked Philip, “Where can we buy bread for these people to eat?” John explains that He asked “to test him, for He knew what He was about to do.” Philip may have been asked because he came from nearby [[bethsaida]]. He answered with arithmetic: “Two hundred denarii would not buy enough bread for each of them to have a small piece” – some two hundred days’ wages for a laborer. Then [[andrew]] produced a [[loaves-boy|boy with five loaves]], and Jesus fed them all.",
+        ],
+      },
     ],
     facts: [
       "Philip and Andrew are the only two of the Twelve with purely Greek names.",
@@ -307,6 +356,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "the-twelve", label: "One of the Twelve" },
       { id: "bartholomew", label: "Always listed beside him" },
       { id: "herod-philip", label: "A different Philip: Herodias’ first husband" },
+      { id: "loaves-boy", label: "His loaves answered Philip’s sum" },
     ],
     refs: ["John 1:43–48", "John 6:5–7", "John 12:20–22", "John 14:8–11"],
   },
@@ -352,6 +402,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         ],
       },
       {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "The Twelve came back from their mission full of news, and Jesus took them away to rest – but the crowds got there first. “You give them something to eat,” He told them, and they passed out the loaves and fish and gathered twelve baskets of leftovers. From here on Jesus spends less time with the crowds and more with them, often outside Galilee, and Mark is frank about how slowly they learned: “they had not understood about the loaves, but their hearts had been hardened.” In Matthew they urged Him to send the [[syrophoenician-woman|Canaanite woman]] away; with Him on the lake they worried that they had brought no bread; and the nine left below the mountain could not heal a [[demon-boy-father|boy with a spirit]].",
+          "In John, when many disciples turned back, Jesus asked the Twelve, “Do you want to leave too?” and [[peter]] answered for them; Jesus replied that one of them was “a devil,” meaning [[judas]]. At Caesarea Philippi Peter again spoke for the group: “You are the Christ.” From then on Jesus told them three times that He would be killed and rise again, and each time they failed to understand. On the way to Capernaum they argued about which of them was the greatest, and He set a little child among them. Matthew gathers His teaching for their life together – about little ones, straying sheep, a brother who sins, and forgiveness without limit – and gives them all the power to “bind” and “loose” that He had promised Peter.",
+        ],
+      },
+      {
         h: "In the Passion story",
         p: [
           "All four Gospels stress that the betrayer was “one of the Twelve.” The group shares the [[passover]] meal in the [[upper-room|upper room]], where Jesus washes their feet and gives them the bread and cup – and where, Luke admits, they argue over which of them is greatest. All of them promise loyalty; at the arrest in [[gethsemane]], “all the disciples deserted Him and fled.”",
@@ -389,8 +446,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "gerasene-demoniac", label: "Asked to be with Jesus as they were; sent home instead" },
       { id: "susanna", label: "One of the women who supported them" },
       { id: "mission-gear", label: "What they were told to take, and not take" },
+      { id: "syrophoenician-woman", label: "Urged Jesus to send her away" },
+      { id: "demon-boy-father", label: "Could not heal his son" },
+      { id: "loaves-boy", label: "Shared out his loaves to the crowd" },
     ],
-    refs: ["Matthew 26:20–25", "Matthew 26:56", "Matthew 28:16–20", "Mark 14:17–21", "Luke 22:14–30", "Luke 24:9–11", "Luke 24:33–49", "John 20:24", "Mark 3:13–19", "Luke 6:12–16", "Matthew 10:1–4", "Acts 1:13", "Matthew 9:35–11:1", "Mark 6:7–13", "Luke 9:1–6"],
+    refs: ["Matthew 26:20–25", "Matthew 26:56", "Matthew 28:16–20", "Mark 14:17–21", "Luke 22:14–30", "Luke 24:9–11", "Luke 24:33–49", "John 20:24", "Mark 3:13–19", "Luke 6:12–16", "Matthew 10:1–4", "Acts 1:13", "Matthew 9:35–11:1", "Mark 6:7–13", "Luke 9:1–6", "Mark 6:30–44", "Mark 6:52", "Mark 8:14–21", "John 6:66–71", "Mark 8:27–33", "Mark 9:30–37", "Matthew 18:1–35"],
   },
   {
     id: "mary-magdalene",
@@ -869,6 +929,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         ],
       },
       {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Matthew begins this story with John’s death: “When Jesus heard about John, He withdrew by boat privately to a solitary place.” John’s shadow stays over what follows. Asked who people said He was, the disciples answered first, “Some say John the Baptist” – the fear [[herod-antipas|Herod]] himself had voiced. And coming down from the [[transfiguration|Transfiguration]], Jesus told them that [[elijah|Elijah]] had already come and been treated as men wished, “in the same way” that the Son of Man would suffer; the disciples understood that He meant John. The forerunner’s fate foreshadowed His own.",
+        ],
+      },
+      {
         h: "In the Passion story",
         p: [
           "When the [[chief-priests]] and [[elders]] demand by what authority Jesus acts, He asks whether John’s baptism was “from heaven or from men.” Trapped – the people regarded John as a prophet – they answer, “We do not know.” Matthew adds Jesus’ sharp comment that tax collectors and prostitutes believed John when they did not.",
@@ -908,8 +974,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "baptism", label: "The rite that gave him his name" },
       { id: "jordan-river", label: "Where he baptized" },
       { id: "lamb-of-god", label: "His title for Jesus" },
+      { id: "jeremiah", label: "Another prophet people thought Jesus might be" },
     ],
-    refs: ["Luke 1:5–25", "Luke 1:39–45", "Luke 1:57–80", "John 1:6–8", "John 1:15", "Matthew 3:1–17", "Mark 1:1–11", "Luke 3:1–22", "John 1:19–37", "John 3:22–36", "Matthew 11:2–19", "Luke 7:18–35", "Mark 6:14–29", "Matthew 14:1–12", "Matthew 21:23–32", "Mark 11:27–33", "Luke 20:1–8", "Mark 2:18–20", "John 5:33–36"],
+    refs: ["Luke 1:5–25", "Luke 1:39–45", "Luke 1:57–80", "John 1:6–8", "John 1:15", "Matthew 3:1–17", "Mark 1:1–11", "Luke 3:1–22", "John 1:19–37", "John 3:22–36", "Matthew 11:2–19", "Luke 7:18–35", "Mark 6:14–29", "Matthew 14:1–12", "Matthew 21:23–32", "Mark 11:27–33", "Luke 20:1–8", "Mark 2:18–20", "John 5:33–36", "Matthew 14:13", "Matthew 16:14", "Mark 8:28", "Matthew 17:10–13"],
     debated: "The date of John’s arrest and death is uncertain. The Gospels place his arrest early in Jesus’ ministry, c. AD 28–29; but Josephus tells of John’s death in connection with Herod’s defeat by Aretas in AD 36, and some historians place it as late as the mid-30s. Scholars also weigh the Gospels’ personal reason for his arrest (his rebuke over Herodias) against Josephus’s political one, though many think both can be true.",
   },
   {
@@ -947,6 +1014,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Jesus told the crowds plainly that [[john-baptist|John]] “is the Elijah who was to come” – “if you are willing to accept it” (Matthew 11:14). When people tried to make sense of Jesus Himself, some said that He was Elijah (Mark 6:15; Luke 9:8). And Luke’s story of the [[widow-of-nain|widow’s son at Nain]] echoes Elijah’s raising of the son of the widow of Zarephath, down to the words “gave him back to his mother” (1 Kings 17:23; Luke 7:15).",
         ],
       },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "When Jesus asked who people said He was, Elijah was one of the answers. A week later Elijah himself appeared on the mountain of the [[transfiguration|Transfiguration]] with [[moses|Moses]], talking with Jesus; many see in the two the Law and the Prophets, and both had met God on a mountain (Exodus 24; 1 Kings 19). Coming down, the disciples asked why the [[scribes]] said Elijah must come first. Jesus answered that Elijah does come to restore all things – and had already come, and been treated as they wished; “then the disciples understood that He was speaking to them about [[john-baptist|John the Baptist]].”",
+          "Elijah appears once more, by implication. When a Samaritan village refused Jesus, [[james-zebedee|James]] and [[john-apostle|John]] asked whether to call down fire from heaven to consume them, as Elijah had done to the king’s soldiers (2 Kings 1:10–12). Jesus rebuked them. Some manuscripts of Luke 9:54 add “as Elijah did.”",
+        ],
+      },
     ],
     facts: [
       "Elijah appeared with [[moses|Moses]] alongside Jesus at the Transfiguration, witnessed by Peter, James and John.",
@@ -960,8 +1034,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "widow-of-zarephath", label: "The foreign widow who sheltered him" },
       { id: "elisha", label: "His disciple and successor" },
       { id: "widow-of-nain", label: "Her son’s raising echoes his miracle at Zarephath" },
+      { id: "peter", label: "Saw him at the Transfiguration" },
+      { id: "james-zebedee", label: "Saw him at the Transfiguration; wanted to call down fire like him" },
+      { id: "john-apostle", label: "Saw him at the Transfiguration; wanted to call down fire like him" },
+      { id: "jeremiah", label: "Another prophet people thought Jesus might be" },
     ],
-    refs: ["John 1:21", "John 1:25", "Matthew 11:14", "Matthew 27:46–49", "Mark 15:34–36", "Malachi 4:5–6", "2 Kings 1:8", "2 Kings 2:11", "1 Kings 19:8", "Luke 4:25–26", "1 Kings 17:8–24", "Mark 6:15", "Luke 9:8", "Luke 7:15"],
+    refs: ["John 1:21", "John 1:25", "Matthew 11:14", "Matthew 27:46–49", "Mark 15:34–36", "Malachi 4:5–6", "2 Kings 1:8", "2 Kings 2:11", "1 Kings 19:8", "Luke 4:25–26", "1 Kings 17:8–24", "Mark 6:15", "Luke 9:8", "Luke 7:15", "Matthew 16:14", "Matthew 17:1–13", "Mark 9:2–13", "Luke 9:28–36", "Luke 9:54", "2 Kings 1:10–12"],
   },
   {
     id: "david",
@@ -1025,6 +1103,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Jesus sent the cleansed [[leper]] to the priest with “the offering Moses prescribed” (Leviticus 14), keeping the Law that governed a leper’s return to ordinary life. And at the end of His defense after the healing at Bethesda He turned Moses against His accusers: “Your accuser is Moses, in whom you have put your hope. If you had believed Moses, you would believe Me, because he wrote about Me.”",
         ],
       },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "On the mountain of the [[transfiguration|Transfiguration]] Moses appeared with [[elijah|Elijah]], talking with Jesus; Luke says they spoke of His “departure” – the Greek word is exodus – which He was about to accomplish at Jerusalem. The scene is full of Moses’ story: a mountain, a shining face (Exodus 34:29–35), the cloud of God’s presence, and a voice saying, “Listen to Him!” – the words Moses had used of the prophet God would raise up like him (Deuteronomy 18:15). When the cloud lifted, the disciples “saw no one except Jesus.”",
+          "Moses is named twice more in this story. Jesus quoted his commandment to honor father and mother against the rule of Corban, and in the synagogue at Capernaum, when the crowd recalled the [[manna]] their fathers ate in the wilderness, Jesus answered, “It was not Moses who gave you the bread from heaven, but it is My Father.”",
+        ],
+      },
     ],
     facts: [
       "Carved stone seats found in ancient synagogues such as Chorazin are often linked with the phrase “Moses’ seat.”",
@@ -1040,8 +1125,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "bronze-serpent", label: "The snake he lifted up in the wilderness" },
       { id: "leper", label: "Jesus sent him to make Moses’ offering" },
       { id: "the-jews", label: "Jesus said Moses would be their accuser" },
+      { id: "peter", label: "Saw him at the Transfiguration" },
+      { id: "james-zebedee", label: "Saw him at the Transfiguration" },
+      { id: "john-apostle", label: "Saw him at the Transfiguration" },
     ],
-    refs: ["John 1:45", "John 3:14", "Deuteronomy 18:15–18", "Numbers 21:8–9", "Matthew 22:23–33", "Mark 12:18–27", "Luke 20:27–40", "Matthew 23:2", "Luke 24:27", "Luke 24:44", "Mark 1:44", "John 5:45–47", "Leviticus 14:1–32"],
+    refs: ["John 1:45", "John 3:14", "Deuteronomy 18:15–18", "Numbers 21:8–9", "Matthew 22:23–33", "Mark 12:18–27", "Luke 20:27–40", "Matthew 23:2", "Luke 24:27", "Luke 24:44", "Mark 1:44", "John 5:45–47", "Leviticus 14:1–32", "Mark 9:2–8", "Luke 9:30–31", "Mark 7:10", "John 6:31–32", "Exodus 34:29–35", "Deuteronomy 18:15"],
   },
   {
     id: "isaiah",
@@ -1078,6 +1166,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "When the disciples asked why He spoke in [[parable|parables]], Jesus answered with the words of Isaiah’s call: “You will be ever hearing but never understanding; you will be ever seeing but never perceiving” (Isaiah 6:9–10). In Isaiah they were a bitter commission – go and preach to a people who will not listen; Jesus applies them to crowds who heard His parables without taking them in. Matthew quotes the whole passage; Mark and Luke echo it. Jesus’ answer to [[john-baptist|John the Baptist]] in prison also draws on Isaiah: the blind see, the deaf hear, the poor hear good news (Isaiah 35:5–6; 61:1).",
         ],
       },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "When [[pharisees]] and [[scribes]] from Jerusalem challenged His disciples for eating with unwashed hands, Jesus answered from Isaiah 29:13: “These people honor Me with their lips, but their hearts are far from Me… they teach as doctrine the precepts of men.” Isaiah had spoken against a worship of outward forms in his own day; Jesus applied the words to traditions that set aside the commandment of God. And the crowd’s praise after He healed a [[deaf-man|deaf man]] – “He makes even the deaf hear and the mute speak” – echoes Isaiah 35:5–6.",
+        ],
+      },
     ],
     facts: [
       "The Great Isaiah Scroll, found among the Dead Sea Scrolls in 1947, is a complete copy of the book made more than a century before Jesus.",
@@ -1087,8 +1181,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "daniel", label: "Fellow prophet quoted in Passion Week" },
       { id: "john-baptist", label: "The “voice in the wilderness” he foretold" },
       { id: "the-twelve", label: "Jesus explained the parables to them with Isaiah’s words" },
+      { id: "deaf-man", label: "His healing fulfilled Isaiah’s picture of salvation" },
     ],
-    refs: ["Matthew 3:3", "Mark 1:2–3", "Luke 3:4–6", "John 1:23", "Isaiah 40:3–5", "John 12:37–41", "Mark 11:17", "Luke 22:37", "Luke 4:16–21", "Matthew 4:13–16", "Matthew 8:17", "Matthew 12:15–21", "Matthew 13:13–15", "Isaiah 6:9–10", "Matthew 11:5"],
+    refs: ["Matthew 3:3", "Mark 1:2–3", "Luke 3:4–6", "John 1:23", "Isaiah 40:3–5", "John 12:37–41", "Mark 11:17", "Luke 22:37", "Luke 4:16–21", "Matthew 4:13–16", "Matthew 8:17", "Matthew 12:15–21", "Matthew 13:13–15", "Isaiah 6:9–10", "Matthew 11:5", "Matthew 15:7–9", "Mark 7:6–7", "Isaiah 29:13", "Isaiah 35:5–6"],
   },
   {
     id: "daniel",

@@ -532,7 +532,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "James, Joses, Judas, Simon and unnamed sisters",
     aliases: [
       { t: "His family", in: ["mk 3:21"] },
-      { t: "brothers", in: ["mt 12:46-47", "mk 3:31-32", "lk 8:19-20"] },
+      { t: "brothers", in: ["mt 12:46-47", "mk 3:31-32", "lk 8:19-20", "jn 7:3-10"] },
       { t: "His brothers", in: ["mt 13:55"] },
       { t: "His sisters", in: ["mt 13:56", "mk 6:3"] },
       { t: "James", in: ["mt 13:55", "mk 6:3"] },
@@ -554,6 +554,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "Mark tells it as a frame around the Beelzebul dispute. When the crowds grew so great that Jesus and His disciples could not even eat, “His family” set out “to take custody of Him, saying, ‘He is out of His mind.’” While the [[scribes]] from Jerusalem were saying He was possessed, [[mary-mother|His mother]] and brothers arrived and stood outside, sending word in. Jesus looked at the people sitting around Him: “Here are My mother and My brothers! For whoever does the will of God is My brother and sister and mother.”",
           "It was not a rejection of His family but a redefinition of it: the bond that mattered most was doing God’s will. Sending out the Twelve soon after, He warned that following Him could set a man against his own household (Matthew 10:35–37). And at Nazareth, His family’s ordinariness became the townspeople’s reason for unbelief: “Only in his hometown, among his relatives, and in his own household is a prophet without honor.”",
+        ],
+      },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "John gives the brothers their only speaking part in the Gospels. With the [[tabernacles|Feast of Tabernacles]] near, they urged Jesus to leave Galilee for Judea: “No one who wants to be known publicly acts in secret. Since You are doing these things, show Yourself to the world.” John adds, “For even His own brothers did not believe in Him.” Their advice was the world’s idea of a messiah – go where the crowds are and make a name. Jesus refused: “My time has not yet come,” and said the world could not hate them as it hated Him. They went up to the feast; afterward He went too, “not publicly, but in secret.”",
         ],
       },
       {
@@ -580,7 +586,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "nazareth", label: "Their home town" },
       { id: "carpenter", label: "The family trade" },
     ],
-    refs: ["Mark 3:20–21", "Mark 3:31–35", "Matthew 12:46–50", "Luke 8:19–21", "Mark 6:1–6", "Matthew 13:53–58", "John 7:3–5", "Acts 1:14", "1 Corinthians 15:7", "Galatians 1:19", "1 Corinthians 9:5"],
+    refs: ["Mark 3:20–21", "Mark 3:31–35", "Matthew 12:46–50", "Luke 8:19–21", "Mark 6:1–6", "Matthew 13:53–58", "John 7:3–5", "Acts 1:14", "1 Corinthians 15:7", "Galatians 1:19", "1 Corinthians 9:5", "John 7:2–10"],
     debated: "Who they were has been debated since the early church. Helvidius (c. AD 380) and most Protestants today take them as the children of Joseph and Mary, born after Jesus – the plain sense of “brothers” and, they argue, of Matthew 1:25. The second-century Protoevangelium of James, followed by Epiphanius and the Eastern churches, makes them Joseph’s children by an earlier marriage, older than Jesus. Jerome, writing against Helvidius in 383, argued that they were cousins, since Hebrew and Aramaic use “brother” for wider kin; this became the usual Roman Catholic view. Against it, the Greek has a word for cousin (anepsios, Colossians 4:10) that the Gospels do not use here. The second and third views are bound up with the belief that Mary remained a virgin, which the Gospels do not directly address.",
   },
   {

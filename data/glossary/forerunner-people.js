@@ -81,6 +81,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         ],
       },
       {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "When [[peter]] took Jesus aside and rebuked Him for saying that He must suffer and die, Jesus answered, “Get behind Me, Satan! You are a stumbling block to Me. For you do not have in mind the things of God, but the things of men.” He did not mean that Peter was possessed, but that Peter was saying what the devil had said in the wilderness: that there was a way to the kingdom without the cross. “Get behind Me” uses the same words as “come after Me” in the next sentence – Peter’s place was behind Jesus, following, not in front, blocking the way.",
+          "In John’s account of the same period Jesus says of [[judas]], “one of you is a devil” – the word is diabolos, the title of Satan himself, used here of a man.",
+        ],
+      },
+      {
         h: "In the Passion story",
         p: [
           "Luke’s “until an opportune time” points ahead. Luke and John both say that Satan entered [[judas]] before the betrayal, and John adds that the devil had already put the idea into his heart. At the supper Jesus warns [[peter]], “Simon, Simon, Satan has asked to sift all of you like wheat,” but says He has prayed for him. In His teaching on the Mount of Olives, Jesus speaks of eternal fire “prepared for the devil and his angels.”",
@@ -106,8 +113,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "scribes", label: "Said Jesus drove out demons by his power" },
       { id: "unclean-spirits", label: "The demons he rules" },
       { id: "gerasene-demoniac", label: "Freed from a legion of his demons" },
+      { id: "peter", label: "Jesus called him Satan for opposing the way of the cross" },
     ],
-    refs: ["Matthew 4:1–11", "Mark 1:12–13", "Luke 4:1–13", "Luke 22:3", "Luke 22:31–32", "John 13:2", "John 13:27", "Matthew 25:41", "Job 1:6–12", "Deuteronomy 8:2–3", "Mark 3:22–30", "Matthew 12:22–32", "Matthew 13:19", "Matthew 13:37–39", "2 Kings 1:2"],
+    refs: ["Matthew 4:1–11", "Mark 1:12–13", "Luke 4:1–13", "Luke 22:3", "Luke 22:31–32", "John 13:2", "John 13:27", "Matthew 25:41", "Job 1:6–12", "Deuteronomy 8:2–3", "Mark 3:22–30", "Matthew 12:22–32", "Matthew 13:19", "Matthew 13:37–39", "2 Kings 1:2", "Matthew 16:21–23", "Mark 8:31–33", "John 6:70"],
     debated: "Scholars differ over how Jewish ideas of Satan developed: some see Persian dualism behind the growth of a personal evil power after the exile, while others trace it within Israel’s own Scriptures and apocalyptic writings. Interpreters also disagree whether the temptation, with its view of “all the kingdoms of the world in an instant,” describes physical journeys, a visionary experience, or an inner struggle told in pictures.",
   },
   {
@@ -193,6 +201,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Jesus repeatedly crossed this line. A Samaritan village once refused Him, and He rebuked James and John for wanting to call down fire on it (Luke 9:52–55). He made a Samaritan the hero of a parable and praised the one Samaritan among ten healed lepers who came back to give thanks. After the resurrection, Acts tells how Philip the evangelist preached in Samaria and many believed.",
         ],
       },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "“As the day of His ascension approached,” Luke says, Jesus “resolutely set out for Jerusalem” and sent messengers ahead into a Samaritan village to prepare for Him. The village refused, “because He was heading for Jerusalem” – the rival of their own holy mountain, Gerizim. [[james-zebedee|James]] and [[john-apostle|John]] offered to call down fire on them; Jesus rebuked the brothers and simply went on to another village.",
+        ],
+      },
     ],
     facts: [
       "The Samaritans survive today as a community of fewer than a thousand people, living on Mount Gerizim near Nablus and in Holon near Tel Aviv. They still sacrifice lambs on Gerizim at Passover.",
@@ -208,6 +222,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "mount-gerizim", label: "Their holy mountain" },
       { id: "samaria", label: "Their homeland" },
       { id: "messiah", label: "They awaited a “Restorer,” a prophet like Moses" },
+      { id: "james-zebedee", label: "Offered to call down fire on their village" },
+      { id: "john-apostle", label: "Offered to call down fire on their village" },
     ],
     refs: ["John 4:4–42", "John 8:48", "Luke 9:51–56", "Luke 10:25–37", "Luke 17:11–19", "Acts 8:4–25", "2 Kings 17:24–41"],
     debated: "When and how Samaritans and Jews became separate communities is disputed. The Jewish account in 2 Kings 17 and the Samaritans’ own tradition of unbroken descent both have their defenders; many historians now see a gradual parting from the Persian period onward, made final when John Hyrcanus destroyed the Gerizim temple.",
@@ -293,6 +309,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         ],
       },
       {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Much of this story takes place in Philip’s lands or just beside them. Luke places the feeding of the five thousand near his city of [[bethsaida]]; Mark sets the healing of a [[blind-man-bethsaida|blind man]] there; and it was “in the villages around [[caesarea-philippi|Caesarea Philippi]],” the capital Philip had built at the springs of the Jordan and named for the emperor and himself, that Jesus asked, “Who do you say I am?” [[herod-great|Herod the Great]] had already built a white marble temple to Augustus there, beside the cave-shrine of the god Pan (Josephus, Antiquities 15.363); among shrines to a nature god and a deified emperor, Peter confessed Jesus as the Christ.",
+        ],
+      },
+      {
         h: "What kind of man he was",
         p: [
           "Josephus describes a moderate, quiet ruler who spent his life in his own territory and traveled with a few chosen friends, carrying his judgment seat with him so that he could hear cases on the spot. Over his thirty-seven years there is no record of the violence that marked his father and his brother Archelaus.",
@@ -315,8 +337,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "herod-philip", label: "His half-brother, Herodias’ first husband" },
       { id: "herodias-daughter", label: "Salome, who became his wife" },
       { id: "bethsaida", label: "The town he rebuilt as Julias" },
+      { id: "blind-man-bethsaida", label: "Healed in Philip’s city of Bethsaida" },
     ],
-    refs: ["Luke 3:1", "Matthew 16:13", "Mark 8:27", "Luke 9:10"],
+    refs: ["Luke 3:1", "Matthew 16:13", "Mark 8:27", "Luke 9:10", "Mark 8:22–30"],
     debated: "Josephus says Bethsaida was renamed for Julia, Augustus’s daughter, but she had been banished in 2 BC, and many historians think Philip honored Augustus’s widow Livia, who took the name Julia, around AD 30. The exact boundaries of “Ituraea” under his rule are also uncertain.",
   },
   {

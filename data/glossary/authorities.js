@@ -119,7 +119,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Herod Antipas",
     role: "Ruler of Galilee and Perea, 4 BC–AD 39",
-    aliases: ["Herod the tetrarch", { t: "Herod", in: ["lk 3", "lk 23", "mt 14", "mk 6:14-22", "lk 8:3", "lk 9:7-9"] }, { t: "King Herod", in: ["mk 6:14"] }],
+    aliases: ["Herod the tetrarch", { t: "Herod", in: ["lk 3", "lk 23", "mt 14", "mk 6:14-22", "lk 8:3", "lk 9:7-9", "mk 8:15"] }, { t: "King Herod", in: ["mk 6:14"] }],
     summary: "A son of Herod the Great who ruled Galilee, Jesus’ home region, under Rome, and who had executed John the Baptist. Pilate sent Jesus to him; Herod mocked Jesus and sent him back, and that day he and Pilate became friends.",
     sections: [
       { h: "Who he was", p: [
@@ -135,6 +135,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Mark and Matthew then go back to tell how John died. Herod had arrested him on account of Herodias, the wife of his brother [[herod-philip|Philip]], yet he feared John as “a righteous and holy man,” protected him, and liked to listen to him, though John’s words left him greatly perplexed. At his birthday banquet for his nobles, his commanders and “the leading men of Galilee,” [[herodias-daughter|Herodias’ daughter]] danced, and Herod swore to give her anything she asked. Trapped by his oath and by his guests’ eyes, he sent the executioner. Matthew adds that he had wanted to kill John but feared the people, who held John to be a prophet.",
         "The Gospels draw a weak man rather than a monster: curious about holy men, moved by them, and yet ruled by his wife’s grudge, his pride and his fear of losing face. Meanwhile Jesus had followers inside his own household: [[joanna]], the wife of his manager [[chuza|Chuza]], was helping to pay for Jesus’ travels (Luke 8:3)."
       ] },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Matthew says that when Jesus heard what had happened to [[john-baptist|John]], He withdrew by boat to a solitary place. In the weeks that followed He spent much of His time outside Antipas’ territory – in the region of [[tyre-sidon|Tyre and Sidon]], the [[decapolis|Decapolis]], and the lands of [[philip-tetrarch|Philip]] around Bethsaida and Caesarea Philippi. In the boat Jesus warned the disciples, “Beware of the leaven of the [[pharisees|Pharisees]] and of Herod” – the corrupting influence of a religious party and a political ruler, both of whom wanted to be rid of Him (Mark 3:6; Luke 13:31). Matthew’s version has “the Pharisees and [[sadducees|Sadducees]]” instead.",
+        ],
+      },
       { h: "In the Passion story", p: [
         "Antipas was in Jerusalem for Passover. When Pilate learned Jesus was a Galilean, he sent him to Herod: a courtesy, and perhaps a way to share or shed responsibility. Herod was delighted, hoping to see a miracle, and questioned Jesus at length, but Jesus said nothing. As the [[chief-priests]] and [[scribes]] accused him, Herod and his soldiers mocked Jesus, dressed him in a fine robe, and sent him back. Only Luke tells this episode."
       ] },
@@ -168,7 +174,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "herod-great", label: "His father, king at Jesus’ birth" },
       { id: "archelaus", label: "His full brother, ruler of Judea" }
     ],
-    refs: ["Luke 3:1", "Luke 3:19–20", "Matthew 4:12", "Mark 6:14–29", "Matthew 14:1–12", "Luke 8:3", "Luke 9:7–9", "Luke 13:31–33", "Luke 23:6–12", "Luke 23:15", "Acts 4:27"],
+    refs: ["Luke 3:1", "Luke 3:19–20", "Matthew 4:12", "Mark 6:14–29", "Matthew 14:1–12", "Luke 8:3", "Luke 9:7–9", "Luke 13:31–33", "Luke 23:6–12", "Luke 23:15", "Acts 4:27", "Matthew 14:13", "Mark 8:15"],
     debated: "Luke never explains the earlier enmity between Herod and Pilate; suggestions include Pilate’s killing of Galileans (Luke 13:1) or a quarrel over gilded shields Pilate hung in Jerusalem, which Herod’s sons protested, but none is certain."
   },
   {
@@ -428,7 +434,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Parables story", p: [
         "Mark says that the scribes who accused Jesus of being possessed by Beelzebul “had come down from Jerusalem” – a delegation, it seems, sent to look into the Galilean healer. They did not deny His exorcisms; they explained them: “By the prince of the demons He drives out demons.” Jesus answered with parables of a divided kingdom and a bound strong man (see [[satan]]), and warned that [[blasphemy-against-spirit|blasphemy against the Holy Spirit]] would never be forgiven, “because they were saying, ‘He has an unclean spirit.’” In Matthew some scribes then joined the [[pharisees]] in demanding a sign, and were offered only the sign of [[jonah|Jonah]].",
         "Luke’s “experts in the law” (nomikoi) were legal scholars of the same kind; with the Pharisees, he says, they had refused John’s baptism and so “rejected God’s purpose for themselves.” Yet Jesus could speak well of a scribe. At the end of His parables He describes “every scribe who has been discipled in the kingdom of heaven” as a homeowner who brings out of his storeroom “new treasures as well as old” (Matthew 13:52)."
-      ] }
+      ] },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Scribes appear at every turn of this story. One came to Jesus saying, “Teacher, I will follow You wherever You go,” and was told that the Son of Man had nowhere to lay His head. Scribes from Jerusalem came with the [[pharisees|Pharisees]] to dispute about washing hands. Coming down from the mountain, the disciples asked why the scribes said that [[elijah|Elijah]] must come first, and Jesus answered that he had already come. Below, scribes were arguing with the disciples who had failed to heal a [[demon-boy-father|boy with a spirit]]. And Jesus named them, with the [[elders]] and [[chief-priests|chief priests]], among those who would reject the Son of Man and have Him killed.",
+        ],
+      },
     ],
     facts: [
       "Six of the woes in Matthew 23 are addressed to “scribes and Pharisees, you hypocrites.”"
@@ -445,7 +457,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "jesus-brothers", label: "Jesus’ family came for Him while the scribes accused Him" },
       { id: "jonah", label: "Asked for a sign and were given his" }
     ],
-    refs: ["Mark 12:28–34", "Mark 12:38–40", "Matthew 23:1–36", "Mark 14:1", "Mark 15:31", "Mark 1:22", "Mark 2:6–7", "Mark 2:16", "Luke 5:17–21", "Luke 6:7", "Mark 3:22–30", "Matthew 12:38–42", "Luke 7:30", "Matthew 13:52"]
+    refs: ["Mark 12:28–34", "Mark 12:38–40", "Matthew 23:1–36", "Mark 14:1", "Mark 15:31", "Mark 1:22", "Mark 2:6–7", "Mark 2:16", "Luke 5:17–21", "Luke 6:7", "Mark 3:22–30", "Matthew 12:38–42", "Luke 7:30", "Matthew 13:52", "Matthew 8:19–20", "Mark 7:1–13", "Mark 9:11–14", "Mark 8:31"]
   },
   {
     id: "pharisees",
@@ -478,7 +490,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Parables story", p: [
         "Opposition hardens. In Matthew it is the Pharisees who say that Jesus drives out demons by Beelzebul, “the prince of demons” – first after He heals a mute man, then again when He heals a blind and mute man and the crowds begin to ask, “Could this be the Son of David?” With some [[scribes]] they demand a sign, and are told they will get only the sign of [[jonah|Jonah]]. Luke adds that the Pharisees and the experts in the law had refused John’s baptism and so “rejected God’s purpose for themselves.”",
         "Yet in the same chapter of Luke a Pharisee, [[simon-pharisee|Simon]], invites Jesus to dinner. The scene that follows – a [[sinful-woman|sinful woman]] at Jesus’ feet and a host silently judging – shows what divided Jesus from many Pharisees. It was not whether God’s Law mattered, but whether holiness meant keeping sinners at a distance or welcoming them to forgiveness."
-      ] }
+      ] },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Pharisees and [[scribes]] came from Jerusalem to Galilee and challenged Jesus: why did His disciples eat without washing their hands, breaking “[[tradition-of-elders|the tradition of the elders]]”? Mark explains for Gentile readers that the Pharisees washed their hands, cups and pots ceremonially. Jesus turned the charge round. By the rule of [[corban|Corban]], a man could declare his property “a gift devoted to God” and so excuse himself from supporting his parents – keeping a tradition and breaking a commandment. Quoting [[isaiah|Isaiah]], He called them hypocrites who honored God with their lips only, and told the crowd that nothing going into a person defiles him, only what comes out of the heart. When the disciples said the Pharisees were offended, He answered, “They are blind guides.”",
+          "Later the Pharisees, joined in Matthew by the [[sadducees|Sadducees]], demanded a sign from heaven, and were told they would get none but “the sign of [[jonah|Jonah]].” Jesus then warned the disciples against “the leaven of the Pharisees” – their teaching, Matthew explains, which like yeast works its way through the whole loaf.",
+        ],
+      },
     ],
     facts: [
       "On the resurrection Jesus sided with the Pharisees against the Sadducees.",
@@ -500,9 +519,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "abiathar", label: "Jesus cited his day against their Sabbath charge" },
       { id: "simon-pharisee", label: "A Pharisee who hosted Jesus at dinner" },
       { id: "jonah", label: "They asked for a sign and were given his" },
-      { id: "two-blind-men", label: "Called the next healing the work of the prince of demons" }
+      { id: "two-blind-men", label: "Called the next healing the work of the prince of demons" },
+      { id: "isaiah", label: "Jesus applied his words about lip service to them" },
+      { id: "syrophoenician-woman", label: "Jesus met her just after their dispute about clean and unclean" },
     ],
-    refs: ["Matthew 3:7–10", "John 1:24–25", "John 3:1–2", "John 4:1–3", "Matthew 22:15–22", "Matthew 22:34–46", "Matthew 23:1–36", "John 11:47–57", "John 12:42", "Matthew 27:62–66", "Mark 2:16", "Mark 2:18", "Mark 2:23–28", "Mark 3:1–6", "Luke 5:17", "Matthew 9:34", "Matthew 12:22–42", "Luke 7:30", "Luke 7:36–50"],
+    refs: ["Matthew 3:7–10", "John 1:24–25", "John 3:1–2", "John 4:1–3", "Matthew 22:15–22", "Matthew 22:34–46", "Matthew 23:1–36", "John 11:47–57", "John 12:42", "Matthew 27:62–66", "Mark 2:16", "Mark 2:18", "Mark 2:23–28", "Mark 3:1–6", "Luke 5:17", "Matthew 9:34", "Matthew 12:22–42", "Luke 7:30", "Luke 7:36–50", "Mark 7:1–23", "Matthew 15:1–20", "Matthew 16:1–12", "Mark 8:11–15"],
     debated: "Scholars debate how far the Gospels’ harsh portrait reflects Jesus’ own conflicts and how far it reflects later tension between church and synagogue after AD 70."
   },
   {
@@ -524,6 +545,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Forerunner story", p: [
         "Their only appearance in this story is in Matthew 3:7, where many Pharisees and Sadducees come to [[john-baptist|John]]’s place of baptism and he calls them a “brood of vipers.” Matthew often pairs the two rival parties, as if to say that the whole religious leadership, whatever its differences, stood under the same warning. Whether they came to be baptized or only to inspect, the text leaves open."
       ] },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "Matthew alone pairs the Sadducees with the [[pharisees|Pharisees]] in Galilee, asking Jesus for a sign from heaven and then in His warning, “Beware of the leaven of the Pharisees and Sadducees.” The two parties disagreed about almost everything – the resurrection, angels, the oral tradition – and Matthew may group them as the leaders of Israel united against Jesus. When the disciples took the warning to be about bread, Jesus explained that He meant their teaching.",
+        ],
+      },
       { h: "How they worked with others", p: [
         "Though they disputed the [[pharisees]] on doctrine, both parties sat on the [[sanhedrin]], and the Sadducee-leaning priestly leadership made the key decisions against Jesus. His action in the temple struck at their own sphere. After the resurrection it was the Sadducees, with the temple leadership, who were most disturbed that the apostles proclaimed resurrection through Jesus (Acts 4:1–2)."
       ] }
@@ -542,7 +569,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "moses", label: "Jesus answered them from Moses’ books" },
       { id: "john-baptist", label: "Called them a “brood of vipers” (Matthew 3:7)" }
     ],
-    refs: ["Matthew 3:7", "Matthew 22:23–33", "Mark 12:18–27", "Luke 20:27–40", "Acts 4:1–2", "Acts 5:17", "Acts 23:6–8"],
+    refs: ["Matthew 3:7", "Matthew 22:23–33", "Mark 12:18–27", "Luke 20:27–40", "Acts 4:1–2", "Acts 5:17", "Acts 23:6–8", "Matthew 16:1–12"],
     debated: "Early Christian writers said the Sadducees accepted only the five books of Moses, but many scholars think they simply rejected the Pharisees’ unwritten traditions while still honoring the other Scriptures."
   },
   {
@@ -683,6 +710,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "Who he was", p: [
         "Judas is always listed last among [[the-twelve]], with the note that he betrayed Jesus. John calls him the son of Simon Iscariot and says he kept the money bag and helped himself from it. When [[mary-bethany|Mary]] anointed Jesus at [[bethany]] with costly [[nard]], it was Judas who protested that it could have been sold for the poor. “Iscariot” is often explained as “man of Kerioth,” a town in Judea."
       ] },
+      {
+        h: "In “Who Do You Say I Am?”",
+        p: [
+          "John’s Gospel first names Judas at a moment of crisis. After the teaching on the bread of life, many disciples turned back, and [[peter]] declared for [[the-twelve|the Twelve]], “We believe and know that You are the Holy One of God.” Jesus answered, “Have I not chosen you, the Twelve? Yet one of you is a devil!” John explains: He meant “Judas, the son of Simon Iscariot,” who “was later to betray Jesus.” So even in the hour of the Twelve’s loyalty, John notes that Jesus “had known from the beginning… who would betray Him.”",
+        ],
+      },
       { h: "In the Passion story", p: [
         "Soon after the anointing, Judas went to the [[chief-priests]] and asked what they would give him; they set out [[thirty-silver|thirty pieces of silver]]. Luke and John say Satan entered him. At the Last Supper Jesus announced that one of them would betray him; in John he handed Judas a morsel, and Judas “went out into the night.”",
         "Judas knew Jesus’ habit of praying in [[gethsemane]] and led an armed crowd there, with [[roman-soldiers]] in John’s account. His signal was a kiss. When he saw Jesus condemned, he returned the silver, saying, “I have sinned by betraying innocent blood,” threw it into the temple, and hanged himself. The priests used the money to buy the [[field-of-blood]]."
@@ -715,7 +748,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "thaddaeus", label: "The other Judas among the Twelve, “not Iscariot”" },
       { id: "jesus-brothers", label: "Another Judas: one of Jesus’ brothers" }
     ],
-    refs: ["Matthew 26:14–16", "Matthew 26:20–25", "Matthew 26:47–50", "Matthew 27:3–10", "John 12:4–6", "John 13:21–30", "Luke 22:3–6", "Acts 1:16–20", "Mark 3:19", "Luke 6:16"],
+    refs: ["Matthew 26:14–16", "Matthew 26:20–25", "Matthew 26:47–50", "Matthew 27:3–10", "John 12:4–6", "John 13:21–30", "Luke 22:3–6", "Acts 1:16–20", "Mark 3:19", "Luke 6:16", "John 6:64", "John 6:70–71"],
     debated: "The meaning of “Iscariot” is uncertain: “man of Kerioth” is the most common view, but others connect it with the sicarii (“dagger-men”) or an Aramaic word for “false one.”"
   },
   {

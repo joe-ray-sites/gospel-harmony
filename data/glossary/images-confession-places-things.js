@@ -1,0 +1,86 @@
+/*
+ * Images for the "“Who Do You Say I Am?”" places, customs and objects (data/glossary/confession-places-things.js).
+ * All from Wikimedia Commons; file pages and licenses checked through the Commons API.
+ */
+window.GLOSSARY_IMAGES = Object.assign(window.GLOSSARY_IMAGES || {}, {
+  "caesarea-philippi": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Banias_Spring_Cliff_Pan%27s_Cave.JPG/960px-Banias_Spring_Cliff_Pan%27s_Cave.JPG",
+    page: "https://commons.wikimedia.org/wiki/File:Banias_Spring_Cliff_Pan%27s_Cave.JPG",
+    alt: "A tall reddish limestone cliff with a dark cave opening, above a pool and stream among trees",
+    caption: "The cliff and cave of Pan at Banias, ancient Caesarea Philippi, above the spring that feeds the Jordan.",
+    credit: "gugganij",
+    license: "CC BY-SA 3.0",
+  },
+  "mount-hermon": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Snow_in_mount_hermon%2C_Golan_Heights.jpg/960px-Snow_in_mount_hermon%2C_Golan_Heights.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Snow_in_mount_hermon,_Golan_Heights.jpg",
+    alt: "A lone bare tree in a snow-covered, rocky field on the mountain’s slopes, under a blue sky",
+    caption: "Snow on the slopes of Mount Hermon in the Golan Heights.",
+    credit: "Someone35",
+    license: "CC BY-SA 3.0",
+  },
+  "mount-tabor": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/The_Jezreel_Valley_and_Mount_Tabor_%2820532682689%29.jpg/960px-The_Jezreel_Valley_and_Mount_Tabor_%2820532682689%29.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:The_Jezreel_Valley_and_Mount_Tabor_(20532682689).jpg",
+    alt: "A broad green and brown valley of fields, with a rounded, isolated mountain rising on the horizon",
+    caption: "Mount Tabor rising above the Jezreel Valley, seen from Tel Megiddo.",
+    credit: "Ian Scott",
+    license: "CC BY-SA 2.0",
+  },
+  "transfiguration": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Transfiguration_by_fra_Angelico_%28San_Marco_Cell_6%29.jpg/960px-Transfiguration_by_fra_Angelico_%28San_Marco_Cell_6%29.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Transfiguration_by_fra_Angelico_(San_Marco_Cell_6).jpg",
+    alt: "Fresco of Christ in white with arms outstretched inside a radiant oval on a rock, the heads of Moses and Elijah beside him, three disciples cowering below, and Mary and Saint Dominic at the sides",
+    caption: "Fra Angelico, The Transfiguration (c. 1440), a fresco in a friar’s cell at the convent of San Marco, Florence.",
+    credit: "Fra Angelico",
+    license: "Public domain",
+  },
+  "loaves-and-fishes": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Tabgha_Church_Mosaic_Israel.jpg/960px-Tabgha_Church_Mosaic_Israel.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Tabgha_Church_Mosaic_Israel.jpg",
+    alt: "Floor mosaic of a woven basket holding round loaves, flanked by two fish",
+    caption: "The Byzantine mosaic of the loaves and fish before the altar of the Church of the Multiplication at Tabgha.",
+    credit: "Grauesel",
+    license: "CC BY-SA 3.0",
+  },
+  "temple-tax": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Tyrian_Half-Shekel_Heb.JPG/960px-Tyrian_Half-Shekel_Heb.JPG",
+    page: "https://commons.wikimedia.org/wiki/File:Tyrian_Half-Shekel_Heb.JPG",
+    alt: "Two small silver coins in a museum display, one showing the head of the god Melqart and the other an eagle, above a Hebrew label",
+    caption: "A Tyrian half-shekel from the Isfiya (Huseifa) hoard found on Mount Carmel, the kind of coin used for the temple tax.",
+    credit: "Hanay",
+    license: "CC BY-SA 3.0",
+  },
+  "tradition-of-elders": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Stone_Vessels_for_Maintaining_Ritual_Purity%2C_1st_Century_AD_%2843219616251%29.jpg/960px-Stone_Vessels_for_Maintaining_Ritual_Purity%2C_1st_Century_AD_%2843219616251%29.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Stone_Vessels_for_Maintaining_Ritual_Purity,_1st_Century_AD_(43219616251).jpg",
+    alt: "Pale limestone mugs, jars and bowls of various sizes in a museum display case",
+    caption: "First-century stone vessels, used because stone was held not to contract ritual impurity (Israel Museum, Jerusalem).",
+    credit: "Gary Todd",
+    license: "CC0",
+  },
+  "millstone": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Lower_mill-stone_at_Capernaum_%285830976474%29.jpg/960px-Lower_mill-stone_at_Capernaum_%285830976474%29.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Lower_mill-stone_at_Capernaum_(5830976474).jpg",
+    alt: "A cone-shaped block of dark, porous basalt standing on gravel, ringed by smaller stones",
+    caption: "The lower stone of a Roman-period grain mill, carved from basalt, among the ruins of Capernaum.",
+    credit: "Ian Scott",
+    license: "CC BY-SA 2.0",
+  },
+  "tabernacles": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Feast_of_Tabernacle._Avram%27s_booth._Yehia_holding_the_symbolic_palm_branch%2C_myrtle_%26_citron_sprigs_or_citron_fruit%2C_etc.%2C_3-4_profile_LOC_matpc.19883.jpg/960px-Feast_of_Tabernacle._Avram%27s_booth._Yehia_holding_the_symbolic_palm_branch%2C_myrtle_%26_citron_sprigs_or_citron_fruit%2C_etc.%2C_3-4_profile_LOC_matpc.19883.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Feast_of_Tabernacle._Avram%27s_booth._Yehia_holding_the_symbolic_palm_branch,_myrtle_%26_citron_sprigs_or_citron_fruit,_etc.,_3-4_profile_LOC_matpc.19883.jpg",
+    alt: "Black-and-white photograph of a man in a booth holding a palm branch with myrtle and a citron",
+    caption: "A man in his festival booth in Jerusalem holding the palm branch, myrtle and citron of the Feast of Tabernacles; Matson Photo Service, early twentieth century.",
+    credit: "Matson Photo Service (Library of Congress)",
+    license: "Public domain",
+  },
+  "keys-of-kingdom": {
+    src: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_1481-82%29.jpg/960px-Perugino_-_Entrega_de_las_llaves_a_San_Pedro_%28Capilla_Sixtina%2C_1481-82%29.jpg",
+    page: "https://commons.wikimedia.org/wiki/File:Perugino_-_Entrega_de_las_llaves_a_San_Pedro_(Capilla_Sixtina,_1481-82).jpg",
+    alt: "Renaissance fresco of Christ handing large keys to a kneeling Peter in a wide piazza, with a domed temple and triumphal arches behind",
+    caption: "Pietro Perugino, The Delivery of the Keys (1481–1482), Sistine Chapel, Vatican.",
+    credit: "Pietro Perugino",
+    license: "Public domain",
+  },
+});
