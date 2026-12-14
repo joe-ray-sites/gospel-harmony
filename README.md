@@ -1,6 +1,6 @@
 # Gospel Harmony
 
-A harmony of Matthew, Mark, Luke, and John. It starts with the Passion Week, from the anointing at Bethany through the Ascension.
+A harmony of Matthew, Mark, Luke, and John, one story at a time. So far: **The Birth of Jesus** (Matthew 1–2, Luke 1–2, John's prologue, to the boy in the temple at twelve) and **The Passion Week** (the anointing at Bethany through the Ascension).
 
 ## Open it
 
@@ -16,12 +16,15 @@ Then visit http://localhost:8417.
 
 ## The views
 
-- **The Story** (landing page). The four accounts are woven into one continuous narrative. When the Gospels describe the same event, it is told once, and the distinctive details come from each account. A colored rule and a label show which Gospel each passage comes from. "Compare the accounts" under any event opens every version side by side, right there in the story.
-- **Side by Side.** Shows one event at a time in four aligned columns: Matthew, Mark, Luke, John. Each column scrolls on its own, so long and short accounts never drift out of alignment. A Gospel that doesn't record the event collapses to a narrow strip. "Highlight unique wording" marks the words found in only one account.
+- **The library** (landing page, `#/`). One card per story, in the order of Jesus' life, each with a small map of how the four accounts fit together. Parts of the life not yet added appear as "coming later". Select a card to open that story.
+- **The Story** (`#/birth`, `#/passion/<event>`). The four accounts are woven into one continuous narrative. When the Gospels describe the same event, it is told once, and the distinctive details come from each account. A colored rule and a label show which Gospel each passage comes from. "Compare the accounts" under any event opens every version side by side, right there in the story.
+- **Side by Side** (`#/<story>/compare/<event>`). Shows one event at a time in four aligned columns: Matthew, Mark, Luke, John. Each column scrolls on its own, so long and short accounts never drift out of alignment. A Gospel that doesn't record the event collapses to a narrow strip. "Highlight unique wording" marks the words found in only one account.
 
-- **People & Places** (the Guide). The map of Jesus' route through Jerusalem on Thursday night and Friday, a diagram of who held power (Rome, Herod's house, the temple and council), maps of the city and the land, and an index of every deep dive.
+- **People & Places** (the Guide, `#/<story>/guide`). Per story. For the Passion Week: Jesus' route through Jerusalem on Thursday night and Friday, who held power (Rome, Herod's house, the temple and council), and maps of the city and the land. For the birth: the journeys from Nazareth to Bethlehem, Egypt and back, and who held power under Herod the Great. Each ends with an index of the deep dives in that story (and the rest, folded away).
 
-**Deep dives.** In the text, people, places, and things are underlined with a dotted line (the first mention in each event). Select one to open a panel: the background, a map where relevant, a photograph or public-domain painting, connections to other people, facts, debated questions, key passages, and every event in the week where it appears. On desktop the panel opens at the side, and hovering shows a short preview; on phones it's a bottom sheet you can swipe down. The underlines can be turned off under **Aa**.
+Older links (`#/story/<event>`, `#/compare/<event>`, `#/guide`) still work; the story is found from the event.
+
+**Deep dives.** In the text, people, places, and things are underlined with a dotted line (the first mention in each event). Select one to open a panel: the background, a map where relevant, a photograph or public-domain painting, connections to other people, facts, debated questions, key passages, and every event where it appears, grouped by story. On desktop the panel opens at the side, and hovering shows a short preview; on phones it's a bottom sheet you can swipe down. The underlines can be turned off under **Aa**.
 
 On phones, the columns become a swipeable carousel with tabs. **Split** stacks any two accounts on the screen, and each one scrolls on its own.
 
@@ -29,23 +32,25 @@ On phones, the columns become a swipeable carousel with tabs. **Split** stacks a
 
 | Path | What it is |
 |---|---|
-| `data/harmony.js` | **The harmony itself.** It lists every event and where it appears in each Gospel. It also holds the "weave" order for the story view and the notes on differences. Edit this to change the alignment. |
+| `data/stories/*.js` | **The harmony itself**, one file per story (`birth.js`, `passion.js`). Each adds to `window.STORIES`: the title and card text, its parts ("days"), every event and where it appears in each Gospel, the "weave" order for the story view, the notes on differences, and the verse range it covers. The format is documented at the top of `passion.js`. |
 | `data/text.js` | Berean Standard Bible text (public domain), generated by the fetch script below. |
-| `data/glossary/*.js` | **The deep dives**: `authorities.js`, `followers.js`, `places.js`, `things.js`. Each entry has a name, summary, sections, facts, connections, key passages, and the `aliases` that get underlined in the text (optionally scoped to a gospel/chapter/verse, e.g. `{ t: "Mary", in: ["jn 20"] }`). Cross-link inside text with `[[id]]` or `[[id\|label]]`. |
-| `data/glossary/images.js` | One freely licensed image per entry (Wikimedia Commons), with credit and license. |
+| `data/glossary/*.js` | **The deep dives**: `authorities.js`, `followers.js`, `places.js`, `things.js`, plus `birth-people.js` and `birth-places-things.js` for the birth story. Each entry has a name, summary, sections, facts, connections, key passages, and the `aliases` that get underlined in the text (optionally scoped to a gospel/chapter/verse, e.g. `{ t: "Mary", in: ["jn 20"] }`). Cross-link inside text with `[[id]]` or `[[id\|label]]`. |
+| `data/glossary/images*.js` | One freely licensed image per entry (Wikimedia Commons), with credit and license. |
 | `js/atlas.js` | The maps, drawn from real coordinates: walls, valleys, sites (debated ones marked), and the routes. `focus` says which map, places, and route legs each deep dive shows. |
 | `js/deepdive.js` | Linking, the deep-dive panel, previews, and the Guide view. |
 | `js/app.js` | The app. |
 | `css/styles.css` | Styles: light and dark themes, plus responsive layouts. |
 | `tools/fetch-text.mjs` | Re-downloads the scripture text: `node tools/fetch-text.mjs` |
-| `tools/check-harmony.mjs` | Validates the harmony: `node tools/check-harmony.mjs` (add `--seams` to print where woven passages join). It checks that every verse in range belongs to exactly one event, that the weaves only use their own event's verses, and that every trim point matches the text. |
+| `tools/check-harmony.mjs` | Validates every story: `node tools/check-harmony.mjs` (add `--seams` to print where woven passages join). It checks that every verse in each story's range belongs to exactly one event, that event ids are unique across stories, that the weaves only use their own event's verses, and that every trim point matches the text. |
 
 | `tools/check-glossary.mjs` | Validates the deep dives: `node tools/check-glossary.mjs` (add `--terms` to see how often each entry is linked and by which words). It checks ids and cross-links, aliases that never match, and any word claimed by two entries in the same verse. |
 
 After editing any file, bump the `?v=` number on the `<script>` and stylesheet tags in `index.html` so browsers pick up the change.
 
-## Adding more of the Gospels later
+## Adding another story
 
-1. Widen `RANGES` in `tools/fetch-text.mjs` and re-run it.
-2. Add days/sections and events to `data/harmony.js`.
-3. Widen `RANGE` in `tools/check-harmony.mjs` and run it until it reports 0 problems.
+1. Add its chapters to `RANGES` in `tools/fetch-text.mjs` and re-run it.
+2. Copy `data/stories/birth.js` to a new file: give it an `id`, an `order` (its place in Jesus' life), card text, parts, events, and its `range`. Event ids must be unique across all stories.
+3. Add a `<script>` tag for it in `index.html` (before `js/app.js`), and remove its placeholder from `LATER` in `js/app.js`.
+4. Run `node tools/check-harmony.mjs` until it reports 0 problems, then `node tools/check-glossary.mjs` to see which deep dives the new text links to.
+5. Optionally give it a Guide: a `POWERS` entry and a `guide…()` function in `js/deepdive.js`, and journeys in `js/atlas.js`.

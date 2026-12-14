@@ -5,7 +5,9 @@
   "use strict";
 
   window.makeDeepDive = function (api) {
-    const { esc, P, byId, GN, versesOf, goScene } = api;
+    const { esc, P, byId, GN, versesOf, goScene, stories } = api;
+    const storyOf = (pid) => (byId.get(pid) || {}).story;
+    const storyTitle = (sid) => ((stories || []).find((st) => st.id === sid) || {}).title || "";
     const $ = (s, r = document) => r.querySelector(s);
     const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
     const IMG = window.GLOSSARY_IMAGES || {};
@@ -190,17 +192,19 @@
     function mapHTML(id, px) {
       const fo = A && A.focus[id];
       if (!fo) return "";
-      const svg = A.svg(fo.map, { points: fo.points, journeys: fo.journeys, steps: fo.steps, highlight: [pointFor(id)].concat(fo.highlight || []), px: px || panelWidth(), label: `Map: ${nameOf(id)}` });
+      const svg = A.svg(fo.map, { points: fo.points, journeys: fo.journeys, steps: fo.steps, highlight: [pointFor(id, fo.map)].concat(fo.highlight || []), px: px || panelWidth(), label: `Map: ${nameOf(id)}` });
       const steps = (fo.steps || []).map(([j, i]) => ({ j, i, s: A.journeys[j].steps[i] }));
       const legend = steps.length
         ? `<ol class="map-steps">${steps.map(({ j, i, s }) => `<li><span class="n">${i + 1}</span><span class="t">${s.time ? `<b>${esc(s.time)}</b> ` : ""}${esc(s.label)}</span>${byId.has(s.scene) ? `<button class="go" data-goto-scene="${s.scene}">Read</button>` : ""}</li>`).join("")}</ol>`
         : "";
-      const alt = (fo.journeys || []).includes("dolorosa") ? `<p class="map-note"><i class="dash"></i> Dashed: the traditional Via Dolorosa, from the Antonia Fortress. Hollow dot: a site favored by tradition rather than by most historians.</p>` : "";
+      const alt = (fo.journeys || []).includes("dolorosa") ? `<p class="map-note"><i class="dash"></i> Dashed: the traditional Via Dolorosa, from the Antonia Fortress. Hollow dot: a site favored by tradition rather than by most historians.</p>`
+        : (fo.journeys || []).includes("magi") ? `<p class="map-note"><i class="dash"></i> Dashed: the magi’s journey. Matthew says only that they came “from the east.”</p>` : "";
       return `<div class="dive-map">${svg}${legend}${alt}</div>`;
     }
-    function pointFor(id) {
-      if (A.points[id]) return id;
-      const k = Object.keys(A.points).find((p) => A.points[p].term === id);
+    function pointFor(id, map) {
+      const on = (k) => !map || A.points[k].map === map;
+      if (A.points[id] && on(id)) return id;
+      const k = Object.keys(A.points).find((p) => A.points[p].term === id && on(p));
       return k || null;
     }
     function connectionsHTML(e) {
@@ -227,7 +231,15 @@
         return home ? `<button class="ref" data-goto-scene="${home}">${esc(r)}</button>` : `<span class="ref">${esc(r)}</span>`;
       }).join("")}</div></section>` : "";
       const ap = appearsIn(e.id);
-      const appearsH = ap.length ? `<section class="dive-sec"><h3>In this week’s story <small>${ap.length} event${ap.length > 1 ? "s" : ""}</small></h3><div class="refs">${ap.map((pid) => `<button class="ref ev" data-goto-scene="${pid}">${esc(byId.get(pid).title)}</button>`).join("")}</div></section>` : "";
+      // Grouped by story, the one being read first
+      const cur = api.current && api.current();
+      const groups = (stories || []).map((st) => ({ st, ids: ap.filter((pid) => storyOf(pid) === st.id) })).filter((g) => g.ids.length)
+        .sort((a, b) => (b.st.id === cur) - (a.st.id === cur));
+      const evs = (ids) => `<div class="refs">${ids.map((pid) => `<button class="ref ev" data-goto-scene="${pid}">${esc(byId.get(pid).title)}</button>`).join("")}</div>`;
+      const appearsH = !ap.length ? ""
+        : groups.length === 1
+          ? `<section class="dive-sec"><h3>In ${esc(groups[0].st.title)} <small>${ap.length} event${ap.length > 1 ? "s" : ""}</small></h3>${evs(ap)}</section>`
+          : `<section class="dive-sec"><h3>In the stories <small>${ap.length} events</small></h3>${groups.map((g) => `<h4 class="ap-story">${esc(g.st.title)} <small>${g.ids.length}</small></h4>${evs(g.ids)}`).join("")}</section>`;
       const head = `<header class="dive-head t-${e.type}">
           <div class="dive-kind">${esc(t.label)}</div>
           <h2 id="dive-title">${esc(e.name)}</h2>
@@ -237,7 +249,8 @@
       const fig = figureHTML(e.id);
       const map = mapHTML(e.id);
       const mapBlock = map ? `<section class="dive-sec"><h3>${e.type === "place" ? "On the map" : "Where it happened"}</h3>${map}</section>` : "";
-      const powerLink = POWER_IDS.has(e.id) ? `<button class="power-link" data-guide="power">See how ${esc(e.name)} fits among those who held power <span aria-hidden="true">→</span></button>` : "";
+      const ps = powerStoryFor(e.id);
+      const powerLink = ps ? `<button class="power-link" data-guide="${ps}/power">See how ${esc(e.name)} fits among those who held power${ps !== (api.current && api.current()) ? ` in ${esc(storyTitle(ps))}` : ""} <span aria-hidden="true">→</span></button>` : "";
       if (e.type === "place") return head + mapBlock + fig + debated + sections + connectionsHTML(e) + facts + refs + appearsH;
       if (e.type === "thing") return head + fig + debated + sections + facts + mapBlock + refs + appearsH;
       return head + fig + connectionsHTML(e) + powerLink + debated + sections + mapBlock + facts + refs + appearsH;
@@ -274,7 +287,7 @@
     window.addEventListener("scroll", hidePeek, { passive: true });
 
     /* ───────────── Who held power (diagram) ───────────── */
-    const POWER = [
+    const POWER_PASSION = [
       { key: "rome", title: "Rome", sub: "The occupying power", nodes: [
         { id: "caesar", note: "Emperor Tiberius, AD 14–37" },
         { arrow: "appointed" },
@@ -297,29 +310,69 @@
         { id: "sadducees", also: ["pharisees", "joseph-arimathea", "nicodemus"] },
       ] },
     ];
-    const LINKS = [
+    const LINKS_PASSION = [
       { a: "caiaphas", b: "pilate", text: "Worked side by side for ten years; Caiaphas needed Rome to carry out an execution (John 18:31), and Pilate needed the priests to keep the peace." },
       { a: "pilate", b: "herod-antipas", text: "Rivals — until Pilate sent Jesus to Herod. “That day Herod and Pilate became friends” (Luke 23:12)." },
       { a: "annas", b: "caiaphas", text: "Annas, five of his sons and his son-in-law Caiaphas all held the high priesthood; Jesus was taken to Annas first (John 18:13)." },
       { a: "judas", b: "chief-priests", text: "Judas went to the chief priests and agreed to hand Jesus over for thirty pieces of silver." },
       { a: "joseph-arimathea", b: "sanhedrin", text: "A council member who “had not consented to their decision” (Luke 23:51) — he buried Jesus, with Nicodemus." },
     ];
-    const POWER_IDS = new Set();
-    POWER.forEach((c) => c.nodes.forEach((n) => { if (n.id) POWER_IDS.add(n.id); (n.also || []).forEach((x) => POWER_IDS.add(x)); }));
-    LINKS.forEach((l) => { POWER_IDS.add(l.a); POWER_IDS.add(l.b); });
+    const POWER_BIRTH = [
+      { key: "rome", title: "Rome", sub: "The empire", nodes: [
+        { id: "augustus", note: "First emperor, 27 BC–AD 14", key: true },
+        { arrow: "appointed" },
+        { id: "quirinius", note: "Governor of Syria; ran the census of AD 6" },
+      ] },
+      { key: "herod", title: "Herod’s house", sub: "Client kings under Rome", nodes: [
+        { id: "herod-great", note: "King of Judea, 37–4 BC", key: true },
+        { arrow: "succeeded by his sons" },
+        { id: "archelaus", note: "Ethnarch of Judea, 4 BC–AD 6", also: ["herod-antipas"] },
+      ] },
+      { key: "temple", title: "Temple & Law", sub: "Priests and teachers", nodes: [
+        { id: "chief-priests", note: "Consulted by Herod about the Messiah", also: ["scribes"], key: true },
+        { arrow: "served alongside" },
+        { id: "zechariah", note: "A village priest of the division of Abijah", also: ["simeon", "anna"] },
+      ] },
+    ];
+    const LINKS_BIRTH = [
+      { a: "augustus", b: "herod-great", text: "Augustus confirmed Herod as king of Judea, and after Herod’s death divided his kingdom among three of his sons." },
+      { a: "augustus", b: "quirinius", text: "Luke dates the census by a decree of Augustus, taken “while Quirinius was governor of Syria” (Luke 2:1–2)." },
+      { a: "herod-great", b: "chief-priests", text: "Herod asked the chief priests and scribes where the Messiah would be born; they answered from Micah: Bethlehem (Matthew 2:4–6)." },
+      { a: "herod-great", b: "magi", text: "Herod met the magi secretly and sent them to Bethlehem to find the child. When they did not return, he ordered the killing of its boys (Matthew 2:7–16)." },
+      { a: "archelaus", b: "joseph", text: "Hearing that Archelaus ruled Judea, Joseph was afraid to go there and settled in Nazareth in Galilee instead (Matthew 2:22–23)." },
+    ];
+    const POWERS = {
+      passion: { cols: POWER_PASSION, links: LINKS_PASSION },
+      birth: { cols: POWER_BIRTH, links: LINKS_BIRTH },
+    };
+    const powerIds = (pw) => {
+      const ids = new Set();
+      pw.cols.forEach((c) => c.nodes.forEach((n) => { if (n.id) ids.add(n.id); (n.also || []).forEach((x) => ids.add(x)); }));
+      pw.links.forEach((l) => { ids.add(l.a); ids.add(l.b); });
+      return ids;
+    };
+    Object.values(POWERS).forEach((pw) => { pw.ids = powerIds(pw); });
+    // The story whose power diagram shows this entry (the one being read, if it does)
+    function powerStoryFor(id) {
+      const cur = api.current && api.current();
+      if (cur && POWERS[cur] && POWERS[cur].ids.has(id)) return cur;
+      return Object.keys(POWERS).find((k) => POWERS[k].ids.has(id) && E.has(id)) || null;
+    }
 
     function nodeBtn(id, cls) {
       const e = E.get(id);
       return e ? `<button class="${cls || "pnode"}" data-term="${id}">${esc(e.name)}</button>` : `<span class="${cls || "pnode"}">${esc(id)}</span>`;
     }
-    function powerHTML() {
-      const cols = POWER.map((c) => `<div class="pcol pc-${c.key}">
+    function powerHTML(sid) {
+      const pw = POWERS[sid];
+      if (!pw) return "";
+      const cols = pw.cols.map((c) => `<div class="pcol pc-${c.key}">
           <div class="pcol-head"><b>${esc(c.title)}</b><small>${esc(c.sub)}</small></div>
           ${c.nodes.map((n) => n.arrow
             ? `<div class="parrow"><span>${esc(n.arrow)}</span></div>`
             : `<div class="pcard${n.key ? " key" : ""}">${nodeBtn(n.id)}${n.note ? `<small>${esc(n.note)}</small>` : ""}${(n.also || []).length ? `<div class="also">${n.also.map((x) => nodeBtn(x, "pchip")).join("")}</div>` : ""}</div>`).join("")}
         </div>`).join("");
-      const links = LINKS.map((l) => `<li><span class="pair">${nodeBtn(l.a, "pchip")}<i aria-hidden="true">⇄</i>${nodeBtn(l.b, "pchip")}</span><span>${esc(l.text)}</span></li>`).join("");
+      const links = pw.links.map((l) => `<li><span class="pair">${nodeBtn(l.a, "pchip")}<i aria-hidden="true">⇄</i>${nodeBtn(l.b, "pchip")}</span><span>${esc(l.text)}</span></li>`).join("");
       return `<div class="power">${cols}</div><ul class="plinks">${links}</ul>`;
     }
 
@@ -336,22 +389,27 @@
         </div></li>`;
       }).join("")}</ol>`;
     }
-    function indexHTML() {
-      const groups = ["person", "group", "place", "thing"].map((type) => {
-        const list = Array.from(E.values()).filter((e) => e.type === type).sort((a, b) => (b.major ? 1 : 0) - (a.major ? 1 : 0) || a.name.localeCompare(b.name));
-        if (!list.length) return "";
-        return `<div class="gx-group" data-type="${type}"><h3>${TYPE[type].plural} <small>${list.length}</small></h3><div class="gx-grid">${list.map((e) => `
+    function indexHTML(sid) {
+      // Entries that appear in this story; the rest are listed under "From other stories"
+      const inStory = (e) => appearsIn(e.id).some((pid) => storyOf(pid) === sid);
+      const card = (e) => `
           <button class="gx-card t-${e.type}${e.major ? " major" : ""}" data-term="${e.id}" data-search="${esc((e.name + " " + (e.role || "") + " " + (e.aliases || []).map((a) => (typeof a === "string" ? a : a.t)).join(" ")).toLowerCase())}">
             ${IMG[e.id] && e.major ? `<span class="thumb" style="background-image:url('${esc(IMG[e.id].src)}')"></span>` : ""}
             <b>${esc(e.name)}</b>${e.role ? `<small>${esc(e.role)}</small>` : ""}
-          </button>`).join("")}</div></div>`;
+          </button>`;
+      const others = Array.from(E.values()).filter((e) => !inStory(e)).sort((a, b) => a.name.localeCompare(b.name));
+      const otherH = others.length ? `<details class="gx-others"><summary>${others.length} more from other stories</summary><div class="gx-grid">${others.map(card).join("")}</div></details>` : "";
+      const groups = ["person", "group", "place", "thing"].map((type) => {
+        const list = Array.from(E.values()).filter((e) => e.type === type && inStory(e)).sort((a, b) => (b.major ? 1 : 0) - (a.major ? 1 : 0) || a.name.localeCompare(b.name));
+        if (!list.length) return "";
+        return `<div class="gx-group" data-type="${type}"><h3>${TYPE[type].plural} <small>${list.length}</small></h3><div class="gx-grid">${list.map(card).join("")}</div></div>`;
       }).join("");
       return `<div class="gx-tools">
           <div class="gx-filter" role="tablist">${["all", "person", "group", "place", "thing"].map((k, i) => `<button class="${i ? "" : "on"}" data-gx="${k}">${k === "all" ? "All" : TYPE[k].plural}</button>`).join("")}</div>
           <input type="search" class="gx-search" placeholder="Search names, places, customs…" aria-label="Search the guide">
-        </div>${groups}`;
+        </div>${groups}${otherH}`;
     }
-    function guideHTML() {
+    function guidePassion() {
       const fit = (n) => Math.min(n, window.innerWidth - 34);
       const cityAll = ["upper-room", "gethsemane", "golgotha", "tomb", "antonia", "hasmonean", "high-priest-house", "praetorium", "temple"];
       return `<div class="guide">
@@ -361,7 +419,7 @@
           <p class="lede">Who were these people, what were these places, and why did these details matter in AD 30?
           Throughout the story, <span class="term demo">underlined words</span> open a deep dive. Here is all of it in one place.</p>
           <nav class="g-jump">
-            <a href="#g-night">The longest night</a><a href="#g-power">Who held power</a><a href="#g-city">Jerusalem</a><a href="#g-region">The land</a><a href="#g-index">Index</a>
+            ${jump("passion", [["night", "The longest night"], ["power", "Who held power"], ["city", "Jerusalem"], ["region", "The land"], ["index", "Index"]])}
           </nav>
         </section>
 
@@ -379,7 +437,7 @@
         <section class="g-block" id="g-power">
           <h2>Who held power</h2>
           <p class="g-intro">Judea in AD 30 had layers of authority: a Roman governor with the power of life and death; a Jewish high priest and council who ran the temple and daily life; and Herod Antipas, a Jewish client-king ruling Galilee for Rome. Jesus passed through the hands of all three in a single morning.</p>
-          ${powerHTML()}
+          ${powerHTML("passion")}
         </section>
 
         <section class="g-block" id="g-city">
@@ -400,9 +458,48 @@
 
         <section class="g-block" id="g-index">
           <h2>Index</h2>
-          ${indexHTML()}
+          ${indexHTML("passion")}
         </section>
       </div>`;
+    }
+    function guideBirth() {
+      const fit = (n) => Math.min(n, window.innerWidth - 34);
+      return `<div class="guide">
+        <section class="g-hero">
+          <div class="eyebrow">Deep dives</div>
+          <h1>People, Places &amp; Things</h1>
+          <p class="lede">Who were Zechariah and Elizabeth, the magi and King Herod? Where were Bethlehem and Nazareth, and what did a census or a manger mean in the last years BC?
+          Throughout the story, <span class="term demo">underlined words</span> open a deep dive. Here is all of it in one place.</p>
+          <nav class="g-jump">${jump("birth", [["journeys", "The journeys"], ["power", "Who held power"], ["index", "Index"]])}</nav>
+        </section>
+
+        <section class="g-block" id="g-journeys">
+          <h2>The journeys</h2>
+          <p class="g-intro">The story covers more ground than it seems: from Galilee to the Judean hills and Bethlehem, down to Egypt and back, and up to Jerusalem for the feasts.
+          The roads are approximate; the Gospels name the towns but not the routes. Select a place to read more.</p>
+          <div class="g-route region">
+            <div class="g-map">${A.svg("levant", { journeys: ["birth", "magi"], points: ["nazareth-l", "bethlehem", "jerusalem-l", "egypt", "east"], px: fit(560), pad: 1.12, label: "Map of the journeys in the birth and childhood of Jesus" })}
+              <p class="map-note"><i class="dash"></i> Dashed: the magi’s journey. Matthew says only that they came “from the east.”</p></div>
+            ${stepsListHTML("birth")}
+          </div>
+        </section>
+
+        <section class="g-block" id="g-power">
+          <h2>Who held power</h2>
+          <p class="g-intro">Jesus was born in the last years of Herod the Great, a client king who held his throne by Rome’s favor. Above him stood the emperor Augustus; beside him, the priests who ran the temple.
+          By the time the family came back from Egypt, Herod was dead and his kingdom divided among his sons.</p>
+          ${powerHTML("birth")}
+        </section>
+
+        <section class="g-block" id="g-index">
+          <h2>Index</h2>
+          ${indexHTML("birth")}
+        </section>
+      </div>`;
+    }
+    const jump = (sid, items) => items.map(([k, t]) => `<a href="#/${sid}/guide/${k}">${t}</a>`).join("");
+    function guideHTML(sid) {
+      return sid === "birth" ? guideBirth() : guidePassion();
     }
     function filterGuide(root) {
       const q = ($(".gx-search", root).value || "").trim().toLowerCase();
@@ -428,7 +525,7 @@
         return goScene(sc.dataset.gotoScene || sc.dataset.scene);
       }
       const pl = ev.target.closest("[data-guide]");
-      if (pl) { close(); return api.goGuide(pl.dataset.guide); }
+      if (pl) { close(); const [sid, sec] = pl.dataset.guide.split("/"); return api.goGuide(sid, sec); }
       const t = ev.target.closest("[data-term]");
       if (t && !t.classList.contains("demo")) {
         ev.preventDefault(); ev.stopPropagation();

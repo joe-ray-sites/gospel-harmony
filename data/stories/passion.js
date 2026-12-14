@@ -1,75 +1,80 @@
 /*
- * Passion Week harmony of the four Gospels.
+ * Story: the Passion Week — a harmony of the four Gospels.
  *
- * Each event ("pericope") lists where it appears in each Gospel:
- *   mt / mk / lk / jn : reference string, e.g. "26:57, 59-68" or "15:18-27; 16:1-4"
- *                       ("," continues the same chapter, ";" starts a new chapter)
- *
- * weave: the order in which passages are read in "The Story" view, so that shared
- *        events are told once without repeating. Each entry is [gospel, ref, opts?].
- *        opts.start / opts.end trim the first / last verse to begin / end at that text.
- *        If omitted, the first listed Gospel's full passage is used.
- *
- * notes: short observations on how the accounts compare.
+ * Each story file adds one entry to window.STORIES. Fields:
+ *   id, title, short, era, sub, blurb (library card), lede (story hero), colophon, start (first event for "side by side")
+ *   absent: { g: "why this Gospel has nothing here" } (optional)
+ *   days: the story's sections (kicker, label, theme, desc; short = label on the map and day bar; sep = gap before it in the day bar)
+ *   pericopes: the events, in reading order. Each lists where it appears in each Gospel:
+ *     mt / mk / lk / jn : reference string, e.g. "26:57, 59-68" or "15:18-27; 16:1-4"
+ *                         ("," continues the same chapter, ";" starts a new chapter)
+ *     weave: the order in which passages are read in "The Story" view, so that shared
+ *            events are told once without repeating. Each entry is [gospel, ref, opts?].
+ *            opts.start / opts.end trim the first / last verse to begin / end at that text.
+ *            If omitted, the first listed Gospel's full passage is used.
+ *     notes: short observations on how the accounts compare.
+ *   range: per Gospel, the verses this story covers ([[ch, v], [ch, v]] spans) — checked by tools/check-harmony.mjs.
  */
-window.HARMONY = {
+window.STORIES = (window.STORIES || []).concat([{
+  id: "passion",
   title: "The Passion Week",
-  translation: "Berean Standard Bible (public domain)",
-
-  gospels: {
-    mt: { name: "Matthew", abbr: "Mt", letter: "M" },
-    mk: { name: "Mark", abbr: "Mk", letter: "Mk" },
-    lk: { name: "Luke", abbr: "Lk", letter: "L" },
-    jn: { name: "John", abbr: "Jn", letter: "J" },
-  },
+  short: "Passion Week",
+  era: "c. AD 30 · Jerusalem",
+  order: 3,
+  sub: "From Bethany to the empty tomb.",
+  blurb: "Jesus' last week in Jerusalem, told by all four Gospels: the entry on a colt, the Last Supper, the trials, the cross, the empty tomb, and the days that followed.",
+  lede: "Matthew, Mark, Luke, and John each tell of Jesus' final week — sometimes the same moments, often moments only one of them remembers. Here their accounts are woven into a single narrative, from the anointing at Bethany to the Ascension. Where the Gospels describe the same event, it is told once, drawing the distinctive details from each; a colored rule shows which Gospel every passage comes from.",
+  colophon: "Section divisions were checked against Kurt Aland's <i>Synopsis of the Four Gospels</i> and A. T. Robertson's <i>Harmony of the Gospels</i>. The order of events follows a traditional harmony; where the Gospels arrange events differently, the notes explain. Some placements — the timing of the anointing, the Greeks seeking Jesus, the exact hour of each trial — are matters on which careful readers differ.",
+  start: "triumphal-entry",
+  range: { mt: [[[21, 1], [28, 20]]], mk: [[[11, 1], [16, 20]]], lk: [[[19, 28], [24, 53]]], jn: [[[11, 55], [21, 25]]] },
 
   days: [
     {
-      id: "sat1", short: "Sat", label: "Saturday", theme: "Anointed at Bethany",
+      id: "sat1", kicker: "Day 1", short: "Sat", label: "Saturday", theme: "Anointed at Bethany",
       desc: "Six days before the Passover, Jesus arrives at Bethany, the home of Lazarus, Martha, and Mary, just two miles from Jerusalem.",
     },
     {
-      id: "sun1", short: "Sun", label: "Sunday", theme: "The King Enters Jerusalem",
+      id: "sun1", kicker: "Day 2", short: "Sun", label: "Sunday", theme: "The King Enters Jerusalem",
       desc: "Jesus rides into the city on a colt as pilgrims crowd in for the feast. The day ends with a quiet look around the temple and a return to Bethany.",
     },
     {
-      id: "mon", short: "Mon", label: "Monday", theme: "Fig Tree and Temple",
+      id: "mon", kicker: "Day 3", short: "Mon", label: "Monday", theme: "Fig Tree and Temple",
       desc: "On the way into the city Jesus curses a fruitless fig tree, then drives the merchants out of the temple courts.",
     },
     {
-      id: "tue", short: "Tue", label: "Tuesday", theme: "Questions, Parables, and the End of the Age",
+      id: "tue", kicker: "Day 4", short: "Tue", label: "Tuesday", theme: "Questions, Parables, and the End of the Age",
       desc: "The longest day of teaching in the Gospels. The religious leaders test Jesus with question after question; that evening on the Mount of Olives He speaks of the temple's fall and His return.",
     },
     {
-      id: "wed", short: "Wed", label: "Wednesday", theme: "The Plot",
+      id: "wed", kicker: "Day 5", short: "Wed", label: "Wednesday", theme: "The Plot",
       desc: "“After two days the Passover is coming.” The Gospels record little of this day beyond the leaders' scheming and Judas' bargain.",
     },
     {
-      id: "thu", short: "Thu", label: "Thursday", theme: "The Last Supper and Gethsemane",
+      id: "thu", kicker: "Day 6", short: "Thu", label: "Thursday", theme: "The Last Supper and Gethsemane",
       desc: "Jesus shares the Passover with the Twelve, washes their feet, gives the bread and the cup, speaks His farewell words, and prays in the garden before His arrest.",
     },
     {
-      id: "fri", short: "Fri", label: "Friday", theme: "Trial, Cross, and Burial",
+      id: "fri", kicker: "Day 7", short: "Fri", label: "Friday", theme: "Trial, Cross, and Burial",
       desc: "Through the night and into the morning Jesus is tried before Annas, Caiaphas, the council, Pilate, and Herod. By nine in the morning He is crucified; by three He has died; by sundown He is in the tomb.",
     },
     {
-      id: "sat2", short: "Sat", label: "Saturday", theme: "The Sabbath",
+      id: "sat2", kicker: "Day 8", short: "Sat", label: "Saturday", theme: "The Sabbath",
       desc: "The women rest according to the commandment. The authorities seal the tomb and set a guard.",
     },
     {
-      id: "sun2", short: "Sun", label: "Sunday", theme: "He Is Risen",
+      id: "sun2", kicker: "Day 9", short: "Sun", label: "Sunday", theme: "He Is Risen",
       desc: "At dawn the women find the stone rolled away. Through the day the risen Jesus appears to Mary Magdalene, to the women, to two travelers on the Emmaus road, and in the evening to the disciples.",
     },
     {
-      id: "later", short: "+8", label: "Eight Days Later", theme: "Thomas",
+      id: "later", kicker: "After the Resurrection", sep: true, short: "+8", label: "Eight Days Later", theme: "Thomas",
       desc: "A week after the resurrection, Jesus appears again to the disciples — this time with Thomas present.",
     },
     {
-      id: "galilee", short: "Galilee", label: "In Galilee", theme: "By the Sea and on the Mountain",
+      id: "galilee", kicker: "After the Resurrection", short: "Galilee", label: "In Galilee", theme: "By the Sea and on the Mountain",
       desc: "As He promised, Jesus meets His disciples in Galilee: a breakfast by the sea, Peter's restoration, and the commission to make disciples of all nations.",
     },
     {
-      id: "ascension", short: "40th", label: "The Ascension", theme: "Forty Days Later",
+      id: "ascension", kicker: "After the Resurrection", short: "40th", label: "The Ascension", theme: "Forty Days Later",
       desc: "After appearing to His followers over forty days (Acts 1:3), Jesus leads them out near Bethany, blesses them, and is taken up into heaven.",
     },
   ],
@@ -644,4 +649,4 @@ window.HARMONY = {
       weave: [["lk", "24:50-53"], ["mk", "16:20"]],
     },
   ],
-};
+}]);

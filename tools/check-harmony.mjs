@@ -1,11 +1,15 @@
-// Validates data/harmony.js against data/text.js.  Run: node tools/check-harmony.mjs [--seams]
-import { readFileSync } from "node:fs";
-import vm from "node:vm";
-const ctx = { window: {} };
-vm.runInNewContext(readFileSync(new URL("../data/text.js", import.meta.url), "utf8"), ctx);
-vm.runInNewContext(readFileSync(new URL("../data/harmony.js", import.meta.url), "utf8"), ctx);
-const T = ctx.window.GOSPEL_TEXT, H = ctx.window.HARMONY;
+// Validates every story in data/stories/ against data/text.js.  Run: node tools/check-harmony.mjs [--seams]
+import { load } from "./stories.mjs";
+const W = load();
+const T = W.GOSPEL_TEXT;
 const showSeams = process.argv.includes("--seams");
+let errors = 0;
+const allIds = new Set();
+const storyIds = new Set();
+for (const H of W.STORIES) {
+console.log(`── ${H.id}: ${H.title}`);
+if (storyIds.has(H.id)) { console.log("DUP story", H.id); errors++; } storyIds.add(H.id);
+for (const k of ["title", "short", "era", "sub", "blurb", "lede", "start", "range"]) if (!H[k]) { console.log(`${H.id}: missing ${k}`); errors++; }
 
 function parse(ref) {
   const out = []; let ch = null;
@@ -25,12 +29,11 @@ const verses = (g, ref) => parse(ref).flatMap(([c, a, b]) => { const r = []; for
 const txt = (g, cv) => { const [c, v] = cv.split(":"); return T[g][c]?.[v]; };
 const clean = (s) => s.replace(/^[¶♪]+/, "").replace(/\n/g, " ");
 
-let errors = 0;
 const seen = { mt: {}, mk: {}, lk: {}, jn: {} };
 const days = new Set(H.days.map((d) => d.id));
 const ids = new Set();
 for (const p of H.pericopes) {
-  if (ids.has(p.id)) { console.log("DUP id", p.id); errors++; } ids.add(p.id);
+  if (ids.has(p.id) || allIds.has(p.id)) { console.log("DUP id", p.id); errors++; } ids.add(p.id); allIds.add(p.id);
   if (!days.has(p.day)) { console.log("bad day", p.id); errors++; }
   for (const g of ["mt", "mk", "lk", "jn"]) {
     if (!p[g]) continue;
@@ -57,16 +60,22 @@ for (const p of H.pericopes) {
   }
   if (showSeams && weave.length > 1) console.log("── " + p.id + "\n");
 }
-// coverage of the passion-week range
-const RANGE = { mt: [[21, 1], [28, 20]], mk: [[11, 1], [16, 20]], lk: [[19, 28], [24, 53]], jn: [[11, 55], [21, 25]] };
-for (const [g, [[c0, v0], [c1, v1]]] of Object.entries(RANGE)) {
+// coverage of the story's range
+for (const [g, spans] of Object.entries(H.range)) for (const [[c0, v0], [c1, v1]] of spans) {
   const missing = [];
   for (let c = c0; c <= c1; c++) for (const v of Object.keys(T[g][c]).map(Number)) {
     if ((c === c0 && v < v0) || (c === c1 && v > v1)) continue;
     if (!seen[g][`${c}:${v}`]) missing.push(`${c}:${v}`);
   }
   if (missing.length) { console.log(`UNCOVERED ${g}: ${missing.join(" ")}`); errors++; }
+}
+for (const g of Object.keys(seen)) {
+  const inRange = (cv) => { const [c, v] = cv.split(":").map(Number); return (H.range[g] || []).some(([[c0, v0], [c1, v1]]) => (c > c0 || (c === c0 && v >= v0)) && (c < c1 || (c === c1 && v <= v1))); };
+  const out = Object.keys(seen[g]).filter((cv) => !inRange(cv));
+  if (out.length) { console.log(`OUTSIDE RANGE ${g}: ${out.join(" ")}`); errors++; }
   const absent = Object.keys(seen[g]).filter((cv) => txt(g, cv) === undefined);
   if (absent.length) console.log(`(info) ${g} refs with no text (omitted verses): ${absent.join(" ")}`);
 }
-console.log(`${H.pericopes.length} events, ${errors} problems`);
+console.log(`${H.pericopes.length} events`);
+}
+console.log(`${W.STORIES.length} stories, ${errors} problems`);

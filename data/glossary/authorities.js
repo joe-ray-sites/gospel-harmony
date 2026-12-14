@@ -99,7 +99,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "chief-priests", label: "Claimed him as their only king" },
       { id: "pharisees", label: "Asked Jesus about paying his tax" },
       { id: "herodians", label: "Joined the question about his tax" },
-      { id: "denarius", label: "The coin bearing his image" }
+      { id: "denarius", label: "The coin bearing his image" },
+      { id: "augustus", label: "His stepfather and predecessor, emperor at Jesus’ birth" }
     ],
     refs: ["Matthew 22:15–22", "Mark 12:13–17", "Luke 20:20–26", "Luke 23:2", "John 19:12–15", "Luke 3:1"]
   },
@@ -140,7 +141,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "scribes", label: "Accused Jesus before him" },
       { id: "caesar", label: "Tiberius, his patron in Rome" },
       { id: "galilee", label: "His territory, Jesus’ home region" },
-      { id: "sea-of-tiberias", label: "Named for his city of Tiberias" }
+      { id: "sea-of-tiberias", label: "Named for his city of Tiberias" },
+      { id: "herod-great", label: "His father, king at Jesus’ birth" },
+      { id: "archelaus", label: "His full brother, ruler of Judea" }
     ],
     refs: ["Luke 23:6–12", "Luke 23:15", "Luke 13:31–33", "Luke 9:7–9", "Mark 6:14–29", "Acts 4:27"],
     debated: "Luke never explains the earlier enmity between Herod and Pilate; suggestions include Pilate’s killing of Galileans (Luke 13:1) or a quarrel over gilded shields Pilate hung in Jerusalem, which Herod’s sons protested, but none is certain."

@@ -16,6 +16,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "For Luke especially, Jerusalem is the destination of Jesus’ whole journey. He enters it as a king on a donkey, fulfilling the words to the “Daughter of Zion” (Zechariah 9:9), yet weeps over it as he approaches (Luke 19:41–44), foreseeing its destruction. By day he teaches in the temple courts; by night he withdraws to [[bethany|Bethany]] or the [[mount-of-olives|Mount of Olives]].",
         "The city’s leaders condemn him, he is crucified just outside its walls, and the risen Jesus tells his followers to stay in the city until they are “clothed with power from on high” (Luke 24:49). Matthew records Jesus’ lament: “O Jerusalem, Jerusalem…how often I have longed to gather your children together” (Matthew 23:37).",
       ]},
+      { h: "In the birth story", p: [
+        "Jerusalem shadows the story of Jesus’ birth too. When the [[magi|Magi]] arrive asking for the newborn king, [[herod-great|Herod]] “was disturbed, and all Jerusalem with him” (Matthew 2:3), and the city’s experts point the way to [[bethlehem|Bethlehem]] without going themselves. In Luke the city is a place of welcome: [[simeon|Simeon]] and [[anna|Anna]] greet the child in the [[temple]], among those “waiting for the redemption of Jerusalem” (Luke 2:38). Every year Jesus’ family made the Passover pilgrimage there, and at twelve he stayed behind (Luke 2:41–51).",
+      ]},
       { h: "Today", p: [
         "Jesus’ warnings came true in AD 70, when Roman armies under Titus burned the Temple and much of the city; Josephus, an eyewitness, describes the siege in grim detail. After a second revolt, Hadrian refounded it around AD 135 as a Roman colony, Aelia Capitolina, and the street plan of today’s Old City still partly follows his.",
         "The walls a visitor sees now were built by the Ottoman sultan Suleiman the Magnificent between 1537 and 1541. They enclose a smaller area than the first-century city: the original City of David and much of the southwestern hill (“Mount Zion”) now lie outside them. Excavations around the Old City reveal Herodian streets, houses, and the great stones of the Temple platform.",
@@ -32,7 +35,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "caiaphas", label: "High priest who led its ruling council" },
       { id: "david", label: "King who made it his capital" },
     ],
-    refs: ["Matthew 21:10–11", "Matthew 23:37–39", "Luke 19:41–44", "Luke 21:20–24", "Luke 24:47–53"],
+    refs: ["Matthew 2:1–12", "Luke 2:22–51", "Matthew 21:10–11", "Matthew 23:37–39", "Luke 19:41–44", "Luke 21:20–24", "Luke 24:47–53"],
   },
   {
     id: "bethany",
@@ -135,7 +138,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "The Temple",
     role: "God’s house in Jerusalem, rebuilt by Herod",
-    aliases: ["temple courts", "temple"],
+    aliases: ["temple courts", "temple", { t: "My Father’s house", in: ["lk 2:49"] }],
     summary: "The vast Temple complex rebuilt by Herod the Great, the center of Jewish worship and national life. Jesus taught in its courts all week, overturned the money changers’ tables, and foretold its destruction.",
     sections: [
       { h: "Then", p: [
@@ -145,6 +148,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Passion story", p: [
         "The BSB often says “temple courts,” translating the Greek word for the whole complex (hieron); a different word (naos) means the sanctuary building. Jesus drove out the buyers and sellers (Matthew 21:12–13), healed the blind and lame, and taught daily in the courts, debating the [[chief-priests|chief priests]], [[pharisees|Pharisees]], and [[sadducees|Sadducees]]. Near the [[treasury]] he praised a poor widow’s gift.",
         "Leaving, he predicted that not one stone would be left on another (Matthew 24:2). At his trial witnesses claimed he had threatened to destroy the temple and rebuild it in three days (Mark 14:58). Judas threw his silver into it, and at Jesus’ death its veil tore from top to bottom. Luke’s Gospel ends with the disciples “continually in the temple, blessing God” (Luke 24:53).",
+      ]},
+      { h: "In the birth story", p: [
+        "Luke’s Gospel also begins here, while Herod’s rebuilding was still under way. The priest [[zechariah|Zechariah]], on duty with his [[priestly-division|division]], enters the sanctuary to burn [[incense]], and [[gabriel|Gabriel]] meets him beside the altar (Luke 1:8–22). Some weeks after Jesus’ birth, Mary and Joseph bring him to the temple courts to complete the mother’s [[purification]] and present their [[firstborn]] to the Lord; there the aged [[simeon|Simeon]] takes him in his arms, and the prophetess [[anna|Anna]] speaks of him to all who are waiting (Luke 2:22–38).",
+        "At twelve, after the Passover, Jesus stays behind. His parents find him after three days in the temple courts, “sitting among the teachers, listening to them and asking them questions,” and he answers, “Did you not know that I had to be in My Father’s house?” (Luke 2:46–49). These are the first words of Jesus recorded in any Gospel.",
       ]},
       { h: "Today", p: [
         "The Romans destroyed the Temple in AD 70, about forty years after Jesus’ prophecy. Herod’s platform survives as the Temple Mount (in Arabic, the Haram al-Sharif), now crowned by the Dome of the Rock (completed 691/692) and al-Aqsa Mosque. Its retaining walls still stand, most famously the Western Wall, a place of Jewish prayer.",
@@ -161,8 +168,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "treasury", label: "Offering chests within its courts" },
       { id: "temple-veil", label: "Curtain before the Most Holy Place" },
       { id: "high-priest", label: "Its chief officiant" },
+      { id: "zechariah", label: "Saw Gabriel in its sanctuary" },
+      { id: "simeon", label: "Held the infant Jesus in its courts" },
     ],
-    refs: ["Matthew 21:12–16", "Mark 13:1–2", "Luke 21:5–6", "Mark 14:58", "Matthew 27:51", "Luke 24:53"],
+    refs: ["Luke 1:8–22", "Luke 2:22–38", "Luke 2:41–51", "Matthew 21:12–16", "Mark 13:1–2", "Luke 21:5–6", "Mark 14:58", "Matthew 27:51", "Luke 24:53"],
     debated: "Most scholars place the sanctuary itself where the Dome of the Rock now stands, but its precise position on the platform is still debated.",
   },
   {
@@ -599,13 +608,19 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Nazareth",
     role: "Jesus’ hometown in Galilee",
     aliases: ["Nazareth", "Nazarene"],
-    summary: "The small Galilean village where Jesus grew up, so obscure that it is never mentioned in the Old Testament or by Josephus. “Jesus of Nazareth” or “the Nazarene” is how people identified him.",
+    summary: "The small Galilean village where Jesus grew up, so obscure that it is never mentioned in the Old Testament or by Josephus. Luke sets the angel’s announcement to Mary there, and “Jesus of Nazareth” or “the Nazarene” is how people identified him.",
     sections: [
       { h: "Then", p: [
         "Nazareth was a modest farming village in the hills of lower [[galilee|Galilee]], with perhaps a few hundred inhabitants. Nathanael’s jibe, “Can anything good come from Nazareth?” (John 1:46), shows its standing. In Passion Week it serves as Jesus’ name tag: the crowds call him “the prophet from Nazareth,” the arresting party seeks “Jesus of Nazareth” (John 18:5), and a servant girl links Peter with “Jesus the Nazarene.”",
+        "The village lay just off the main routes, but only about 4 miles (6 km) from Sepphoris, the regional capital, which [[herod-antipas|Herod Antipas]] rebuilt after Roman troops destroyed it in 4 BC. Some scholars think Joseph, a builder (tekton), may have found work there; the Gospels never mention the city.",
+      ]},
+      { h: "In the birth story", p: [
+        "Luke and Matthew bring Jesus to Nazareth differently. In Luke, [[mary-mother|Mary]] and [[joseph|Joseph]] already live there; [[gabriel|Gabriel]] visits Mary in “a town in Galilee called Nazareth” (Luke 1:26), and after the birth and the presentation in the [[temple]] the family returns “to their own town” (Luke 2:39). In Matthew, Joseph comes back from [[egypt|Egypt]] intending to settle in Judea, but fear of [[archelaus|Archelaus]] and a warning dream send him north to Nazareth (Matthew 2:22–23). There Jesus “grew in wisdom and stature” (Luke 2:52), and the Gospels fall silent for some eighteen years.",
+        "Matthew adds, “So was fulfilled what was spoken through the prophets: ‘He will be called a Nazarene’” (Matthew 2:23). No Old Testament verse says this. The most popular explanation is a wordplay on the Hebrew netzer, “branch,” from Isaiah 11:1: “a Branch from his roots will bear fruit,” a messianic title for David’s heir. Others think of the Nazirite, a man set apart to God like Samson (Judges 13:5), or of the theme that the Messiah would be despised, as Nazareth was. Matthew’s plural, “the prophets,” suggests a theme rather than a single quotation.",
       ]},
       { h: "Today", p: [
         "Nazareth is now a large city, home to many Arab Christians and Muslims. The Basilica of the Annunciation (1969) stands over earlier churches and ancient village remains. In 2009 archaeologists uncovered the remains of a modest first-century house nearby. The town’s identification is not in doubt.",
+        "Excavations under and around the Basilica, led by the Franciscan Bellarmino Bagatti from 1955, found the traces of a farming village: grottoes, cisterns, grain silos, and wine and oil presses cut into the rock, with pottery from the Roman period. Beneath the nearby Sisters of Nazareth convent, the archaeologist Ken Dark has studied a first-century house partly cut into the hillside that Byzantine Christians seem to have venerated as the home where Jesus was raised. Such a link cannot be proven, but the remains show what Jesus’ village was like: small, poor, and Jewish, with stone vessels used for ritual purity. Greek Orthodox Christians remember the annunciation at the village spring, now Mary’s Well, beside the Church of St. Gabriel.",
       ]},
     ],
     facts: [
@@ -614,8 +629,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     connections: [
       { id: "galilee", label: "The region it belongs to" },
       { id: "mary-mother", label: "Jesus’ mother lived here" },
+      { id: "joseph", label: "Settled the family here" },
+      { id: "gabriel", label: "Brought Mary the news here" },
+      { id: "archelaus", label: "Fear of him sent the family north" },
     ],
-    refs: ["Matthew 21:11", "Mark 14:67", "Mark 16:6", "John 18:5–7", "Luke 24:19"],
+    refs: ["Luke 1:26–38", "Luke 2:39–40", "Luke 2:51–52", "Matthew 2:22–23", "Isaiah 11:1", "Matthew 21:11", "Mark 14:67", "Mark 16:6", "John 18:5–7", "Luke 24:19"],
+    debated: "Where Matthew’s “He will be called a Nazarene” comes from is unresolved: the netzer (branch) wordplay, the Nazirite vow, or a general prophetic theme. Scholars also differ over how Luke’s Nazareth-to-Bethlehem account and Matthew’s Bethlehem-to-Nazareth account fit together.",
   },
   {
     id: "judea",
@@ -632,6 +651,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Passion story", p: [
         "John 11 begins with Jesus deciding to go back into Judea despite the danger. In his discourse on the end, Jesus warns, “let those who are in Judea flee to the mountains” (Matthew 24:16). Eusebius later reported that Jerusalem’s Christians fled across the Jordan to Pella before the city fell in AD 70.",
       ]},
+      { h: "In the birth story", p: [
+        "Matthew and Luke both stress that Jesus was born in “Bethlehem in Judea,” David’s tribal homeland, in the days of “Herod king of Judea” (Luke 1:5). After Herod’s death in 4 BC his kingdom was divided, and Judea went to [[archelaus|Archelaus]], whose brutality was notorious; Matthew says Joseph was afraid to settle there and went to Galilee instead (Matthew 2:22).",
+      ]},
     ],
     facts: [
       "Joseph of Arimathea came from a “Judean town” (Luke 23:51).",
@@ -641,6 +663,6 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "jerusalem", label: "Its chief city" },
       { id: "galilee", label: "Northern region under separate rule" },
     ],
-    refs: ["Luke 23:5", "Matthew 24:15–21", "John 11:7–8"],
+    refs: ["Matthew 2:1–6", "Matthew 2:22", "Luke 1:5", "Luke 2:4", "Luke 23:5", "Matthew 24:15–21", "John 11:7–8"],
   },
 ]);

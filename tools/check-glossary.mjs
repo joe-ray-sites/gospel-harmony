@@ -1,17 +1,9 @@
 // Checks the deep-dive glossary: ids, cross-links, aliases that never match, and aliases claimed twice.
 // Usage: node tools/check-glossary.mjs [--terms]   (--terms prints how often each entry is linked)
-import fs from "node:fs";
-import vm from "node:vm";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
-
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const win = {};
-const ctx = vm.createContext({ window: win });
-for (const f of ["data/text.js", "data/harmony.js", ...fs.readdirSync(path.join(root, "data/glossary")).filter((f) => f.endsWith(".js")).map((f) => "data/glossary/" + f), "js/atlas.js"]) {
-  vm.runInContext(fs.readFileSync(path.join(root, f), "utf8"), ctx, { filename: f });
-}
-const T = win.GOSPEL_TEXT, H = win.HARMONY, parts = win.GLOSSARY_PARTS || [], IMG = win.GLOSSARY_IMAGES || {}, A = win.ATLAS;
+import { load } from "./stories.mjs";
+const win = load({ glossary: true, atlas: true });
+const T = win.GOSPEL_TEXT, parts = win.GLOSSARY_PARTS || [], IMG = win.GLOSSARY_IMAGES || {}, A = win.ATLAS;
+const PERICOPES = win.STORIES.flatMap((s) => s.pericopes);
 const problems = [];
 const warn = [];
 const E = new Map();
@@ -52,7 +44,7 @@ const RX = new RegExp(`(?<![\\p{L}\\p{N}])(${alts.join("|")})(?![\\p{L}\\p{N}])`
 // Every verse that belongs to some event
 const verses = new Map();
 const parse = (ref) => { const out = []; let ch = null; ref.split(";").forEach((chunk) => chunk.split(",").forEach((part) => { part = part.trim(); let m = part.match(/^(\d+):(\d+)(?:-(\d+))?$/); if (m) { ch = +m[1]; out.push([ch, +m[2], +(m[3] || m[2])]); return; } m = part.match(/^(\d+)(?:-(\d+))?$/); if (m && ch) out.push([ch, +m[1], +(m[2] || m[1])]); })); return out; };
-for (const p of H.pericopes) for (const g of ["mt", "mk", "lk", "jn"].filter((x) => p[x])) for (const [c, a, b] of parse(p[g])) for (let v = a; v <= b; v++) if (T[g][c] && T[g][c][v]) verses.set(`${g} ${c}:${v}`, { g, c, v, s: T[g][c][v].replace(/^[¶♪]+/, ""), p: p.id });
+for (const p of PERICOPES) for (const g of ["mt", "mk", "lk", "jn"].filter((x) => p[x])) for (const [c, a, b] of parse(p[g])) for (let v = a; v <= b; v++) if (T[g][c] && T[g][c][v]) verses.set(`${g} ${c}:${v}`, { g, c, v, s: T[g][c][v].replace(/^[¶♪]+/, ""), p: p.id });
 
 const linked = new Map();
 const samples = new Map();

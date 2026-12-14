@@ -451,15 +451,33 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     type: "person",
     major: true,
     name: "Mary, mother of Jesus",
-    role: "Jesus’ mother; witness at the cross",
-    aliases: [{ t: "His mother", in: ["jn 19"] }],
-    summary: "Mary of Nazareth, Jesus’ mother, appears in the Passion story only in John: standing near the cross, where her dying son entrusts her to the beloved disciple. Acts later shows her praying with the apostles in Jerusalem.",
+    role: "Jesus’ mother, from the annunciation to the cross",
+    aliases: [
+      { t: "Mary", in: ["mt 1-2", "lk 1-2"] },
+      { t: "His mother", in: ["mt 1-2", "lk 2", "jn 19"] },
+      { t: "the mother of my Lord", in: ["lk 1:43"] },
+    ],
+    summary: "A young woman of Nazareth, betrothed to Joseph, who said yes to Gabriel’s announcement and gave birth to Jesus in Bethlehem; Luke tells the birth story largely from her side. In the Passion story she appears only in John: standing near the cross, where her dying son entrusts her to the beloved disciple. Acts later shows her praying with the apostles in Jerusalem.",
     sections: [
       {
         h: "Who she was",
         p: [
           "Mary was a young Jewish woman of [[nazareth]] in [[galilee]], betrothed to Joseph, a craftsman, when – Matthew and Luke tell us – she conceived Jesus by the Holy Spirit. When she presented the baby in the [[temple]], the old man Simeon warned her that a sword would pierce her own soul.",
           "Mark names four brothers of Jesus – James, Joses, Judas and Simon – as well as sisters. During His ministry Mary and the family sometimes struggled to understand Him, and John notes that His brothers did not believe in Him.",
+        ],
+      },
+      {
+        h: "In the birth story",
+        p: [
+          "Luke’s account begins with her. [[gabriel]] greets her in [[nazareth]] as “highly favored” and tells her she will bear a son, Jesus, heir to [[david|David]]’s throne. She asks one practical question – “How can this be, since I am a virgin?” – and then consents: “I am the Lord’s servant. May it happen to me according to your word.” She hurries to her relative [[elizabeth]] in the [[hill-country|hill country]], is hailed as “the mother of my Lord,” and answers with the song called the Magnificat, in which God scatters the proud, brings down rulers and lifts up the humble.",
+          "A Roman [[census]] takes her with [[joseph]] to [[bethlehem]], where she gives birth, wraps the baby in [[swaddling|swaddling cloths]] and lays Him in a [[manger]]. When the [[shepherds]] come with the angels’ message, Luke says she “treasured up all these things and pondered them in her heart.” At the [[purification]] in the [[temple]] the couple offer two birds, the offering of those who could not afford a lamb, and [[simeon]] warns her of the sword.",
+          "Matthew tells the story from Joseph’s side. Mary is found to be with child before the marriage, and Joseph must decide what to do; later the [[magi]] find “the Child with His mother Mary,” and the refrain “the Child and His mother” follows her to [[egypt]] and back. Twelve years on, after three days searching Jerusalem, she finds Jesus among the teachers and asks, “Child, why have You done this to us?” Again she keeps His answer in her heart.",
+        ],
+      },
+      {
+        h: "What kind of woman she was",
+        p: [
+          "Mary is both willing and thoughtful. She questions the angel rather than doubting him, accepts a calling that put her reputation and her betrothal at risk, and then travels days to share it with Elizabeth. Her song shows a mind steeped in Scripture – it closely follows Hannah’s prayer in 1 Samuel 2. Twice Luke shows her pondering what she does not yet understand. The same woman stands by the cross thirty-odd years later.",
         ],
       },
       {
@@ -479,15 +497,28 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     facts: [
       "John never uses her name; he calls her only “the mother of Jesus” or “His mother.”",
       "Jesus’ address “Woman” sounds cold in English but was a courteous form; He also uses it with Mary Magdalene at the tomb.",
+      "Her name is the Greek form of Miriam, the name of Moses’ sister and one of the most common Jewish women’s names of the time.",
+      "Girls were usually betrothed in their early or mid teens, so Mary was probably young, though the Gospels give no age.",
+      "Her parents’ names, Joachim and Anne, come from the second-century Protoevangelium of James, not from the Bible.",
+      "The Magnificat (Luke 1:46–55), named from its first word in Latin, has been sung at evening prayer for centuries.",
     ],
     connections: [
       { id: "john-apostle", label: "Entrusted to his care, if he is the beloved disciple" },
       { id: "mary-magdalene", label: "Stood with her near the cross" },
       { id: "salome", label: "Possibly her sister" },
       { id: "the-twelve", label: "Prayed with them after the resurrection (Acts 1:14)" },
+      { id: "joseph", label: "Her husband" },
+      { id: "gabriel", label: "Announced Jesus’ birth to her" },
+      { id: "elizabeth", label: "Her relative, who called her “the mother of my Lord”" },
+      { id: "john-baptist", label: "Elizabeth’s son, who leaped at her greeting" },
+      { id: "simeon", label: "Warned her of a sword" },
+      { id: "shepherds", label: "Visited her newborn son" },
+      { id: "magi", label: "Found the child with her" },
+      { id: "nazareth", label: "Her home town" },
+      { id: "bethlehem", label: "Where she gave birth" },
     ],
-    refs: ["John 19:25–27", "Luke 2:34–35", "Mark 6:3", "Acts 1:14"],
-    debated: "Christians differ over Jesus’ “brothers”: Protestants generally see them as Mary’s younger children, Catholics as cousins, and Orthodox as Joseph’s children by an earlier marriage.",
+    refs: ["Luke 1:26–56", "Luke 2:1–20", "Luke 2:22–52", "Matthew 1:18–25", "Matthew 2:11–21", "John 19:25–27", "Luke 2:34–35", "Mark 6:3", "Acts 1:14"],
+    debated: "Christians differ over Jesus’ “brothers”: Protestants generally see them as Mary’s younger children, Catholics as cousins, and Orthodox as Joseph’s children by an earlier marriage. Whether Mary was herself of David’s line is also debated: Luke 1:27 can be read either way, and the view that Luke’s genealogy traces her ancestry is an old proposal that the text does not state.",
   },
   {
     id: "mary-james",
@@ -618,27 +649,39 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "John the Baptist",
     role: "Prophet who prepared the way for Jesus",
-    aliases: [{ t: "John", in: ["mt 21", "mk 11", "lk 20"] }],
-    summary: "The fiery desert prophet who baptized Jesus and was later executed by Herod Antipas. In Passion Week, Jesus turns the authorities’ challenge back on them with a question about John’s baptism.",
+    aliases: [
+      { t: "John", in: ["lk 1", "jn 1", "mt 21", "mk 11", "lk 20"] },
+      { t: "the baby", in: ["lk 1:41-44"] },
+      { t: "prophet of the Most High", in: ["lk 1:76"] },
+    ],
+    summary: "Son of the priest Zechariah and Elizabeth, born about six months before Jesus, John became the fiery desert prophet who baptized Jesus and was later executed by Herod Antipas. In Passion Week, Jesus turns the authorities’ challenge back on them with a question about John’s baptism.",
     sections: [
       {
         h: "Who he was",
         p: [
           "John preached repentance in the Judean wilderness and baptized crowds in the Jordan, including Jesus. Luke says his mother Elizabeth was a relative of Mary. Josephus also describes John as a good man who urged righteousness, and says [[herod-antipas]] executed him at the fortress of Machaerus, fearing his influence.",
+          "His birth was itself a sign. [[gabriel]] announced it to his father [[zechariah]] in the [[temple]]: the child of an old, barren couple, he would drink no wine, be filled with the Holy Spirit from the womb, and go before the Lord “in the spirit and power of Elijah.” When [[mary-mother|Mary]], newly pregnant, greeted [[elizabeth]], the unborn John leaped for joy. At his [[circumcision]] his mother insisted on the name the angel had given – John, “the LORD has been gracious” – and his father, mute for months, confirmed it in writing and burst into prophecy over him: “And you, child, will be called a prophet of the Most High.” Luke then sums up some thirty years in a sentence: he grew strong in spirit and lived in the wilderness.",
+          "John’s Gospel tells no birth story, but brings John into its prologue as the man “sent from God” to testify about the Light: “He himself was not the Light.” There John says of Jesus, “He who comes after me has surpassed me because He was before me” – though, as Luke shows, John was the elder by six months.",
           "When the [[chief-priests]] and [[elders]] demand by what authority Jesus acts, He asks whether John’s baptism was “from heaven or from men.” Trapped – the people regarded John as a prophet – they answer, “We do not know.” Matthew adds Jesus’ sharp comment that tax collectors and prostitutes believed John when they did not.",
         ],
       },
     ],
     facts: [
       "Jesus identified John with the [[elijah|Elijah]] whom Malachi promised would come before the day of the Lord (Matthew 11:14; 17:12–13).",
+      "Gabriel’s words in Luke 1:17, “to turn the hearts of the fathers to their children,” quote Malachi 4:6, the last prophecy of the Old Testament.",
+      "Because he “lived in the wilderness” (Luke 1:80), some scholars have wondered whether John had contact with the community at Qumran near the Dead Sea; there is no direct evidence.",
     ],
     connections: [
       { id: "herod-antipas", label: "The ruler who imprisoned and beheaded him" },
       { id: "andrew", label: "His former disciple, who left to follow Jesus" },
       { id: "chief-priests", label: "Refused to say whether his baptism was from God" },
       { id: "elijah", label: "The prophet whose role Jesus said he fulfilled" },
+      { id: "zechariah", label: "His father, a priest" },
+      { id: "elizabeth", label: "His mother" },
+      { id: "gabriel", label: "Announced his birth and gave his name" },
+      { id: "mary-mother", label: "His mother’s relative; he leaped at her greeting" },
     ],
-    refs: ["Matthew 21:23–32", "Mark 11:27–33", "Luke 20:1–8"],
+    refs: ["Luke 1:5–25", "Luke 1:39–45", "Luke 1:57–80", "John 1:6–8", "John 1:15", "Matthew 21:23–32", "Mark 11:27–33", "Luke 20:1–8"],
   },
   {
     id: "elijah",

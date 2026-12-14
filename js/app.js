@@ -1,22 +1,31 @@
-/* Gospel Harmony — a harmony of the Passion Week.
+/* Gospel Harmony — a harmony of the four Gospels, one story at a time.
  * Plain script (no build step, no modules) so it runs straight from file://.
+ * Stories come from data/stories/*.js (window.STORIES); the landing page (#/) is the library of stories.
  */
 (function () {
   "use strict";
 
-  const H = window.HARMONY;
   const T = window.GOSPEL_TEXT;
   const GOS = ["mt", "mk", "lk", "jn"];
-  const GN = H.gospels;
-  const P = H.pericopes;
-  const DAYS = H.days;
+  const GN = {
+    mt: { name: "Matthew", abbr: "Mt" },
+    mk: { name: "Mark", abbr: "Mk" },
+    lk: { name: "Luke", abbr: "Lk" },
+    jn: { name: "John", abbr: "Jn" },
+  };
+  const TRANSLATION = "Berean Standard Bible (public domain)";
 
-  P.forEach((p, i) => {
-    p.idx = i;
-    p.present = GOS.filter((g) => p[g]);
+  // Every story, in the order of Jesus' life; every event, across all stories
+  const STORIES = (window.STORIES || []).slice().sort((a, b) => (a.order || 0) - (b.order || 0));
+  STORIES.forEach((st) => {
+    st.pericopes.forEach((p, i) => { p.idx = i; p.story = st.id; p.present = GOS.filter((g) => p[g]); });
+    st.days.forEach((d, i) => { d.n = i; });
   });
-  const byId = new Map(P.map((p) => [p.id, p]));
-  const dayById = new Map(DAYS.map((d, i) => [d.id, Object.assign(d, { n: i })]));
+  const storyById = new Map(STORIES.map((st) => [st.id, st]));
+  const pById = new Map(STORIES.flatMap((st) => st.pericopes.map((p) => [p.id, p])));
+
+  // The story being read. These are swapped by useStory().
+  let H = null, P = [], DAYS = [], byId = new Map(), dayById = new Map();
 
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
@@ -26,9 +35,11 @@
 
   /* ───────────────────────── Settings ───────────────────────── */
   const SIZES = [0.94, 1.03, 1.125, 1.24, 1.38];
-  const DEFAULTS = { size: 2, theme: "auto", verseNums: true, sources: true, highlight: false, terms: true, hidden: [], split: false, pair: ["mt", "mk"], lastId: null };
+  const DEFAULTS = { size: 2, theme: "auto", verseNums: true, sources: true, highlight: false, terms: true, hidden: [], split: false, pair: ["mt", "mk"], last: {} };
   let S = Object.assign({}, DEFAULTS);
   try { Object.assign(S, JSON.parse(localStorage.getItem("fw-settings") || "{}")); } catch (e) { /* ignore */ }
+  if (!S.last || typeof S.last !== "object") S.last = {};
+  if (S.lastId) { if (!S.last.passion && pById.has(S.lastId)) S.last.passion = S.lastId; delete S.lastId; } // older single-story setting
   const save = () => { try { localStorage.setItem("fw-settings", JSON.stringify(S)); } catch (e) { /* ignore */ } };
 
   const mqDark = window.matchMedia("(prefers-color-scheme: dark)");
@@ -213,22 +224,30 @@
   /* ───────────────────────── Story view ───────────────────────── */
   const viewStory = $("#view-story");
   let storyBuilt = false;
-  let currentScene = P[0].id;
+  let currentScene = null;
 
-  function harmonyMapHTML() {
+  // The grid of events × Gospels. o.live: cells are buttons that jump to the event (story hero); otherwise a picture (library cards).
+  function harmonyMapHTML(st, o) {
+    o = o || {};
+    const SP = st.pericopes;
+    const cell = (p, g) => o.live
+      ? `<button class="map-cell${p[g] ? " on" : ""}" data-goto="${p.id}" title="${esc(p.title)}${p[g] ? " — " + GN[g].name + " " + fmtRef(p[g]) : ""}" aria-label="${esc(p.title)}"></button>`
+      : `<i class="map-cell${p[g] ? " on" : ""}"></i>`;
     const rows = GOS.map((g) => {
+      const n = SP.filter((p) => p[g]).length;
       let cells = "";
-      let prevDay = P[0].day;
-      P.forEach((p) => {
+      let prevDay = SP[0].day;
+      SP.forEach((p) => {
         if (p.day !== prevDay) { cells += '<span class="gap"></span>'; prevDay = p.day; }
-        cells += `<button class="map-cell${p[g] ? " on" : ""}" data-goto="${p.id}" title="${esc(p.title)}${p[g] ? " — " + GN[g].name + " " + fmtRef(p[g]) : ""}" aria-label="${esc(p.title)}"></button>`;
+        cells += cell(p, g);
       });
-      return `<span class="map-label g-${g}">${GN[g].abbr}</span><div class="map-row g-${g}">${cells}</div>`;
+      const note = !n && st.absent && st.absent[g] ? `<span class="map-absent">${esc(st.absent[g])}</span>` : "";
+      return `<span class="map-label g-${g}${n ? "" : " none"}">${GN[g].abbr}</span><div class="map-row g-${g}${n ? "" : " empty"}">${cells}${note}</div>`;
     }).join("");
-    const dayCounts = DAYS.map((d) => ({ d, n: P.filter((p) => p.day === d.id).length }));
-    const days = dayCounts.map(({ d, n }, i) => `${i ? '<span class="gap"></span>' : ""}<span style="flex:${n} 1 0" title="${esc(d.label)}">${esc(d.short)}</span>`).join("");
-    return `<div class="map">
-      <div class="map-head"><b>How the accounts fit together</b><span>Each column is one event; each row is a Gospel. Select any to read it.</span></div>
+    const days = st.days.map((d) => ({ d, n: SP.filter((p) => p.day === d.id).length }))
+      .map(({ d, n }, i) => `${i ? '<span class="gap"></span>' : ""}<span style="flex:${n} 1 0" title="${esc(d.label)}">${esc(d.short)}</span>`).join("");
+    const head = o.live ? `<div class="map-head"><b>How the accounts fit together</b><span>Each column is one event; each row is a Gospel. Select any to read it.</span></div>` : "";
+    return `<div class="map${o.live ? "" : " mini"}"${o.live ? "" : ' aria-hidden="true"'}>${head}
       <div class="map-scroll"><div class="map-grid">${rows}<span></span><div class="map-days">${days}</div></div></div>
     </div>`;
   }
@@ -278,28 +297,30 @@
   }
 
   function buildStory() {
-    const lede = `Matthew, Mark, Luke, and John each tell of Jesus' final week — sometimes the same moments, often moments only one of them remembers.
-      Here their accounts are woven into a single narrative, from the anointing at Bethany to the Ascension.
-      Where the Gospels describe the same event, it is told once, drawing the distinctive details from each; a colored rule shows which Gospel every passage comes from.`;
+    const legend = GOS.map((g) => {
+      const n = P.filter((p) => p[g]).length;
+      return `<span class="g-${g}${n ? "" : " none"}">${GN[g].name} <em>${n ? `${n} event${n > 1 ? "s" : ""}` : "not in this story"}</em></span>`;
+    }).join("");
     let html = `<div class="story">
       <section class="hero">
-        <div class="eyebrow">A Harmony of the Four Gospels</div>
-        <h1>The Passion Week</h1>
-        <p class="sub">Four Gospels, one story.</p>
-        <p class="lede">${lede}</p>
-        <div class="legend">${GOS.map((g) => `<span class="g-${g}">${GN[g].name} <em>${P.filter((p) => p[g]).length} events</em></span>`).join("")}</div>
-        ${harmonyMapHTML()}
+        <a class="crumb" href="#/" data-nav="library"><span aria-hidden="true">←</span> All stories</a>
+        <div class="eyebrow">${esc(H.era)}</div>
+        <h1>${esc(H.title)}</h1>
+        <p class="sub">${esc(H.sub)}</p>
+        <p class="lede">${esc(H.lede)}</p>
+        <div class="legend">${legend}</div>
+        ${harmonyMapHTML(H, { live: true })}
         <div class="hero-actions">
           <button class="btn primary" data-goto="${P[0].id}">Begin reading
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
-          <a class="btn" href="#/compare/triumphal-entry">Read side by side</a>
+          <a class="btn" href="${url("compare", H.start)}">Read side by side</a>
         </div>
       </section>
       <div class="story-body">`;
-    DAYS.forEach((d, i) => {
+    DAYS.forEach((d) => {
       const ps = P.filter((p) => p.day === d.id);
       if (!ps.length) return;
-      const kicker = i < 9 ? `Day ${i + 1}` : "After the Resurrection";
+      const kicker = d.kicker || "";
       html += `<section class="day" id="d-${d.id}" data-day="${d.id}">
         <header class="day-head">
           <div class="day-kicker">${kicker}</div>
@@ -310,13 +331,14 @@
         ${ps.map(sceneHTML).join("")}
       </section>`;
     });
+    const k = STORIES.indexOf(H);
+    const next = STORIES[k + 1] || STORIES[k - 1];
     html += `</div>
-      <footer class="colophon">
-        Scripture text: ${esc(H.translation)}. Section divisions were checked against Kurt Aland's
-        <i>Synopsis of the Four Gospels</i> and A. T. Robertson's <i>Harmony of the Gospels</i>. The order of events follows a traditional harmony;
-        where the Gospels arrange events differently, the notes explain. Some placements — the timing of the anointing,
-        the Greeks seeking Jesus, the exact hour of each trial — are matters on which careful readers differ.
-      </footer>
+      ${next ? `<nav class="story-next">
+        <a class="next-card" href="#/${next.id}"><small>${STORIES[k + 1] ? "Next story" : "Another story"}</small><b>${esc(next.title)}</b><span>${esc(next.era)}</span></a>
+        <a class="btn" href="#/" data-nav="library">All stories</a>
+      </nav>` : ""}
+      <footer class="colophon">Scripture text: ${esc(TRANSLATION)}. ${H.colophon}</footer>
     </div>`;
     viewStory.innerHTML = html;
     storyBuilt = true;
@@ -349,7 +371,7 @@
     return `<div class="inline-compare">
       <div class="ic-head"><b>All accounts, side by side</b>
         <label class="mini-toggle"><input type="checkbox" data-hl ${S.highlight ? "checked" : ""}> Highlight unique wording</label>
-        <a href="#/compare/${p.id}">Open full view ↗</a></div>
+        <a href="${url("compare", p.id)}">Open full view ↗</a></div>
       ${columnsHTML(p)}
     </div>`;
   }
@@ -368,7 +390,7 @@
   // Day bar + scroll spy
   function buildDaybar() {
     const bar = $("#daybar");
-    bar.innerHTML = DAYS.map((d, i) => `${i === 9 ? '<span class="sep"></span>' : ""}<button data-day="${d.id}" title="${esc(d.label + " — " + d.theme)}">${esc(d.short)}</button>`).join("");
+    bar.innerHTML = DAYS.map((d) => `${d.sep ? '<span class="sep"></span>' : ""}<button data-day="${d.id}" title="${esc(d.label + " — " + d.theme)}">${esc(d.short)}</button>`).join("");
   }
   // Scroll spy: the current event is the last one whose top has crossed the "reading line"
   let scenes = [];
@@ -399,8 +421,8 @@
     if (active && mqPhone.matches) active.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
     clearTimeout(hashTimer);
     hashTimer = setTimeout(() => {
-      if (mode === "story") history.replaceState(null, "", `#/story/${id}`);
-      S.lastId = id; save();
+      if (mode === "story") history.replaceState(null, "", url("story", id));
+      S.last[H.id] = id; save();
     }, 400);
   }
   function updateProgress() {
@@ -487,10 +509,10 @@
 
   function renderCompare(id) {
     if (!compareBuilt) buildCompare();
-    const p = byId.get(id) || byId.get(S.lastId) || P[0];
+    const p = byId.get(id) || byId.get(S.last[H.id]) || P[0];
     const changed = cur !== p.id;
     cur = p.id;
-    S.lastId = p.id; save();
+    S.last[H.id] = p.id; save();
     const d = dayById.get(p.day);
     $(".pv-kicker", viewCompare).textContent = `${d.label} · ${d.theme}`;
     $(".pv-titles h2", viewCompare).textContent = p.title;
@@ -502,7 +524,7 @@
       b.classList.toggle("off", S.hidden.includes(g));
       b.classList.toggle("missing", !p[g]);
     });
-    $("[data-story-link]", viewCompare).setAttribute("href", `#/story/${p.id}`);
+    $("[data-story-link]", viewCompare).setAttribute("href", url("story", p.id));
 
     const notes = $(".pv-notes", viewCompare);
     const items = (p.notes || []).map((n) => `<li>${esc(n)}</li>`);
@@ -527,7 +549,7 @@
       const act = $(".pv-index .ix-item.active", viewCompare);
       if (act) act.scrollIntoView({ block: "nearest" });
     }
-    history.replaceState(null, "", `#/compare/${p.id}`);
+    history.replaceState(null, "", url("compare", p.id));
   }
 
   function step(n) {
@@ -536,33 +558,156 @@
     renderCompare(next.id);
   }
 
+  /* ───────────────────────── Library (landing page) ───────────────────────── */
+  const viewLibrary = $("#view-library");
+  // Parts of Jesus' life not yet added, shown in their place on the timeline
+  const LATER = [
+    { order: 2, title: "The Public Ministry", era: "c. AD 27–30 · Galilee & Judea",
+      blurb: "John the Baptist, the baptism and temptation, the calling of the Twelve, the Sermon on the Mount, the parables and miracles, and the road to Jerusalem." },
+  ];
+  function libraryHTML() {
+    const items = STORIES.map((st) => ({ st, order: st.order || 0 }))
+      .concat(LATER.filter((l) => !STORIES.some((st) => st.order === l.order)).map((l) => ({ later: l, order: l.order })))
+      .sort((a, b) => a.order - b.order);
+    const card = (st) => {
+      const n = st.pericopes.length;
+      const counts = GOS.map((g) => {
+        const k = st.pericopes.filter((p) => p[g]).length;
+        return `<span class="g-${g}${k ? "" : " none"}" title="${GN[g].name}: ${k ? k + " event" + (k > 1 ? "s" : "") : "not in this story"}"><i></i>${GN[g].abbr} ${k || "—"}</span>`;
+      }).join("");
+      const last = S.last[st.id] && pById.get(S.last[st.id]);
+      const resume = last && last.idx > 0
+        ? `<a class="lib-resume" href="${url("story", last.id, st)}">Continue: ${esc(last.title)} <span aria-hidden="true">→</span></a>` : "";
+      return `<li class="lib-item">
+        <span class="lib-dot" aria-hidden="true"></span>
+        <article class="lib-card">
+          <div class="lib-era">${esc(st.era)}</div>
+          <h2><a class="lib-link" href="#/${st.id}">${esc(st.title)}</a></h2>
+          <p class="lib-blurb">${esc(st.blurb)}</p>
+          ${harmonyMapHTML(st)}
+          <div class="lib-foot">
+            <span class="lib-stats"><b>${n} events</b> in ${st.days.length} parts</span>
+            <span class="lib-counts">${counts}</span>
+          </div>
+          <div class="lib-actions">
+            <span class="btn primary lib-go">Read the story <span aria-hidden="true">→</span></span>
+            <a class="btn lib-side" href="${url("compare", st.start, st)}">Side by side</a>
+            ${resume}
+          </div>
+        </article>
+      </li>`;
+    };
+    const later = (l) => `<li class="lib-item later">
+        <span class="lib-dot" aria-hidden="true"></span>
+        <div class="lib-card soon">
+          <div class="lib-era">${esc(l.era)}</div>
+          <h2>${esc(l.title)} <span class="soon-tag">Coming later</span></h2>
+          <p class="lib-blurb">${esc(l.blurb)}</p>
+        </div>
+      </li>`;
+    const events = STORIES.reduce((n, st) => n + st.pericopes.length, 0);
+    return `<div class="library">
+      <section class="lib-hero">
+        <div class="eyebrow">A Harmony of the Four Gospels</div>
+        <h1>Gospel Harmony</h1>
+        <p class="sub">Four Gospels, one story.</p>
+        <p class="lede">Matthew, Mark, Luke, and John each tell the story of Jesus in their own way. Here their accounts are woven into a single narrative,
+          with every account side by side and deep dives on the people, places, and customs along the way. Choose a story to begin.</p>
+        <div class="lib-key">${GOS.map((g) => `<span class="g-${g}"><i></i>${GN[g].name}</span>`).join("")}<span class="lib-key-note">${STORIES.length} stories · ${events} events</span></div>
+      </section>
+      <ol class="lib-list">${items.map((it) => (it.st ? card(it.st) : later(it.later))).join("")}</ol>
+      <footer class="colophon">Scripture text: ${esc(TRANSLATION)}. In the small maps, each column is one event and each row is a Gospel: a colored mark means that Gospel tells it.</footer>
+    </div>`;
+  }
+
   /* ───────────────────────── Router ───────────────────────── */
+  // #/                         the library
+  // #/<story>[/<event>]        the story, woven       e.g. #/birth/magi
+  // #/<story>/compare[/<event>] side by side
+  // #/<story>/guide[/<section>] people & places
+  // Older links (#/story/<event>, #/compare/<event>, #/guide) still work: the story is found from the event.
+  function url(view, id, st) {
+    const sid = (st || H).id;
+    if (view === "library") return "#/";
+    if (view === "story") return `#/${sid}${id ? "/" + id : ""}`;
+    return `#/${sid}/${view}${id ? "/" + id : ""}`;
+  }
+  function parseHash() {
+    const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+    if (!parts.length) return { view: "library" };
+    const [a, b, c] = parts;
+    if (a === "story" || a === "compare" || a === "guide") {
+      const p = pById.get(b);
+      const story = p ? p.story : (H && H.id) || "passion";
+      return { legacy: true, story, view: a, id: a === "guide" ? b : p ? p.id : null };
+    }
+    if (storyById.has(a)) {
+      if (b === "compare" || b === "guide") return { story: a, view: b, id: c || null };
+      return { story: a, view: "story", id: b || null };
+    }
+    if (pById.has(a)) return { legacy: true, story: pById.get(a).story, view: "story", id: a };
+    return { view: "library" };
+  }
+
   let mode = null;
+  function useStory(id) {
+    if (H && H.id === id) return false;
+    H = storyById.get(id);
+    P = H.pericopes;
+    DAYS = H.days;
+    byId = new Map(P.map((p) => [p.id, p]));
+    dayById = new Map(DAYS.map((d) => [d.id, d]));
+    storyBuilt = false; compareBuilt = false; cur = null; scenes = [];
+    currentScene = P[0].id;
+    viewStory.innerHTML = ""; viewCompare.innerHTML = ""; viewGuide.innerHTML = "";
+    $(".index-list", drawer).innerHTML = "";
+    $(".index-search input", drawer).value = "";
+    buildDaybar();
+    $(".brand-text small").textContent = H.short;
+    $$(".viewswitch a").forEach((a) => a.setAttribute("href", url(a.dataset.nav)));
+    return true;
+  }
   function route() {
-    const m = location.hash.match(/^#\/(story|compare|guide)(?:\/([\w-]+))?/);
-    const view = m ? m[1] : "story";
-    const id = m && m[2] && byId.has(m[2]) ? m[2] : null;
-    setMode(view);
-    if (view === "guide") {
-      if (!viewGuide.firstChild) viewGuide.innerHTML = DD.guideHTML();
-      const sec = m && m[2] && document.getElementById("g-" + m[2]);
+    const r = parseHash();
+    if (r.view === "library") {
+      setMode("library");
+      if (!viewLibrary.firstChild || viewLibrary.dataset.stale) { viewLibrary.innerHTML = libraryHTML(); delete viewLibrary.dataset.stale; }
+      document.title = "Gospel Harmony — Four Gospels, one story";
+      $(".brand-text small").textContent = "Four Gospels, one story";
+      window.scrollTo(0, 0);
+      return;
+    }
+    const switched = useStory(r.story);
+    viewLibrary.dataset.stale = "1"; // "continue reading" links change as you read
+    document.title = `${H.title} — Gospel Harmony`;
+    const id = r.view !== "guide" && r.id && byId.has(r.id) ? r.id : null;
+    if (r.legacy) history.replaceState(null, "", url(r.view, r.view === "guide" ? r.id : id));
+    if (switched) mode = null; // rebuild the view for the new story
+    setMode(r.view);
+    if (r.view === "guide") {
+      if (!viewGuide.firstChild) viewGuide.innerHTML = DD.guideHTML(H.id);
+      const sec = r.id && document.getElementById("g-" + r.id);
       requestAnimationFrame(() => (sec ? sec.scrollIntoView({ block: "start" }) : window.scrollTo(0, 0)));
-    } else if (view === "compare") {
-      renderCompare(id || currentScene || S.lastId);
+    } else if (r.view === "compare") {
+      renderCompare(id || (currentScene !== P[0].id ? currentScene : null) || S.last[H.id] || H.start);
     } else {
       if (!storyBuilt) buildStory();
       if (id) requestAnimationFrame(() => scrollToScene(id, false));
-      else if (!m && S.lastId && S.lastId !== P[0].id) { /* fresh visit: start at the top (hero) */ }
+      else if (switched || prevMode === "library") window.scrollTo(0, 0);
     }
   }
+  let prevMode = null;
   function setMode(view) {
     if (mode === view) return;
+    prevMode = mode;
     mode = view;
     document.body.classList.toggle("mode-compare", view === "compare");
+    document.body.classList.toggle("mode-guide", view === "guide");
+    document.body.classList.toggle("mode-library", view === "library");
+    viewLibrary.hidden = view !== "library";
     viewStory.hidden = view !== "story";
     viewCompare.hidden = view !== "compare";
     viewGuide.hidden = view !== "guide";
-    document.body.classList.toggle("mode-guide", view === "guide");
     $$(".viewswitch a").forEach((a) => a.classList.toggle("active", a.dataset.nav === view));
     closeOverlays();
     if (DD) DD.close();
@@ -587,7 +732,7 @@
 
   function goTo(id) {
     closeOverlays();
-    if (mode === "guide") { location.hash = "#/story/" + id; return; }
+    if (mode === "guide" || mode === "library") { location.hash = url("story", id); return; }
     if (mode === "compare") renderCompare(id);
     else scrollToScene(id, true);
   }
@@ -602,12 +747,13 @@
     if (t.matches("[data-nav]")) {
       // Carry the current event across views
       e.preventDefault();
-      const id = t.dataset.nav === "guide" ? null : t.dataset.nav === "compare" ? (mode === "story" ? currentScene : cur) : (mode === "compare" ? cur : null);
-      location.hash = `#/${t.dataset.nav}${id ? "/" + id : ""}`;
-      if (t.classList.contains("brand") && mode === "story") window.scrollTo({ top: 0, behavior: "smooth" });
+      const nav = t.dataset.nav;
+      if (nav === "library") { location.hash = "#/"; if (mode === "library") window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+      const id = nav === "guide" ? null : nav === "compare" ? (mode === "story" ? currentScene : cur) : (mode === "compare" ? cur : null);
+      location.hash = url(nav, id);
       return;
     }
-    if (t.id === "btn-contents" || t.matches("[data-open-contents]")) return openDrawer();
+    if (t.id === "btn-contents" || t.matches("[data-open-contents]")) return mode === "library" ? null : openDrawer();
     if (t.id === "btn-settings") {
       const show = settings.hidden;
       closeOverlays();
@@ -662,7 +808,7 @@
     if (e.target.matches("input, textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
     if (mode === "compare" && (e.key === "ArrowRight" || e.key === "j")) { e.preventDefault(); step(1); }
     if (mode === "compare" && (e.key === "ArrowLeft" || e.key === "k")) { e.preventDefault(); step(-1); }
-    if (e.key === "/") {
+    if (e.key === "/" && mode !== "library") {
       const input = mode === "compare" && !mqPhone.matches ? $(".pv-index input", viewCompare) : null;
       e.preventDefault();
       if (input) input.focus(); else { openDrawer(); $("input", drawer).focus(); }
@@ -680,14 +826,19 @@
 
   /* ───────────────────────── Deep dives ───────────────────────── */
   DD = window.makeDeepDive ? window.makeDeepDive({
-    esc, P, byId, GN, versesOf,
-    goScene: (id) => (mode === "story" ? scrollToScene(id, true) : goTo(id)),
-    goGuide: (sec) => { location.hash = "#/guide/" + sec; },
+    esc, P: STORIES.flatMap((st) => st.pericopes), byId: pById, GN, versesOf, stories: STORIES,
+    current: () => (mode === "library" ? null : H && H.id),
+    goScene: (id) => {
+      const p = pById.get(id);
+      if (!p) return;
+      if (p.story !== H.id || mode === "library") { location.hash = url("story", id, storyById.get(p.story)); return; }
+      return mode === "story" ? scrollToScene(id, true) : goTo(id);
+    },
+    goGuide: (story, sec) => { location.hash = url("guide", sec, storyById.get(story) || H); },
   }) : null;
 
   /* ───────────────────────── Start ───────────────────────── */
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   applySettings();
-  buildDaybar();
   route();
 })();

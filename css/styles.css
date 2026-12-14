@@ -711,3 +711,113 @@ body.mode-guide .daybar { display: none; }
 .conn-more summary::-webkit-details-marker { display: none; }
 .conn-more summary::before { content: "+ "; }
 .conn-more[open] summary::before { content: "− "; }
+
+/* ───────────────────────── Library (landing page) ───────────────────────── */
+body.mode-library main { padding-top: var(--top); }
+body.mode-library .daybar, body.mode-library .progress, body.mode-library .viewswitch, body.mode-library #btn-contents { display: none; }
+body.mode-library .brand { margin-left: 4px; }
+
+.library { max-width: 58rem; margin: 0 auto; padding: 0 24px 100px; }
+.lib-hero { text-align: center; padding: 72px 0 44px; max-width: 44rem; margin: 0 auto; }
+.lib-hero .eyebrow { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.lib-hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1.02; margin: 14px 0 10px; letter-spacing: -.015em; }
+.lib-hero .sub { font-family: var(--serif); font-style: italic; font-size: 1.35rem; color: var(--ink-2); margin: 0 0 22px; }
+.lib-hero .lede { font-family: var(--serif); font-size: 1.12rem; line-height: 1.65; color: var(--ink-2); margin: 0 auto 26px; max-width: 38rem; }
+.lib-key { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 18px; font-size: 14px; color: var(--ink-2); }
+.lib-key span { display: inline-flex; align-items: center; gap: 8px; }
+.lib-key i { width: 4px; height: 16px; border-radius: 2px; background: var(--g); }
+.lib-key .lib-key-note { color: var(--muted); font-size: 12.5px; padding-left: 14px; border-left: 1px solid var(--line); }
+
+/* A timeline of Jesus' life: a spine on the left, one card per story */
+.lib-list { list-style: none; margin: 0; padding: 0 0 0 34px; position: relative; }
+.lib-list::before { content: ""; position: absolute; left: 9px; top: 26px; bottom: 26px; width: 2px; background: var(--line); border-radius: 1px; }
+.lib-item { position: relative; margin: 0 0 22px; }
+.lib-dot { position: absolute; left: -31px; top: 26px; width: 14px; height: 14px; border-radius: 50%; background: var(--ink); border: 3px solid var(--bg); box-shadow: 0 0 0 1px var(--line); }
+.lib-item.later .lib-dot { background: var(--bg); box-shadow: 0 0 0 2px var(--line); }
+
+.lib-card {
+  position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: 16px;
+  padding: 22px 24px 20px; box-shadow: var(--shadow); transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.lib-card:not(.soon):hover { transform: translateY(-2px); border-color: var(--muted); box-shadow: 0 2px 4px rgba(60, 40, 20, .08), 0 16px 36px rgba(60, 40, 20, .12); }
+.lib-card:not(.soon):focus-within { border-color: var(--accent); }
+.lib-era { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 650; }
+.lib-card h2 { font-family: var(--serif); font-weight: 550; font-size: clamp(1.6rem, 3.4vw, 2.1rem); line-height: 1.1; margin: 6px 0 8px; letter-spacing: -.01em; }
+.lib-link { text-decoration: none; }
+.lib-link:focus-visible { outline: none; }
+.lib-link::after { content: ""; position: absolute; inset: 0; border-radius: 16px; } /* the whole card opens the story */
+.lib-blurb { font-family: var(--serif); font-size: 1.05rem; line-height: 1.6; color: var(--ink-2); margin: 0 0 16px; max-width: 40rem; }
+.lib-card .map.mini { box-shadow: none; background: var(--bg); border-color: var(--line-2); margin: 0 0 14px; padding: 14px 14px 10px; }
+.lib-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin-bottom: 14px; font-size: 13.5px; color: var(--muted); }
+.lib-stats b { color: var(--ink-2); font-weight: 650; }
+.lib-counts { display: flex; gap: 12px; flex-wrap: wrap; }
+.lib-counts span { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.lib-counts i { width: 8px; height: 8px; border-radius: 2px; background: var(--g); }
+.lib-counts .none { color: var(--muted); font-weight: 500; }
+.lib-counts .none i { background: var(--line); }
+.lib-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.lib-actions a { position: relative; z-index: 1; } /* above the card-wide link */
+.lib-resume { font-size: 14px; font-weight: 600; color: var(--accent); text-decoration: none; margin-left: 4px; }
+.lib-resume:hover { text-decoration: underline; }
+
+.lib-card.soon { background: transparent; box-shadow: none; border-style: dashed; padding: 18px 24px; }
+.lib-card.soon h2 { font-size: 1.35rem; color: var(--ink-2); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.lib-card.soon .lib-blurb { font-size: .98rem; color: var(--muted); margin: 0; }
+.soon-tag { font: 650 11px var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 3px 9px; }
+
+/* The small (non-interactive) harmony map on cards, and Gospels absent from a story */
+.map.mini .map-grid { min-width: 0; }
+.map.mini .map-row { height: 12px; }
+.map.mini .map-cell { min-width: 1px; }
+.map.mini .map-cell:hover { outline: 0; }
+.map-label.none { color: var(--muted); opacity: .7; }
+.map-row.empty { position: relative; }
+.map-row.empty .map-cell { opacity: .55; }
+.map-absent {
+  position: absolute; inset: 0; display: flex; align-items: center; padding-left: 8px;
+  font-size: 11.5px; font-style: italic; color: var(--muted); white-space: nowrap; overflow: hidden; pointer-events: none;
+}
+.map-absent::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--paper) 0, var(--paper) 60%, transparent); opacity: .85; z-index: -1; }
+.map.mini .map-absent::before { background: linear-gradient(90deg, var(--bg) 0, var(--bg) 60%, transparent); }
+.legend .none { opacity: .6; }
+
+/* Story hero: back to the library; end of story: the next one */
+.hero .crumb { display: inline-flex; gap: 6px; align-items: center; font-size: 13.5px; font-weight: 600; color: var(--muted); text-decoration: none; margin-bottom: 18px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; }
+.hero .crumb:hover { color: var(--ink); border-color: var(--muted); }
+.story-next { max-width: 40rem; margin: 40px auto 0; padding: 0 24px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.next-card {
+  display: flex; flex-direction: column; gap: 2px; width: 100%; text-decoration: none; text-align: center;
+  background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; box-shadow: var(--shadow);
+}
+.next-card:hover { border-color: var(--muted); }
+.next-card small { font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 650; }
+.next-card b { font-family: var(--serif); font-size: 1.5rem; font-weight: 550; }
+.next-card span { font-size: 13px; color: var(--muted); }
+
+/* Deep dives across stories */
+.dive-sec h4.ap-story { font: 650 12px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 12px 0 6px; }
+.dive-sec h4.ap-story small { font-weight: 500; letter-spacing: 0; }
+.gx-others { margin-top: 26px; }
+.gx-others summary { cursor: pointer; font: 600 14px var(--sans); color: var(--accent); padding: 8px 2px 12px; }
+
+@media (max-width: 760px) {
+  .library { padding: 0 16px 80px; }
+  .lib-hero { padding: 38px 0 30px; }
+  .lib-hero .sub { font-size: 1.15rem; }
+  .lib-hero .lede { font-size: 1.02rem; }
+  .lib-key .lib-key-note { flex-basis: 100%; border: 0; padding: 0; text-align: center; }
+  .lib-list { padding-left: 22px; }
+  .lib-list::before { left: 4px; }
+  .lib-dot { left: -24px; width: 12px; height: 12px; }
+  .lib-card { padding: 18px 16px 16px; }
+  .lib-card.soon { padding: 16px; }
+  .lib-card .map.mini { padding: 10px 10px 8px; }
+  .map.mini .map-grid { grid-template-columns: 1.6rem 1fr; gap: 5px 6px; }
+  .map.mini .map-row { height: 10px; gap: 1px; }
+  .map.mini .map-row .gap { width: 3px; }
+  .map-absent { font-size: 10.5px; }
+  .lib-actions .btn { padding: 9px 14px; font-size: 14px; }
+}
+@media (max-width: 520px) {
+  body.mode-library .brand-text { display: flex; }
+}

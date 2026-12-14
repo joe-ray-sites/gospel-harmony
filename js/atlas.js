@@ -9,6 +9,7 @@
   const maps = {
     city: { n: 31.7872, s: 31.7655, w: 35.2245, e: 35.2650, minW: 820, unit: "m" },
     region: { n: 33.02, s: 31.55, w: 34.55, e: 35.78, minW: 38000, unit: "km" },
+    levant: { n: 33.35, s: 29.75, w: 29.75, e: 36.55, minW: 60000, unit: "km" },
   };
 
   /* ───────────── Points ─────────────
@@ -50,6 +51,27 @@
     jordan: { map: "region", lat: 32.30, lng: 35.60, name: "Jordan R.", kind: "label", rot: 80 },
     "dead-sea": { map: "region", lat: 31.62, lng: 35.62, name: "Dead Sea", kind: "label" },
     "great-sea": { map: "region", lat: 32.15, lng: 34.62, name: "Mediterranean Sea", kind: "label", rot: -72 },
+
+    // Egypt to Galilee (the birth and childhood story)
+    "nazareth-l": { map: "levant", lat: 32.701, lng: 35.303, name: "Nazareth", term: "nazareth", lab: "r" },
+    "jerusalem-l": { map: "levant", lat: 31.778, lng: 35.235, name: "Jerusalem", term: "jerusalem", lab: "r" },
+    bethlehem: { map: "levant", lat: 31.705, lng: 35.202, name: "Bethlehem", term: "bethlehem", lab: "l" },
+    "ein-karem": { map: "levant", lat: 31.768, lng: 35.162, name: "Ein Karem", sub: "traditional home of Zechariah", term: "hill-country", lab: "l", minor: true },
+    herodium: { map: "levant", lat: 31.666, lng: 35.241, name: "Herodium", sub: "Herod’s fortress and tomb", lab: "r", minor: true },
+    "rachel-tomb": { map: "levant", lat: 31.719, lng: 35.202, name: "Rachel’s Tomb", sub: "traditional site", term: "rachel", lab: "l", minor: true },
+    ramah: { map: "levant", lat: 31.850, lng: 35.230, name: "Ramah", term: "ramah", lab: "r", minor: true },
+    jericho: { map: "levant", lat: 31.856, lng: 35.460, name: "Jericho", sub: "where Herod died", lab: "r", minor: true },
+    egypt: { map: "levant", lat: 30.55, lng: 31.45, name: "Egypt", sub: "the Nile Delta", term: "egypt", lab: "b" },
+    alexandria: { map: "levant", lat: 31.20, lng: 29.92, name: "Alexandria", lab: "b", minor: true },
+    east: { map: "levant", lat: 31.95, lng: 36.50, kind: "none", name: "" },
+    "east-l": { map: "levant", lat: 32.28, lng: 36.15, name: "THE EAST", term: "magi", kind: "label" },
+    "galilee-l": { map: "levant", lat: 32.98, lng: 34.95, name: "GALILEE", term: "galilee", kind: "label" },
+    "judea-l": { map: "levant", lat: 31.40, lng: 34.95, name: "JUDEA", term: "judea", kind: "label" },
+    "samaria-l": { map: "levant", lat: 32.25, lng: 35.02, name: "SAMARIA", kind: "label" },
+    "sinai-l": { map: "levant", lat: 30.15, lng: 33.75, name: "SINAI", kind: "label" },
+    "nile-l": { map: "levant", lat: 30.30, lng: 30.75, name: "Nile", kind: "label", rot: -60 },
+    "med-l": { map: "levant", lat: 32.40, lng: 32.60, name: "Mediterranean Sea", kind: "label" },
+    "dead-sea-l": { map: "levant", lat: 31.35, lng: 35.62, name: "Dead Sea", kind: "label", lab: "r" },
   };
 
   /* ───────────── Journeys ───────────── */
@@ -88,8 +110,28 @@
     },
   };
 
+  journeys.birth = {
+    map: "levant", name: "The birth and childhood of Jesus",
+    steps: [
+      { from: "nazareth-l", to: "ein-karem", via: [[32.42, 35.13], [32.10, 35.08], [31.88, 35.10]], label: "Mary hurries to the hill country of Judah to visit Elizabeth", scene: "visitation" },
+      { from: "nazareth-l", to: "bethlehem", via: [[32.40, 35.30], [32.05, 35.27], [31.88, 35.24]], label: "For the census, Joseph and Mary go up from Nazareth to Bethlehem", scene: "born-in-bethlehem", time: "c. 6–5 BC" },
+      { from: "bethlehem", to: "jerusalem-l", via: [], label: "After forty days, the child is presented in the temple", scene: "presentation" },
+      { from: "bethlehem", to: "egypt", via: [[31.55, 34.75], [31.28, 34.25], [31.10, 33.40], [31.00, 32.50], [30.80, 31.95]], label: "Warned in a dream, Joseph takes the family to Egypt by night", scene: "flight" },
+      { from: "egypt", to: "nazareth-l", via: [[30.95, 32.10], [31.12, 33.20], [31.45, 34.35], [32.10, 34.82], [32.55, 34.98]], label: "After Herod dies, they return and settle in Nazareth, avoiding Judea", scene: "return", time: "after 4 BC" },
+      { from: "nazareth-l", to: "jerusalem-l", via: [[32.48, 35.56], [32.05, 35.53], [31.86, 35.45]], label: "At twelve, Jesus goes up to Jerusalem for the Passover", scene: "boy-in-temple", time: "c. AD 7–8" },
+    ],
+  };
+  journeys.magi = {
+    map: "levant", name: "The magi", alt: true,
+    steps: [
+      { from: "east", to: "jerusalem-l", via: [[31.90, 35.95]], label: "Magi from the east arrive in Jerusalem, asking for the newborn king", scene: "magi" },
+      { from: "jerusalem-l", to: "bethlehem", via: [], label: "Sent on by Herod, they follow the star to Bethlehem", scene: "magi" },
+    ],
+  };
+
   /* ───────────── What each deep dive shows ───────────── */
   const P = (k) => ["passion", k];
+  const B = (k) => ["birth", k];
   const focus = {
     jerusalem: { map: "city", points: ["temple", "praetorium", "golgotha", "gethsemane", "upper-room", "high-priest-house", "mount-of-olives"], journeys: ["passion"] },
     temple: { map: "city", points: ["temple", "antonia", "treasury", "praetorium", "mount-of-olives"], journeys: ["entry"], steps: [["entry", 1]] },
@@ -109,7 +151,7 @@
     emmaus: { map: "region", points: ["jerusalem", "emmaus", "motza"], journeys: ["after"], steps: [["after", 0]] },
     galilee: { map: "region", points: ["galilee", "nazareth", "sea-of-tiberias", "tiberias", "jerusalem"], journeys: ["after"], steps: [["after", 1]] },
     "sea-of-tiberias": { map: "region", points: ["sea-of-tiberias", "tiberias", "nazareth", "jerusalem"], journeys: ["after"], steps: [["after", 1]] },
-    nazareth: { map: "region", points: ["nazareth", "sepphoris", "sea-of-tiberias", "jerusalem"], journeys: [] },
+    nazareth: { map: "levant", points: ["nazareth-l", "jerusalem-l", "bethlehem", "egypt"], journeys: ["birth"], steps: [B(1), B(4), B(5)] },
     judea: { map: "region", points: ["judea", "jerusalem", "caesarea", "emmaus"], journeys: [] },
 
     // People & things tied to places
@@ -138,6 +180,26 @@
     "purple-robe": { map: "city", points: ["praetorium", "gabbatha"], journeys: ["passion"], steps: [P(4)] },
     "thirty-silver": { map: "city", points: ["temple", "field-of-blood"], journeys: [] },
     "temple-veil": { map: "city", points: ["temple", "golgotha"], journeys: [] },
+
+    // The birth and childhood story
+    bethlehem: { map: "levant", points: ["bethlehem", "jerusalem-l", "herodium", "rachel-tomb"], journeys: ["birth", "magi"], steps: [B(1), B(2), B(3)] },
+    egypt: { map: "levant", points: ["egypt", "alexandria", "bethlehem", "nazareth-l"], journeys: ["birth"], steps: [B(3), B(4)] },
+    "hill-country": { map: "levant", points: ["ein-karem", "jerusalem-l", "bethlehem", "nazareth-l"], journeys: ["birth"], steps: [B(0)] },
+    ramah: { map: "levant", points: ["ramah", "rachel-tomb", "bethlehem", "jerusalem-l"], journeys: [] },
+    rachel: { map: "levant", points: ["rachel-tomb", "ramah", "bethlehem", "jerusalem-l"], journeys: [] },
+    joseph: { map: "levant", points: ["nazareth-l", "bethlehem", "egypt"], journeys: ["birth"], steps: [B(1), B(3), B(4)] },
+    "mary-mother": { map: "levant", points: ["nazareth-l", "ein-karem", "bethlehem", "jerusalem-l"], journeys: ["birth"], steps: [B(0), B(1), B(5)] },
+    elizabeth: { map: "levant", points: ["ein-karem", "jerusalem-l", "nazareth-l"], journeys: ["birth"], steps: [B(0)] },
+    zechariah: { map: "city", points: ["temple", "treasury"], journeys: [] },
+    simeon: { map: "city", points: ["temple", "treasury"], journeys: [] },
+    anna: { map: "city", points: ["temple", "treasury"], journeys: [] },
+    magi: { map: "levant", points: ["east", "jerusalem-l", "bethlehem"], journeys: ["magi"] },
+    star: { map: "levant", points: ["east", "jerusalem-l", "bethlehem"], journeys: ["magi"] },
+    "magi-gifts": { map: "levant", points: ["east", "jerusalem-l", "bethlehem"], journeys: ["magi"] },
+    "herod-great": { map: "levant", points: ["jerusalem-l", "bethlehem", "herodium", "jericho"], journeys: ["magi"] },
+    archelaus: { map: "levant", points: ["jerusalem-l", "nazareth-l", "egypt"], journeys: ["birth"], steps: [B(4)] },
+    shepherds: { map: "levant", points: ["bethlehem", "jerusalem-l", "herodium"], journeys: [] },
+    census: { map: "levant", points: ["nazareth-l", "bethlehem"], journeys: ["birth"], steps: [B(1)] },
   };
 
   /* ───────────── Geography (lat, lng) ───────────── */
@@ -160,6 +222,21 @@
     galileeSea: [[32.89, 35.60], [32.88, 35.64], [32.84, 35.65], [32.78, 35.64], [32.72, 35.59], [32.70, 35.57], [32.75, 35.54], [32.81, 35.52], [32.86, 35.53], [32.88, 35.56]],
     jordan: [[32.70, 35.57], [32.60, 35.56], [32.45, 35.575], [32.30, 35.55], [32.12, 35.535], [31.95, 35.52], [31.85, 35.545], [31.765, 35.56]],
     deadSea: [[31.765, 35.555], [31.745, 35.475], [31.60, 35.465], [31.50, 35.45], [31.50, 35.58], [31.70, 35.585], [31.765, 35.565]],
+  };
+
+  // Egypt to Galilee. Water lies north and west of the coast; the Nile splits below Cairo into its two main branches.
+  const levant = {
+    coast: [[33.40, 35.27], [33.27, 35.19], [33.10, 35.10], [32.92, 35.07], [32.83, 34.98], [32.70, 34.93], [32.50, 34.89], [32.32, 34.85], [32.08, 34.77],
+      [31.95, 34.70], [31.80, 34.63], [31.67, 34.56], [31.52, 34.43], [31.32, 34.22], [31.18, 33.95], [31.13, 33.80], [31.10, 33.40], [31.12, 33.10],
+      [31.05, 32.75], [31.10, 32.45], [31.27, 32.30], [31.45, 32.05], [31.52, 31.84], [31.48, 31.55], [31.60, 31.10], [31.55, 30.80], [31.46, 30.37],
+      [31.38, 30.15], [31.25, 30.05], [31.20, 29.92], [31.05, 29.60]],
+    sea: [[31.05, 28.50], [34.50, 28.50], [34.50, 35.40]],
+    suez: [[29.97, 32.55], [29.75, 32.42], [29.40, 32.45], [29.40, 32.85], [29.75, 32.66], [29.97, 32.59]],
+    nile: [
+      [[29.60, 31.26], [29.85, 31.25], [30.05, 31.23], [30.20, 31.15]],
+      [[30.20, 31.15], [30.45, 30.95], [30.75, 30.78], [31.05, 30.55], [31.25, 30.45], [31.46, 30.37]],
+      [[30.20, 31.15], [30.50, 31.22], [30.80, 31.27], [31.05, 31.40], [31.30, 31.65], [31.52, 31.84]],
+    ],
   };
 
   /* ───────────── Projection ───────────── */
@@ -215,7 +292,7 @@
       vy = Math.max(0, Math.min(pr.H - vh, vy));
     }
     const u = vw / (opts.px || 460); // one screen pixel, given the width the map will be shown at
-    const zoomed = mapId === "city" ? vw < 2200 : vw < 90000;
+    const zoomed = mapId === "city" ? vw < 2200 : vw < (mapId === "levant" ? 150000 : 90000);
     const fs = 12.5 * u;
 
     const out = [];
@@ -254,6 +331,12 @@
         const [lx, ly] = pr.xy(31.7744, 35.2312);
         out.push(`<text x="${f(lx)}" y="${f(ly)}" class="area-label" font-size="${f(fs * 0.8)}">UPPER CITY</text>`);
       }
+    } else if (mapId === "levant") {
+      out.push(`<path d="${pathOf(pr, levant.coast.concat(levant.sea), true)}" fill="var(--water)"/>`);
+      out.push(`<path d="${pathOf(pr, levant.coast, false)}" fill="none" stroke="var(--water-line)" stroke-width="${f(1.5 * u)}"/>`);
+      out.push(`<path d="${pathOf(pr, levant.suez, true)}" fill="var(--water)" stroke="var(--water-line)" stroke-width="${f(1.2 * u)}"/>`);
+      [region.galileeSea, region.deadSea].forEach((poly) => out.push(`<path d="${pathOf(pr, poly, true)}" fill="var(--water)" stroke="var(--water-line)" stroke-width="${f(1.2 * u)}"/>`));
+      [region.jordan, ...levant.nile].forEach((line) => out.push(`<path d="${smoothPath(line.map(([a, b]) => pr.xy(a, b)))}" fill="none" stroke="var(--water-line)" stroke-width="${f(1.8 * u)}"/>`));
     } else {
       out.push(`<path d="${pathOf(pr, region.coast, false)}L${f(-pr.W)} ${f(pr.H * 2)}L${f(-pr.W)} ${f(-pr.H)}Z" fill="var(--water)"/>`);
       out.push(`<path d="${pathOf(pr, region.coast, false)}" fill="none" stroke="var(--water-line)" stroke-width="${f(1.5 * u)}"/>`);
@@ -289,7 +372,7 @@
     const focusSet = new Set(opts.points || []);
     Object.entries(points).forEach(([k, p]) => {
       if (p.map !== mapId) return;
-      if (p.minor && !focusSet.has(k)) return;
+      if (p.kind === "none" || (p.minor && !focusSet.has(k))) return;
       const [x, y] = pr.xy(p.lat, p.lng);
       if (x < vx - vw * 0.05 || x > vx + vw * 1.05 || y < vy - vh * 0.05 || y > vy + vh * 1.05) return;
       const isF = focusSet.has(k) && (opts.highlight || []).includes(k);
@@ -323,7 +406,7 @@
     out.push(stepNums.join(""));
 
     // Scale bar + north
-    const sb = mapId === "city" ? (vw > 2500 ? 500 : 200) : (vw > 120000 ? 20000 : 10000);
+    const sb = mapId === "city" ? (vw > 2500 ? 500 : 200) : [10000, 20000, 50000, 100000, 200000].filter((n) => n <= vw / 5).pop() || 10000;
     const sx = vx + vw - 30 * u - sb, sy = vy + vh - 22 * u;
     out.push(`<g class="scale"><line x1="${f(sx)}" y1="${f(sy)}" x2="${f(sx + sb)}" y2="${f(sy)}" stroke-width="${f(2 * u)}"/>
       <text x="${f(sx + sb / 2)}" y="${f(sy - 6 * u)}" font-size="${f(fs * 0.7)}" text-anchor="middle">${m.unit === "m" ? sb + " m" : sb / 1000 + " km"}</text></g>`);

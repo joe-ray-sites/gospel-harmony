@@ -1,4 +1,4 @@
-window.GLOSSARY_IMAGES = {
+window.GLOSSARY_IMAGES = Object.assign(window.GLOSSARY_IMAGES || {}, {
   "praetorium": {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Jerusalem_Modell_BW_10.JPG/960px-Jerusalem_Modell_BW_10.JPG",
     page: "https://commons.wikimedia.org/wiki/File:Jerusalem_Modell_BW_10.JPG",
@@ -255,4 +255,4 @@ window.GLOSSARY_IMAGES = {
     credit: "James Tissot",
     license: "Public domain",
   },
-};
+});

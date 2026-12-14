@@ -1,4 +1,4 @@
-// Fetches the Berean Standard Bible (public domain) passion-week chapters
+// Fetches the Berean Standard Bible (public domain) chapters used by the stories
 // and writes them to data/text.js as a plain global (works from file://).
 // Run: node tools/fetch-text.mjs
 import { writeFileSync } from "node:fs";
@@ -6,16 +6,18 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const RANGES = { MAT: [21, 28], MRK: [11, 16], LUK: [19, 24], JHN: [11, 21] };
+// Chapter ranges per book (one entry per story's span): birth & childhood, then the Passion Week.
+const RANGES = { MAT: [[1, 2], [21, 28]], MRK: [[11, 16]], LUK: [[1, 3], [19, 24]], JHN: [[1, 1], [11, 21]] };
 const KEY = { MAT: "mt", MRK: "mk", LUK: "lk", JHN: "jn" };
 // Small typographic fixes: a continued speech that starts a new paragraph gets its opening quote.
 const FIXES = { "lk 22:31": (s) => "“" + s };
 
 const out = {};
-for (const [book, [from, to]] of Object.entries(RANGES)) {
+const chapters = (spans) => spans.flatMap(([a, b]) => Array.from({ length: b - a + 1 }, (_, i) => a + i));
+for (const [book, spans] of Object.entries(RANGES)) {
   const k = KEY[book];
   out[k] = {};
-  for (let ch = from; ch <= to; ch++) {
+  for (const ch of chapters(spans)) {
     const res = await fetch(`https://bible.helloao.org/api/BSB/${book}/${ch}.json`);
     if (!res.ok) throw new Error(`${book} ${ch}: ${res.status}`);
     const j = await res.json();
