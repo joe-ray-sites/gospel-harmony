@@ -561,14 +561,38 @@
   /* ───────────────────────── Library (landing page) ───────────────────────── */
   const viewLibrary = $("#view-library");
   // Parts of Jesus' life not yet added, shown in their place on the timeline
+  // The three acts of the library's timeline; stories name theirs with `act`.
+  const ACTS = [
+    { id: "beginnings", kicker: "Act I", title: "Beginnings", era: "c. 7 BC – AD 8" },
+    { id: "ministry", kicker: "Act II", title: "The Ministry", era: "c. AD 27–30",
+      note: "About three years. John's Gospel counts three Passovers (John 2:13, 6:4, 11:55); the first three Gospels follow Jesus from Galilee to Jerusalem." },
+    { id: "passion", kicker: "Act III", title: "The Last Week", era: "c. AD 30" },
+  ];
   const LATER = [
-    { order: 2, title: "The Public Ministry", era: "c. AD 27–30 · Galilee & Judea",
-      blurb: "John the Baptist, the baptism and temptation, the calling of the Twelve, the Sermon on the Mount, the parables and miracles, and the road to Jerusalem." },
+    { act: "ministry", order: 30, title: "The Kingdom Comes to Galilee", blurb: "Fishermen called, a day in Capernaum, healings, Levi, the Sabbath, the Twelve chosen" },
+    { act: "ministry", order: 40, title: "The Sermon on the Mount", blurb: "Matthew 5–7 beside Luke's Sermon on the Plain" },
+    { act: "ministry", order: 50, title: "Parables and Power", blurb: "Parables by the sea, the storm stilled, Jairus' daughter, the Twelve sent out" },
+    { act: "ministry", order: 60, title: "“Who Do You Say I Am?”", blurb: "The 5,000 fed, Peter's confession, the Transfiguration" },
+    { act: "ministry", order: 70, title: "At the Feasts in Jerusalem", blurb: "Tabernacles, the man born blind, the Good Shepherd" },
+    { act: "ministry", order: 80, title: "The Road to Jerusalem", blurb: "The Good Samaritan, the prodigal son, Zacchaeus, Lazarus raised" },
   ];
   function libraryHTML() {
-    const items = STORIES.map((st) => ({ st, order: st.order || 0 }))
-      .concat(LATER.filter((l) => !STORIES.some((st) => st.order === l.order)).map((l) => ({ later: l, order: l.order })))
+    const pending = LATER.filter((l) => !STORIES.some((st) => st.order === l.order));
+    const items = STORIES.map((st) => ({ st, order: st.order || 0, act: st.act }))
+      .concat(pending.map((l) => ({ later: l, order: l.order, act: l.act })))
       .sort((a, b) => a.order - b.order);
+    // Runs of stories not yet written become one "still to come" card
+    const rows = [];
+    items.forEach((it) => {
+      const prev = rows[rows.length - 1];
+      if (it.later && prev && prev.laters && prev.act === it.act) prev.laters.push(it.later);
+      else rows.push(it.later ? { laters: [it.later], act: it.act } : it);
+    });
+    // "Story 2 of 7 · " within an act that has several stories
+    const seq = (st) => {
+      const inAct = items.filter((x) => x.act === st.act);
+      return inAct.length > 1 ? `Story ${inAct.findIndex((x) => x.st === st) + 1} of ${inAct.length} · ` : "";
+    };
     const card = (st) => {
       const n = st.pericopes.length;
       const counts = GOS.map((g) => {
@@ -581,7 +605,7 @@
       return `<li class="lib-item">
         <span class="lib-dot" aria-hidden="true"></span>
         <article class="lib-card">
-          <div class="lib-era">${esc(st.era)}</div>
+          <div class="lib-era">${seq(st)}${esc(st.era)}</div>
           <h2><a class="lib-link" href="#/${st.id}">${esc(st.title)}</a></h2>
           <p class="lib-blurb">${esc(st.blurb)}</p>
           ${harmonyMapHTML(st)}
@@ -597,14 +621,21 @@
         </article>
       </li>`;
     };
-    const later = (l) => `<li class="lib-item later">
+    const later = (ls) => `<li class="lib-item later">
         <span class="lib-dot" aria-hidden="true"></span>
         <div class="lib-card soon">
-          <div class="lib-era">${esc(l.era)}</div>
-          <h2>${esc(l.title)} <span class="soon-tag">Coming later</span></h2>
-          <p class="lib-blurb">${esc(l.blurb)}</p>
+          <h2>Still to come <span class="soon-tag">${ls.length} ${ls.length > 1 ? "stories" : "story"}</span></h2>
+          <ol class="soon-list">${ls.map((l) => `<li><i>${items.filter((x) => x.act === l.act).findIndex((x) => x.later === l) + 1}</i><b>${esc(l.title)}</b><span>${esc(l.blurb)}</span></li>`).join("")}</ol>
         </div>
       </li>`;
+    const actHead = (a) => `<li class="lib-act"><span class="lib-act-mark" aria-hidden="true"></span>
+        <div><span class="lib-act-kicker">${esc(a.kicker)} · ${esc(a.era)}</span><h2 class="lib-act-title">${esc(a.title)}</h2>${a.note ? `<p class="lib-act-note">${esc(a.note)}</p>` : ""}</div></li>`;
+    let lastAct = null;
+    const list = rows.map((r) => {
+      let h = "";
+      if (r.act !== lastAct) { lastAct = r.act; const a = ACTS.find((x) => x.id === r.act); if (a) h += actHead(a); }
+      return h + (r.st ? card(r.st) : later(r.laters));
+    }).join("");
     const events = STORIES.reduce((n, st) => n + st.pericopes.length, 0);
     return `<div class="library">
       <section class="lib-hero">
@@ -615,7 +646,7 @@
           with every account side by side and deep dives on the people, places, and customs along the way. Choose a story to begin.</p>
         <div class="lib-key">${GOS.map((g) => `<span class="g-${g}"><i></i>${GN[g].name}</span>`).join("")}<span class="lib-key-note">${STORIES.length} stories · ${events} events</span></div>
       </section>
-      <ol class="lib-list">${items.map((it) => (it.st ? card(it.st) : later(it.later))).join("")}</ol>
+      <ol class="lib-list">${list}</ol>
       <footer class="colophon">Scripture text: ${esc(TRANSLATION)}. In the small maps, each column is one event and each row is a Gospel: a colored mark means that Gospel tells it.</footer>
     </div>`;
   }

@@ -341,9 +341,37 @@
       { a: "herod-great", b: "magi", text: "Herod met the magi secretly and sent them to Bethlehem to find the child. When they did not return, he ordered the killing of its boys (Matthew 2:7–16)." },
       { a: "archelaus", b: "joseph", text: "Hearing that Archelaus ruled Judea, Joseph was afraid to go there and settled in Nazareth in Galilee instead (Matthew 2:22–23)." },
     ];
+    // Luke 3:1–2 names the rulers when John began to preach
+    const POWER_FORERUNNER = [
+      { key: "rome", title: "Rome", sub: "The empire", nodes: [
+        { id: "caesar", note: "Emperor Tiberius, AD 14–37", key: true },
+        { arrow: "appointed" },
+        { id: "pilate", note: "Prefect of Judea, AD 26–36" },
+      ] },
+      { key: "herod", title: "Herod’s sons & neighbors", sub: "Client rulers under Rome", nodes: [
+        { id: "herod-antipas", note: "Tetrarch of Galilee & Perea, 4 BC–AD 39", key: true, also: ["herodias"] },
+        { arrow: "brother of" },
+        { id: "philip-tetrarch", note: "Tetrarch of Iturea & Trachonitis, 4 BC–AD 34", also: ["lysanias"] },
+      ] },
+      { key: "temple", title: "Temple & council", sub: "Jewish self-rule, by Rome’s leave", nodes: [
+        { id: "annas", note: "High priest AD 6–15; head of the priestly family", key: true },
+        { arrow: "father-in-law of" },
+        { id: "caiaphas", note: "High priest AD 18–36", key: true },
+        { arrow: "sent to question John" },
+        { id: "levites", note: "Priests and Levites from Jerusalem", also: ["pharisees", "sadducees"] },
+      ] },
+    ];
+    const LINKS_FORERUNNER = [
+      { a: "caesar", b: "pilate", text: "Luke dates the word of God coming to John by Tiberius’ fifteenth year and Pilate’s governorship (Luke 3:1)." },
+      { a: "herod-antipas", b: "john-baptist", text: "John rebuked Herod over Herodias, his brother’s wife, and Herod locked him in prison (Luke 3:19–20)." },
+      { a: "levites", b: "john-baptist", text: "The Jerusalem authorities sent priests and Levites to ask John who he was: the Christ, Elijah, or the Prophet? (John 1:19–28)." },
+      { a: "pharisees", b: "john-baptist", text: "When Pharisees and Sadducees came for his baptism, John called them a “brood of vipers” (Matthew 3:7)." },
+      { a: "nicodemus", b: "pharisees", text: "Nicodemus, a Pharisee and “a ruler of the Jews,” came to Jesus by night (John 3:1–2)." },
+    ];
     const POWERS = {
       passion: { cols: POWER_PASSION, links: LINKS_PASSION },
       birth: { cols: POWER_BIRTH, links: LINKS_BIRTH },
+      forerunner: { cols: POWER_FORERUNNER, links: LINKS_FORERUNNER },
     };
     const powerIds = (pw) => {
       const ids = new Set();
@@ -361,7 +389,8 @@
 
     function nodeBtn(id, cls) {
       const e = E.get(id);
-      return e ? `<button class="${cls || "pnode"}" data-term="${id}">${esc(e.name)}</button>` : `<span class="${cls || "pnode"}">${esc(id)}</span>`;
+      const plain = id.replace(/-/g, " ").replace(/^\w/, (c) => c.toUpperCase()); // an entry not written yet
+      return e ? `<button class="${cls || "pnode"}" data-term="${id}">${esc(e.name)}</button>` : `<span class="${cls || "pnode"}">${esc(plain)}</span>`;
     }
     function powerHTML(sid) {
       const pw = POWERS[sid];
@@ -462,44 +491,66 @@
         </section>
       </div>`;
     }
-    function guideBirth() {
+    // A story's Guide: journeys on a map, who held power, and the index. Passion Week has its own (guidePassion).
+    const GUIDES = {
+      birth: {
+        lede: "Who were Zechariah and Elizabeth, the magi and King Herod? Where were Bethlehem and Nazareth, and what did a census or a manger mean in the last years BC?",
+        journeys: {
+          intro: "The story covers more ground than it seems: from Galilee to the Judean hills and Bethlehem, down to Egypt and back, and up to Jerusalem for the feasts. The roads are approximate; the Gospels name the towns but not the routes. Select a place to read more.",
+          map: "levant", journeys: ["birth", "magi"], points: ["nazareth-l", "bethlehem", "jerusalem-l", "egypt", "east"], pad: 1.12, steps: "birth",
+          label: "Map of the journeys in the birth and childhood of Jesus",
+          note: "Dashed: the magi’s journey. Matthew says only that they came “from the east.”",
+        },
+        power: "Jesus was born in the last years of Herod the Great, a client king who held his throne by Rome’s favor. Above him stood the emperor Augustus; beside him, the priests who ran the temple. By the time the family came back from Egypt, Herod was dead and his kingdom divided among his sons.",
+      },
+      forerunner: {
+        lede: "Who was John the Baptist, and why did crowds walk into the wilderness to hear him? Where were Cana, Capernaum and Jacob’s well, and what did baptism, a wedding or a Samaritan mean around AD 28?",
+        journeys: {
+          intro: "In this first year Jesus crosses the land several times: down the Jordan Valley to John, into the wilderness, home to Galilee, up to Jerusalem for Passover, and back north through Samaria. The routes are approximate. Select a place to read more.",
+          map: "region", journeys: ["forerunner"], points: ["nazareth", "capernaum", "bethany-beyond", "jerusalem", "jacobs-well", "temptation"], pad: 1.25, steps: "forerunner",
+          label: "Map of Jesus’ journeys in the first year of His ministry",
+        },
+        power: "Luke dates the moment John began to preach by naming seven rulers, from the emperor in Rome to the high priests in Jerusalem. Between them they show how the land was divided: a Roman governor in Judea, Herod’s sons in Galilee and the north, and a priestly family running the temple.",
+      },
+    };
+    function guideStandard(sid) {
+      const g = GUIDES[sid];
       const fit = (n) => Math.min(n, window.innerWidth - 34);
+      const j = g.journeys;
       return `<div class="guide">
         <section class="g-hero">
           <div class="eyebrow">Deep dives</div>
           <h1>People, Places &amp; Things</h1>
-          <p class="lede">Who were Zechariah and Elizabeth, the magi and King Herod? Where were Bethlehem and Nazareth, and what did a census or a manger mean in the last years BC?
+          <p class="lede">${esc(g.lede)}
           Throughout the story, <span class="term demo">underlined words</span> open a deep dive. Here is all of it in one place.</p>
-          <nav class="g-jump">${jump("birth", [["journeys", "The journeys"], ["power", "Who held power"], ["index", "Index"]])}</nav>
+          <nav class="g-jump">${jump(sid, [["journeys", "The journeys"], ["power", "Who held power"], ["index", "Index"]])}</nav>
         </section>
 
         <section class="g-block" id="g-journeys">
           <h2>The journeys</h2>
-          <p class="g-intro">The story covers more ground than it seems: from Galilee to the Judean hills and Bethlehem, down to Egypt and back, and up to Jerusalem for the feasts.
-          The roads are approximate; the Gospels name the towns but not the routes. Select a place to read more.</p>
+          <p class="g-intro">${esc(j.intro)}</p>
           <div class="g-route region">
-            <div class="g-map">${A.svg("levant", { journeys: ["birth", "magi"], points: ["nazareth-l", "bethlehem", "jerusalem-l", "egypt", "east"], px: fit(560), pad: 1.12, label: "Map of the journeys in the birth and childhood of Jesus" })}
-              <p class="map-note"><i class="dash"></i> Dashed: the magi’s journey. Matthew says only that they came “from the east.”</p></div>
-            ${stepsListHTML("birth")}
+            <div class="g-map">${A.svg(j.map, { journeys: j.journeys, points: j.points, px: fit(560), pad: j.pad, label: j.label })}
+              ${j.note ? `<p class="map-note"><i class="dash"></i> ${esc(j.note)}</p>` : ""}</div>
+            ${stepsListHTML(j.steps)}
           </div>
         </section>
 
         <section class="g-block" id="g-power">
           <h2>Who held power</h2>
-          <p class="g-intro">Jesus was born in the last years of Herod the Great, a client king who held his throne by Rome’s favor. Above him stood the emperor Augustus; beside him, the priests who ran the temple.
-          By the time the family came back from Egypt, Herod was dead and his kingdom divided among his sons.</p>
-          ${powerHTML("birth")}
+          <p class="g-intro">${esc(g.power)}</p>
+          ${powerHTML(sid)}
         </section>
 
         <section class="g-block" id="g-index">
           <h2>Index</h2>
-          ${indexHTML("birth")}
+          ${indexHTML(sid)}
         </section>
       </div>`;
     }
     const jump = (sid, items) => items.map(([k, t]) => `<a href="#/${sid}/guide/${k}">${t}</a>`).join("");
     function guideHTML(sid) {
-      return sid === "birth" ? guideBirth() : guidePassion();
+      return GUIDES[sid] ? guideStandard(sid) : guidePassion();
     }
     function filterGuide(root) {
       const q = ($(".gx-search", root).value || "").trim().toLowerCase();

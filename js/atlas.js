@@ -52,6 +52,16 @@
     "dead-sea": { map: "region", lat: 31.62, lng: 35.62, name: "Dead Sea", kind: "label" },
     "great-sea": { map: "region", lat: 32.15, lng: 34.62, name: "Mediterranean Sea", kind: "label", rot: -72 },
 
+    // The Forerunner (first year of the ministry)
+    "bethany-beyond": { map: "region", lat: 31.837, lng: 35.551, name: "Bethany beyond the Jordan", sub: "traditional baptism site", term: "bethany-beyond", lab: "l" },
+    temptation: { map: "region", lat: 31.700, lng: 35.360, name: "Wilderness", sub: "the temptation", term: "wilderness", lab: "b" },
+    cana: { map: "region", lat: 32.746, lng: 35.342, name: "Cana", term: "cana", lab: "r" },
+    capernaum: { map: "region", lat: 32.881, lng: 35.575, name: "Capernaum", term: "capernaum", lab: "l" },
+    bethsaida: { map: "region", lat: 32.910, lng: 35.630, name: "Bethsaida", term: "bethsaida", lab: "r", minor: true },
+    "jacobs-well": { map: "region", lat: 32.209, lng: 35.285, name: "Jacob’s Well", sub: "Sychar", term: "jacobs-well", lab: "r" },
+    gerizim: { map: "region", lat: 32.199, lng: 35.273, name: "Mount Gerizim", term: "mount-gerizim", lab: "l", minor: true },
+    aenon: { map: "region", lat: 32.380, lng: 35.530, name: "Aenon near Salim", sub: "one proposed site", term: "aenon", lab: "l", minor: true },
+
     // Egypt to Galilee (the birth and childhood story)
     "nazareth-l": { map: "levant", lat: 32.701, lng: 35.303, name: "Nazareth", term: "nazareth", lab: "r" },
     "jerusalem-l": { map: "levant", lat: 31.778, lng: 35.235, name: "Jerusalem", term: "jerusalem", lab: "r" },
@@ -121,6 +131,18 @@
       { from: "nazareth-l", to: "jerusalem-l", via: [[32.48, 35.56], [32.05, 35.53], [31.86, 35.45]], label: "At twelve, Jesus goes up to Jerusalem for the Passover", scene: "boy-in-temple", time: "c. AD 7–8" },
     ],
   };
+  journeys.forerunner = {
+    map: "region", name: "The first year of the ministry",
+    steps: [
+      { from: "nazareth", to: "bethany-beyond", via: [[32.55, 35.47], [32.15, 35.475], [31.95, 35.50]], label: "Jesus comes from Nazareth to be baptized by John in the Jordan", scene: "baptism" },
+      { from: "bethany-beyond", to: "temptation", via: [[31.77, 35.45]], label: "The Spirit leads Him into the wilderness for forty days", scene: "temptation" },
+      { from: "bethany-beyond", to: "cana", via: [[32.00, 35.65], [32.40, 35.665], [32.60, 35.60], [32.655, 35.50], [32.71, 35.40]], label: "With His first disciples, north to a wedding at Cana", scene: "water-into-wine" },
+      { from: "cana", to: "capernaum", via: [[32.82, 35.45]], label: "Down to Capernaum for a few days", scene: "capernaum-stay" },
+      { from: "capernaum", to: "jerusalem", via: [[32.62, 35.565], [32.10, 35.555], [31.90, 35.48], [31.83, 35.36]], label: "Up to Jerusalem for the Passover", scene: "first-cleansing" },
+      { from: "jerusalem", to: "jacobs-well", via: [[31.92, 35.23], [32.06, 35.26]], label: "Leaving Judea, through Samaria to Jacob’s well", scene: "woman-at-well" },
+      { from: "jacobs-well", to: "cana", via: [[32.45, 35.30]], label: "On to Galilee, where the Galileans welcome Him", scene: "welcomed-in-galilee" },
+    ],
+  };
   journeys.magi = {
     map: "levant", name: "The magi", alt: true,
     steps: [
@@ -132,6 +154,7 @@
   /* ───────────── What each deep dive shows ───────────── */
   const P = (k) => ["passion", k];
   const B = (k) => ["birth", k];
+  const F = (k) => ["forerunner", k];
   const focus = {
     jerusalem: { map: "city", points: ["temple", "praetorium", "golgotha", "gethsemane", "upper-room", "high-priest-house", "mount-of-olives"], journeys: ["passion"] },
     temple: { map: "city", points: ["temple", "antonia", "treasury", "praetorium", "mount-of-olives"], journeys: ["entry"], steps: [["entry", 1]] },
@@ -180,6 +203,23 @@
     "purple-robe": { map: "city", points: ["praetorium", "gabbatha"], journeys: ["passion"], steps: [P(4)] },
     "thirty-silver": { map: "city", points: ["temple", "field-of-blood"], journeys: [] },
     "temple-veil": { map: "city", points: ["temple", "golgotha"], journeys: [] },
+
+    // The Forerunner
+    "jordan-river": { map: "region", points: ["bethany-beyond", "aenon", "sea-of-tiberias", "jerusalem", "jordan"], journeys: ["forerunner"], steps: [F(0)] },
+    wilderness: { map: "region", points: ["temptation", "bethany-beyond", "jerusalem"], journeys: ["forerunner"], steps: [F(1)] },
+    "bethany-beyond": { map: "region", points: ["bethany-beyond", "temptation", "jerusalem"], journeys: ["forerunner"], steps: [F(0), F(1), F(2)] },
+    cana: { map: "region", points: ["cana", "nazareth", "capernaum", "sepphoris"], journeys: ["forerunner"], steps: [F(2), F(3), F(6)] },
+    capernaum: { map: "region", points: ["capernaum", "bethsaida", "cana", "tiberias", "sea-of-tiberias"], journeys: ["forerunner"], steps: [F(3)] },
+    bethsaida: { map: "region", points: ["bethsaida", "capernaum", "sea-of-tiberias"], journeys: [] },
+    samaria: { map: "region", points: ["jacobs-well", "gerizim", "jerusalem", "nazareth", "samaria"], journeys: ["forerunner"], steps: [F(5), F(6)] },
+    "jacobs-well": { map: "region", points: ["jacobs-well", "gerizim", "samaria"], journeys: ["forerunner"], steps: [F(5), F(6)] },
+    sychar: { map: "region", points: ["jacobs-well", "gerizim", "samaria"], journeys: ["forerunner"], steps: [F(5), F(6)] },
+    "mount-gerizim": { map: "region", points: ["gerizim", "jacobs-well", "samaria", "jerusalem"], journeys: [] },
+    aenon: { map: "region", points: ["aenon", "bethany-beyond", "jacobs-well", "jordan"], journeys: [] },
+    "john-baptist": { map: "region", points: ["bethany-beyond", "aenon", "temptation", "jerusalem"], journeys: ["forerunner"], steps: [F(0)] },
+    nathanael: { map: "region", points: ["cana", "bethany-beyond", "bethsaida", "nazareth"], journeys: ["forerunner"], steps: [F(2)] },
+    "samaritan-woman": { map: "region", points: ["jacobs-well", "gerizim", "samaria"], journeys: ["forerunner"], steps: [F(5)] },
+    "money-changers": { map: "city", points: ["temple", "antonia", "treasury"], journeys: [] },
 
     // The birth and childhood story
     bethlehem: { map: "levant", points: ["bethlehem", "jerusalem-l", "herodium", "rachel-tomb"], journeys: ["birth", "magi"], steps: [B(1), B(2), B(3)] },
