@@ -11,7 +11,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Solomon",
     role: "Son of David, Israel’s richest and wisest king",
-    aliases: [{ t: "Solomon", in: ["mt 1", "mt 6"] }],
+    aliases: [{ t: "Solomon", in: ["mt 1", "mt 6", "mt 12:42"] }],
     summary: "The son of David and Bathsheba, who ruled Israel in the tenth century BC and built the first temple in Jerusalem. He was remembered for his wisdom and his splendor, and Jesus says that not even Solomon in all his glory was dressed like the wild flowers.",
     sections: [
       { h: "Who he was", p: [
@@ -111,7 +111,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "The light of the world, set where all can see",
     aliases: [
       { t: "light of the world", in: ["mt 5:14"] },
-      { t: "lamp", in: ["mt 5:15", "mt 6:22"] },
+      { t: "lamp", in: ["mt 5:15", "mt 6:22", "mk 4:21", "lk 8:16"] },
     ],
     summary: "A small clay lamp burning olive oil was the ordinary light of a first-century house. Jesus says no one lights one and hides it under a basket; it goes on a stand to light the whole house, and his followers are to shine in the same way.",
     sections: [
@@ -122,6 +122,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Sermon on the Mount", p: [
         "“You are the light of the world. A city on a hill cannot be hidden” (Matthew 5:14). Isaiah had called Israel “a light for the nations” (Isaiah 42:6; 49:6), and Jesus gives that calling to his disciples. The point of the lamp is practical: a light is lit to be used. So their “good deeds” are to be seen, not to win praise for themselves, but so that people “glorify your [[heavenly-father|Father in heaven]].”",
         "Later in the sermon the lamp returns: “The eye is the lamp of the body” (Matthew 6:22). Many ancient people thought of the eye as sending out light. In Jewish idiom a “good” eye was generous and a “bad” or evil eye was grudging and envious, which fits the sayings about money on either side (see [[treasure-in-heaven]] and [[mammon]]).",
+      ]},
+      { h: "In Parables and Power", p: [
+        "Mark and Luke place the lamp saying right after the explanation of the [[sowing|sower]]: “Does anyone bring in a lamp to put it under a basket or under a bed? Doesn’t he set it on a stand?” (Mark 4:21). Here it answers the puzzle of the [[parable|parables]]: “there is nothing hidden that will not be disclosed, and nothing concealed that will not be brought to light” (Mark 4:22). What is veiled for a time is meant to be seen. Luke adds, “so those who enter can see the light” (Luke 8:16).",
       ]},
     ],
     facts: [
@@ -178,7 +181,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "The valley that became a name for final judgment",
     aliases: [
       { t: "fire of hell", in: ["mt 5:22"] },
-      { t: "hell", in: ["mt 5", "mt 23"] },
+      { t: "hell", in: ["mt 5", "mt 10:28", "mt 23"] },
+      { t: "fiery furnace", in: ["mt 13:42", "mt 13:50"] },
     ],
     summary: "The word translated “hell” in the Sermon on the Mount is Gehenna, from the Hebrew Ge Hinnom, the Valley of Hinnom on the south side of Jerusalem. Once the site of child sacrifice, it became in Jewish thought a name for the place of fiery punishment after the judgment.",
     sections: [
@@ -189,6 +193,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Sermon on the Mount", p: [
         "Jesus uses the word three times in the sermon, always to show how seriously God takes what people treat as small. Calling a brother a fool makes one liable to “the fire of hell” (Matthew 5:22, see [[raca]]); it is better to lose an eye or a hand than for the whole body to be thrown into hell (5:29–30). The language is deliberately extreme, but it is not empty: the sermon ends with a house that falls (see [[two-builders]]).",
         "Matthew’s Gospel uses Gehenna seven times, more than the rest of the New Testament together. In Matthew 23 Jesus turns it on the [[scribes]] and [[pharisees|Pharisees]], who make a convert “twice as much a son of hell” as themselves.",
+      ]},
+      { h: "In Parables and Power", p: [
+        "Sending out the Twelve, Jesus told them not to fear those who can kill only the body: “Instead, fear the One who can destroy both soul and body in hell” (Matthew 10:28). In the parables of the [[darnel|weeds]] and the [[dragnet|net]], the wicked are thrown at the end of the age “into the fiery furnace, where there will be weeping and gnashing of teeth” (Matthew 13:42, 50). The furnace recalls Daniel 3 and the “furnace of Gehenna” of 4 Ezra. In the same story Capernaum is warned that it will be “brought down to Hades,” the realm of the dead (Matthew 11:23).",
       ]},
       { h: "Today", p: [
         "The valley, known in Hebrew as Gei Ben Hinnom, is now a park below Mount Zion and the Old City walls. Rock-cut tombs of the First Temple period line its slopes, and in one of them, at Ketef Hinnom, two tiny silver scrolls were found in 1979 bearing the priestly blessing of Numbers 6, among the oldest known texts of the Bible. Tradition places Akeldama, the [[field-of-blood|Field of Blood]] bought with Judas’s silver, on its southern side.",
@@ -441,7 +448,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     aliases: [
       { t: "your Father in heaven", in: ["mt 5-7", "mk 11:25"] },
       { t: "your heavenly Father", in: ["mt 5-7"] },
-      { t: "My Father in heaven", in: ["mt 7:21"] },
+      { t: "My Father in heaven", in: ["mt 7:21", "mt 10:32-33", "mt 12:50"] },
     ],
     summary: "Jesus speaks of God as “Father” seventeen times in the Sermon on the Mount, usually “your Father in heaven” or “your heavenly Father.” The sermon’s teaching on prayer, giving and worry all rests on this: God sees in secret, knows what his children need, and feeds the birds.",
     sections: [
@@ -471,7 +478,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Gentiles",
     role: "The nations outside Israel",
     aliases: [
-      { t: "Gentiles", in: ["mt 5-7", "lk 2:32", "lk 21:24", "lk 22:25"] },
+      { t: "Gentiles", in: ["mt 5-7", "mt 10:5", "mt 10:18", "lk 2:32", "lk 21:24", "lk 22:25"] },
       { t: "pagans", in: ["mt 6:7"] },
     ],
     summary: "The non-Jewish peoples, in Hebrew the goyim, “the nations.” In the Sermon on the Mount they stand for people who do not know the God of Israel: they greet only their own, babble in prayer and chase after food and clothing.",
@@ -564,7 +571,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Lilies of the field, birds of the air",
     role: "Jesus’ answer to worry",
-    aliases: ["birds of the air", "lilies of the field"],
+    aliases: [{ t: "birds of the air", not: ["mt 13", "mk 4", "lk 8"] }, "lilies of the field"],
     summary: "“Look at the birds of the air… Consider how the lilies of the field grow.” Jesus points to the birds God feeds and the wild flowers God dresses, finer than Solomon, as reasons not to worry about food and clothing.",
     sections: [
       { h: "What they were", p: [

@@ -481,7 +481,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "The Tomb of Jesus",
     role: "Joseph of Arimathea’s new rock-cut tomb",
     aliases: [
-      { t: "tomb", not: ["jn 11", "jn 12", "mt 23", "mt 27:52", "mt 27:53"] },
+      { t: "tomb", not: ["jn 11", "jn 12", "mt 23", "mt 27:52", "mt 27:53", "mk 6:29"] },
       { t: "garden", in: ["jn 19"] },
     ],
     summary: "A new tomb cut into the rock, belonging to Joseph of Arimathea, in a garden near Golgotha. Jesus was laid there on Friday evening and it was found empty on Sunday morning.",
@@ -612,7 +612,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Sea of Tiberias",
     role: "John’s name for the Sea of Galilee",
-    aliases: ["Sea of Tiberias", "Sea of Galilee", { t: "the sea", in: ["mt 4:13", "mt 4:18", "mk 1:16", "mk 2:13", "mk 3:7"] }],
+    aliases: [
+      "Sea of Tiberias",
+      "Sea of Galilee",
+      { t: "the sea", in: ["mt 4:13", "mt 4:18", "mk 1:16", "mk 2:13", "mk 3:7", "mt 13:1", "mt 8:18", "mt 8:24-32", "mk 4:1", "mk 4:39-41", "mk 5:1", "mk 5:13", "mk 5:21"] },
+      { t: "the lake", in: ["lk 8:22-33"] },
+    ],
     summary: "The freshwater lake of Galilee, named by John after the city of Tiberias on its western shore. Here the risen Jesus met seven disciples, filled their nets, and restored Peter.",
     sections: [
       { h: "Then", p: [
@@ -625,6 +630,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Matthew and Mark call it “the Sea of Galilee,” and Luke “the [[gennesaret|Lake of Gennesaret]].” Walking along its shore, Jesus saw [[peter|Simon]] and [[andrew|Andrew]] throwing a circular cast net into the water, and farther on [[james-zebedee|James]] and [[john-apostle|John]] in a boat with their father [[zebedee|Zebedee]] and hired men, mending their nets; Zebedee’s family ran a business big enough to employ workers. “Come, follow Me,” Jesus said, “and I will make you fishers of men” (Mark 1:16–20).",
         "The shore was his classroom too. He taught the crowds “beside the sea” (Mark 2:13), and when they grew so large that people pressed forward to touch him, he had a boat kept ready so he could speak from the water (Mark 3:9). [[capernaum|Capernaum]], his base, stood on the north shore.",
       ]},
+      { h: "In Parables and Power", p: [
+        "The lake is the stage for much of this story. Jesus sat in a [[galilee-boat|boat]] and taught the parables to a crowd standing on the shore (Matthew 13:2; Mark 4:1). That evening he said, “Let us cross to the other side,” and a violent windstorm broke over the boat while he slept. Ringed by hills and lying far below sea level, the lake is known for sudden squalls. Jesus “rebuked the wind and the sea,” and it was perfectly calm, leaving the disciples asking, “Who is this, that even the wind and the sea obey Him?” (Mark 4:35–41). In the Psalms it is God who stills the roaring seas (Psalm 65:7; 107:29).",
+        "On the eastern shore, in the [[gerasenes|region of the Gerasenes]], the demons called Legion entered a herd of [[pigs]], which rushed down the steep bank into the sea and drowned. Then Jesus crossed back to the Jewish side, where Jairus was waiting (Mark 5:1–21).",
+      ]},
     ],
     facts: [
       "In 1986, during a drought, a fishing boat from around the time of Jesus was found in the mud near Ginosar; it is displayed nearby.",
@@ -636,8 +645,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "galilee", label: "The region around it" },
       { id: "gennesaret", label: "Luke’s name for it" },
       { id: "capernaum", label: "Jesus’ base on its north shore" },
+      { id: "galilee-boat", label: "A boat of Jesus’ era found in its mud" },
+      { id: "gerasenes", label: "The Gentile shore across the water" },
     ],
-    refs: ["John 21:1–23", "Matthew 4:18–22", "Mark 1:16–20", "Mark 2:13", "Mark 3:7–9", "John 6:1"],
+    refs: ["John 21:1–23", "Matthew 4:18–22", "Mark 1:16–20", "Mark 2:13", "Mark 3:7–9", "Mark 4:35–41", "Mark 5:1–21", "John 6:1"],
   },
   {
     id: "nazareth",
@@ -645,7 +656,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Nazareth",
     role: "Jesus’ hometown in Galilee",
-    aliases: ["Nazareth", "Nazarene"],
+    aliases: ["Nazareth", "Nazarene", { t: "His hometown", in: ["mt 13:54", "mk 6:1"] }],
     summary: "The small Galilean village where Jesus grew up, so obscure that it is never mentioned in the Old Testament or by Josephus. Luke sets the angel’s announcement to Mary there, and “Jesus of Nazareth” or “the Nazarene” is how people identified him.",
     sections: [
       { h: "Then", p: [
@@ -664,6 +675,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Luke makes the scene at Nazareth the opening of Jesus’ public work (Luke 4:16–30). On the Sabbath, “as was His custom,” he went to the [[synagogue]] where he had grown up, read from the [[isaiah-scroll|scroll of Isaiah]] about the Spirit-anointed bringer of good news, and announced, “Today this Scripture is fulfilled in your hearing.” The first reaction was admiration mixed with doubt: “Isn’t this the son of Joseph?” When Jesus answered that “no prophet is accepted in his hometown,” and pointed to God’s mercy on a widow of Sidon and on [[naaman|Naaman the Syrian]], admiration turned to fury. They drove him out and took him to “the brow of the hill on which the town was built,” to throw him off, “but Jesus passed through the crowd and went on His way.”",
         "Matthew simply says that Jesus left Nazareth and went to live in [[capernaum|Capernaum]] (Matthew 4:13).",
       ]},
+      { h: "In Parables and Power", p: [
+        "Mark and Matthew bring Jesus back to “His hometown” later in the ministry, with his disciples (Mark 6:1–6; Matthew 13:53–58). On the Sabbath he taught in the synagogue, and the townspeople were astonished, but they could not get past what they knew: “Isn’t this the [[carpenter]], the son of Mary and the brother of James, Joses, Judas, and Simon? Aren’t His sisters here with us as well?” They took offense at him. Jesus answered, “Only in his hometown, among his relatives, and in his own household is a prophet without honor.” Mark adds a startling line: “He could not perform any miracles there, except to lay His hands on a few of the sick and heal them. And He was amazed at their unbelief.”",
+        "Earlier in the story his family had set out “to take custody of Him,” saying, “He is out of His mind,” and Jesus answered that whoever does God’s will is his brother and sister and mother (Mark 3:21, 31–35; see [[jesus-brothers]]).",
+      ]},
       { h: "Today", p: [
         "Nazareth is now a large city, home to many Arab Christians and Muslims. The Basilica of the Annunciation (1969) stands over earlier churches and ancient village remains. In 2009 archaeologists uncovered the remains of a modest first-century house nearby. The town’s identification is not in doubt.",
         "Since the Middle Ages, a steep hill about 2 miles (3 km) southeast of the old town, called the Mount of Precipice (Jebel Qafzeh), has been shown as the cliff of Luke 4:29, though cliffs closer to the ancient village fit Luke’s words better. Excavations under and around the Basilica, led by the Franciscan Bellarmino Bagatti from 1955, found the traces of a farming village: grottoes, cisterns, grain silos, and wine and oil presses cut into the rock, with pottery from the Roman period. Beneath the nearby Sisters of Nazareth convent, the archaeologist Ken Dark has studied a first-century house partly cut into the hillside that Byzantine Christians seem to have venerated as the home where Jesus was raised. Such a link cannot be proven, but the remains show what Jesus’ village was like: small, poor, and Jewish, with stone vessels used for ritual purity. Greek Orthodox Christians remember the annunciation at the village spring, now Mary’s Well, beside the Church of St. Gabriel.",
@@ -680,8 +695,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "archelaus", label: "Fear of him sent the family north" },
       { id: "synagogue", label: "Rejected Jesus in its synagogue" },
       { id: "isaiah-scroll", label: "Read by Jesus in its synagogue" },
+      { id: "carpenter", label: "The trade its people remembered" },
+      { id: "jesus-brothers", label: "His family lived there" },
     ],
-    refs: ["Luke 1:26–38", "Luke 2:39–40", "Luke 2:51–52", "Matthew 2:22–23", "Isaiah 11:1", "Mark 1:9", "John 1:45–46", "Matthew 4:13", "Luke 4:16–30", "Matthew 21:11", "Mark 14:67", "Mark 16:6", "John 18:5–7", "Luke 24:19"],
+    refs: ["Luke 1:26–38", "Luke 2:39–40", "Luke 2:51–52", "Matthew 2:22–23", "Isaiah 11:1", "Mark 1:9", "John 1:45–46", "Matthew 4:13", "Luke 4:16–30", "Mark 6:1–6", "Matthew 13:53–58", "Matthew 21:11", "Mark 14:67", "Mark 16:6", "John 18:5–7", "Luke 24:19"],
     debated: "Where Matthew’s “He will be called a Nazarene” comes from is unresolved: the netzer (branch) wordplay, the Nazirite vow, or a general prophetic theme. Scholars also differ over how Luke’s Nazareth-to-Bethlehem account and Matthew’s Bethlehem-to-Nazareth account fit together. Mark and Matthew describe a rejection at Nazareth later in the ministry (Mark 6:1–6; Matthew 13:53–58); many think Luke moved that event forward to open his account, while others think Jesus was rejected there twice.",
   },
   {

@@ -153,6 +153,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Then come the conflicts. At [[bethesda|Bethesda]] Jesus told a lame man to pick up his mat, and he was charged with carrying a load, which Jeremiah 17:21–22 forbids on the Sabbath; Jesus answered, “My Father is at His work, and I too am working” (John 5:17). His disciples picked grain as they walked through the fields, which the [[pharisees|Pharisees]] counted as reaping (see [[grain-fields-law|picking grain]]). In a synagogue he healed a man’s withered hand, asking, “Which is lawful on the Sabbath: to do good or to do evil, to save life or to destroy it?” (Mark 3:4).",
           "Jewish teachers agreed that saving a life overrode the Sabbath; the Maccabees had decided to defend themselves when attacked on that day (1 Maccabees 2:39–41). The question was what else did. Some groups were very strict: the Damascus Document from Qumran forbids lifting an animal out of a pit on the Sabbath, while Jesus assumes his hearers would rescue a sheep (Matthew 12:11). His own principle was that “the Sabbath was made for man, not man for the Sabbath,” and that “the [[son-of-man|Son of Man]] is Lord even of the Sabbath” (Mark 2:27–28). After the withered hand was healed, the Pharisees began plotting his death (Mark 3:6).",
         ]
+      },
+      {
+        h: "In Parables and Power",
+        p: [
+          "Here the Sabbath is quieter. Back in [[nazareth|Nazareth]], “when the Sabbath came, He began to teach in the synagogue” (Mark 6:2), as any respected man might be invited to do, and the town’s offense at him had nothing to do with Sabbath rules. Just before this story, though, Matthew sets Jesus’ invitation to take his easy [[yoke]] and find rest directly before two Sabbath disputes (Matthew 11:28–12:14).",
+        ]
       }
     ],
     facts: [
@@ -381,7 +387,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Crucifixion",
     role: "Rome’s most shameful form of execution",
-    aliases: ["cross", "crucified", "crucify", "Crucify"],
+    aliases: [{ t: "cross", not: ["mt 8:18", "mk 4:35", "lk 8:22"] }, "crucified", "crucify", "Crucify"],
     summary: "Execution by fastening a person to a wooden stake or cross to die slowly in public. Rome reserved it chiefly for slaves, rebels, and violent criminals – a punishment designed to terrify onlookers and strip the victim of all honor.",
     sections: [
       {
@@ -517,6 +523,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Its value was reckoned at over three hundred [[denarius|denarii]] – about a year’s wages for a laborer. The objection that it could have helped the poor sounds reasonable; John says it came from [[judas]], who kept the money bag and stole from it. Jesus defended the gift: she had anointed his body ahead of time for burial.",
           "Matthew and Mark place the anointing at the home of [[simon-leper]] and have an unnamed woman pour it on Jesus’ head – an act that recalls the anointing of kings. John names her as [[mary-bethany]] and says she anointed his feet and wiped them with her hair. Jesus promised that what she had done would be told wherever the gospel is preached (Mark 14:9)."
         ]
+      },
+      {
+        h: "In Parables and Power",
+        p: [
+          "Luke tells of an earlier anointing in Galilee, at the house of a Pharisee. A [[sinful-woman|woman known as a sinner]] “brought an alabaster jar of perfume,” wet Jesus’ feet with her tears, wiped them with her hair, kissed them and anointed them (Luke 7:37–38). Luke does not say the perfume was nard. The host had not even given his guest water for his feet or [[oil]] for his head; Jesus said her great love showed how much she had been forgiven."
+        ]
       }
     ],
     facts: [
@@ -530,7 +542,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "simon-leper", label: "Host of the dinner in Matthew and Mark" },
       { id: "lazarus", label: "Reclined at the table that evening" }
     ],
-    refs: ["Matthew 26:6–13", "Mark 14:3–9", "John 12:1–8"],
+    refs: ["Matthew 26:6–13", "Mark 14:3–9", "John 12:1–8", "Luke 7:36–50"],
     debated: "How the anointings in Matthew and Mark, John, and Luke 7 relate – one event remembered differently, or two or three separate events – has been discussed since the early church."
   },
   {
@@ -845,7 +857,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Phylacteries and tassels",
     role: "Scripture boxes and fringes worn by devout Jews",
-    aliases: ["phylacteries", "tassels"],
+    aliases: ["phylacteries", "tassels", { t: "fringe", in: ["mt 9:20", "lk 8:44"] }],
     summary: "Small leather boxes holding verses of Scripture, bound on the forehead and arm for prayer, and the tassels on a garment’s corners. Both obeyed God’s commands; Jesus criticized only enlarging them to be seen.",
     sections: [
       {
@@ -857,7 +869,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       {
         h: "Why it matters here",
         p: [
-          "Jesus himself wore tassels – the sick touched the fringe of his cloak to be healed (Matthew 9:20; 14:36). His charge against the [[scribes]] and [[pharisees]] in Matthew 23:5 is not about the practice but the display: broadening the phylacteries and lengthening the tassels so that piety would be noticed."
+          "Jesus himself wore tassels – the sick touched the fringe of his cloak to be healed (Matthew 9:20; 14:36). His charge against the [[scribes]] and [[pharisees]] in Matthew 23:5 is not about the practice but the display: broadening the phylacteries and lengthening the tassels so that piety would be noticed.",
+          "The [[bleeding-woman|woman who had suffered from bleeding]] for twelve years came up behind Jesus and “touched the fringe of His cloak” (Luke 8:44), probably one of these tassels, the corner of the garment that marked its wearer as faithful to God’s commandments."
         ]
       }
     ],

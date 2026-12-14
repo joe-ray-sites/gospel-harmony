@@ -214,7 +214,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Herod the Great",
     role: "King of Judea under Rome, 37–4 BC",
     aliases: [
-      "King Herod",
+      { t: "King Herod", not: ["mk 6"] },
       { t: "Herod", in: ["mt 2", "lk 1"] },
     ],
     summary: "The brilliant, ruthless client king who ruled the Jews for Rome for over thirty years, rebuilt the temple, and killed members of his own family. In Matthew he hears of a newborn “King of the Jews,” deceives the magi, and orders the killing of Bethlehem’s little boys.",
@@ -645,9 +645,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     facts: [
       "Abraham is traditionally dated to about 2000–1800 BC, though there is no record of him outside the Bible.",
       "In Passion Week Jesus answers the Sadducees by quoting “the God of Abraham, the God of Isaac, and the God of Jacob” (Mark 12:26).",
+      "Marveling at a Gentile centurion’s faith, Jesus foresaw many coming “from the east and the west to share the banquet with Abraham, Isaac, and Jacob in the kingdom of heaven” (Matthew 8:11) – children of Abraham by faith, not by birth.",
     ],
     connections: [
       { id: "david", label: "The other great name in Matthew’s first verse" },
+      { id: "isaac", label: "His son, the child of promise" },
+      { id: "centurion-capernaum", label: "Jesus foresaw Gentiles like him at Abraham’s table" },
       { id: "zechariah", label: "Also an old man promised a son" },
       { id: "elizabeth", label: "Her story echoes Sarah’s" },
       { id: "mary-mother", label: "Her song ends with God’s promise to him" },
@@ -655,7 +658,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "john-baptist", label: "Warned that descent from Abraham would not save" },
       { id: "jacob", label: "His grandson" },
     ],
-    refs: ["Matthew 3:9", "Luke 3:8", "Matthew 1:1–2", "Matthew 1:17", "Luke 1:55", "Luke 1:73", "Luke 3:34", "Genesis 12:1–3", "Genesis 18:9–14"],
+    refs: ["Matthew 3:9", "Luke 3:8", "Matthew 1:1–2", "Matthew 1:17", "Luke 1:55", "Luke 1:73", "Luke 3:34", "Genesis 12:1–3", "Genesis 18:9–14", "Matthew 8:11"],
   },
   {
     id: "jeremiah",

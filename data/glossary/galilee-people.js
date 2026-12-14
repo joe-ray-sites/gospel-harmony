@@ -174,7 +174,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       {
         h: "Who he was",
         p: [
-          "John calls him a basilikos, a “royal” man – most likely an officer or courtier of [[herod-antipas|Herod Antipas]], whom Galileans called king (Mark 6:14). He was a man of standing in [[capernaum]], with servants and a household, and probably a Jew, though John does not say. Some have guessed he was Chuza, the manager of Herod’s household whose wife [[joanna]] later followed Jesus, or Manaen, who was brought up with Herod (Acts 13:1); these are only guesses.",
+          "John calls him a basilikos, a “royal” man – most likely an officer or courtier of [[herod-antipas|Herod Antipas]], whom Galileans called king (Mark 6:14). He was a man of standing in [[capernaum]], with servants and a household, and probably a Jew, though John does not say. Some have guessed he was [[chuza|Chuza]], the manager of Herod’s household whose wife [[joanna]] later followed Jesus, or Manaen, who was brought up with Herod (Acts 13:1); these are only guesses.",
         ],
       },
       {
@@ -201,6 +201,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "herod-antipas", label: "Probably the “king” he served" },
       { id: "joanna", label: "Her husband Chuza, Herod’s steward, is one guess for him" },
       { id: "lame-man-bethesda", label: "The next healing in John: a man who never asked" },
+      { id: "centurion-capernaum", label: "Another Capernaum healing at a distance – perhaps the same story" },
+      { id: "chuza", label: "Herod’s steward, one guess for his identity" },
       { id: "cana", label: "Where he found Jesus" },
       { id: "capernaum", label: "His home, where his son lay sick" },
       { id: "galilee", label: "The scene of John’s first two signs" },
@@ -361,12 +363,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Unclean spirits and demons",
     role: "Evil spirits Jesus cast out in Galilee",
     aliases: [
-      { t: "unclean spirit", in: ["mk 1:23-26"] },
-      { t: "unclean spirits", in: ["mk 1:27", "lk 4:36", "mk 3:11", "lk 6:18"] },
+      { t: "unclean spirit", in: ["mk 1:23-26", "mt 12:43", "mk 3:30", "mk 5:8", "lk 8:29"] },
+      { t: "unclean spirits", in: ["mk 1:27", "lk 4:36", "mk 3:11", "lk 6:18", "mt 10:1", "mk 5:13", "mk 6:7"] },
       { t: "spirit of an unclean demon", in: ["lk 4:33"] },
-      { t: "demon", in: ["lk 4:35"] },
-      { t: "demons", in: ["mk 1:34", "mk 1:39", "lk 4:41", "mk 3:15"] },
+      { t: "demon", in: ["lk 4:35", "mt 9:33", "mt 11:18", "lk 7:33", "lk 8:29"] },
+      { t: "demons", in: ["mk 1:34", "mk 1:39", "lk 4:41", "mk 3:15", "mt 8:31", "mt 9:34", "mt 10:8", "mt 12:24-28", "mk 3:22", "mk 5:12-18", "mk 6:13", "lk 8:2", "lk 8:30-38", "lk 9:1"] },
       { t: "demon-possessed", in: ["mt 4:24", "mt 8:16", "mk 1:32"] },
+      { t: "demon-possessed man", in: ["mt 9:32", "mt 12:22"] },
+      { t: "evil spirits", in: ["lk 7:21", "lk 8:2"] },
     ],
     summary: "Evil spiritual beings that the Gospels describe as taking hold of people and harming them. In Galilee their first act is to recognize Jesus – “I know who You are, the Holy One of God!” – and His first public miracle in Mark is to silence one and drive it out with a word.",
     sections: [
@@ -382,6 +386,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "In the [[synagogue]] at [[capernaum]], on a Sabbath, a man with an unclean spirit cried out, “What do You want with us, Jesus of Nazareth? Have You come to destroy us? I know who You are – the Holy One of God!” Jesus rebuked it: “Be silent! Come out of him!” The spirit convulsed the man and left with a shriek. The people were amazed less at the cure than at the authority: “He commands even the unclean spirits, and they obey Him!”",
           "That evening, and on the tour through Galilee that followed, Jesus drove out many demons “and would not allow the demons to speak, because they knew who He was.” By the lake they fell before Him crying, “You are the Son of God!” When He chose the Twelve, Mark says, one purpose was that they would “have authority to drive out demons.”",
+        ],
+      },
+      {
+        h: "In the Parables story",
+        p: [
+          "Here the battle is at its fiercest. Across the lake Jesus met a man possessed by a whole “Legion” (see [[gerasene-demoniac]]), and sent them into a herd of pigs. In Galilee He healed a mute man and a blind and mute man whose conditions Matthew traces to demons, and the [[pharisees]] answered that He drove them out by their prince, [[satan|Beelzebul]]. Jesus replied that if He drove out demons by the Spirit of God, the kingdom of God had come upon them – and warned of an unclean spirit that leaves a man, finds its old home swept and empty, and comes back with seven spirits worse than itself.",
+          "Then He gave the same authority to [[the-twelve|the Twelve]], who went out two by two and drove out many demons. Luke adds that some of the women who traveled with Jesus had been healed of evil spirits, among them [[mary-magdalene|Mary Magdalene]], “from whom seven demons had gone out.”",
         ],
       },
       {
@@ -402,8 +413,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "simons-mother-in-law", label: "Healed the same Sabbath, just after the first exorcism" },
       { id: "capernaum", label: "Where Jesus first drove one out" },
       { id: "synagogue", label: "Where the first one cried out" },
+      { id: "gerasene-demoniac", label: "Possessed by a whole legion of them" },
+      { id: "mary-magdalene", label: "Freed from seven of them" },
     ],
-    refs: ["Mark 1:21–28", "Luke 4:31–37", "Mark 1:32–34", "Luke 4:40–41", "Mark 3:11–15", "Matthew 8:16", "Mark 3:22–27"],
+    refs: ["Mark 1:21–28", "Luke 4:31–37", "Mark 1:32–34", "Luke 4:40–41", "Mark 3:11–15", "Matthew 8:16", "Mark 3:22–27", "Mark 5:1–20", "Matthew 12:22–45", "Mark 6:7–13", "Luke 8:2"],
     debated: "Modern readers differ over how to understand possession. Some take the Gospel accounts as describing real spiritual beings; others read them as ancient descriptions of illnesses such as epilepsy or mental disorders, explained in the terms of the day; many hold that the two need not exclude each other. Historians of every view agree that Jesus was widely known in His own lifetime as an exorcist – even His opponents did not deny that He cast out demons, only by whose power (Mark 3:22).",
   },
   {
@@ -456,7 +469,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     ],
     facts: [
       "In every list of the Twelve – Matthew, Mark, Luke and Acts – he heads the third group of four names, just as Peter heads the first and Philip the second.",
-      "He is distinct from James the brother of Jesus, who led the Jerusalem church, though Jerome and others in the West identified the two.",
+      "He is distinct from [[jesus-brothers|James the brother of Jesus]], who led the Jerusalem church, though Jerome and others in the West identified the two.",
     ],
     connections: [
       { id: "mary-james", label: "Possibly his mother" },
@@ -517,7 +530,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     ],
     facts: [
       "Western tradition keeps his feast with Jude Thaddeus on October 28 and says they died together in Persia; he is often shown with a saw, from a story that he was sawn in two.",
-      "Some have identified him with Simon the brother of Jesus (Mark 6:3), but there is no good evidence for this.",
+      "Some have identified him with [[jesus-brothers|Simon the brother of Jesus]] (Mark 6:3), but there is no good evidence for this.",
     ],
     connections: [
       { id: "levi", label: "Fellow apostle from the opposite end of politics" },

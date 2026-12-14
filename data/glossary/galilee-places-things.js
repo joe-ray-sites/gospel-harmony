@@ -156,6 +156,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "At [[nazareth|Nazareth]] Jesus reminded his neighbors that in a famine [[elijah|Elijah]] was sent to no widow in Israel but to the [[widow-of-zarephath|widow of Zarephath in Sidon]] (Luke 4:26; 1 Kings 17:8–24). Zarephath was a Phoenician town on the coast between the two cities, in Sidon’s territory.",
         "Mark lists “the vicinity of Tyre and Sidon” among the places from which crowds came to Jesus by the lake (Mark 3:8), the farthest point to the northwest. Some may have been Jews living in the Phoenician cities, some Gentiles. Later Jesus himself visited the region and healed the daughter of a Syrophoenician woman (Mark 7:24–31), and he warned the lakeside towns that Tyre and Sidon would have repented long ago if they had seen his miracles (Matthew 11:21–22).",
       ]},
+      { h: "In Parables and Power", p: [
+        "The woe on [[chorazin|Chorazin]] and [[bethsaida|Bethsaida]] turns the prophets upside down. Isaiah and Ezekiel had pronounced judgment on proud Tyre and Sidon (Isaiah 23; Ezekiel 26–28); now Jesus says these pagan cities would have repented “in sackcloth and ashes,” the dress of mourning and penitence, and will fare better on the day of judgment than the Jewish towns by the lake that had seen his miracles and shrugged (Matthew 11:21–22).",
+      ]},
       { h: "Today", p: [
         "Tyre (Sour) and Sidon (Saida) are still coastal cities of southern Lebanon. Tyre’s Roman remains, including a long colonnaded street, an arch and one of the largest hippodromes of the Roman world, make it a UNESCO World Heritage Site. Sidon’s harbor is guarded by a thirteenth-century Crusader Sea Castle.",
       ]},
@@ -170,6 +173,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "syria", label: "The Roman province they belonged to" },
       { id: "galilee", label: "Their neighbor to the southeast" },
       { id: "money-changers", label: "Changed Tyrian shekels" },
+      { id: "chorazin", label: "Judged more harshly than they" },
     ],
     refs: ["Mark 3:8", "Luke 4:26", "Mark 7:24–31", "Matthew 11:21–22", "1 Kings 5:1–12", "Ezekiel 26:1–28:26", "Acts 12:20"],
   },
@@ -189,6 +193,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Galilean ministry", p: [
         "Matthew names the Decapolis among the places from which “large crowds” followed Jesus (Matthew 4:25). After Jesus freed a demon-possessed man near the lake, the man went through the Decapolis telling what Jesus had done (Mark 5:20), and Jesus later passed through the region (Mark 7:31).",
       ]},
+      { h: "In Parables and Power", p: [
+        "Mark tells the story at length (Mark 5:1–20). In the [[gerasenes|region of the Gerasenes]], Jesus freed a man possessed by a “legion” of demons, which went into a herd of [[pigs]]. The frightened townspeople asked Jesus to leave, and when the healed man begged to come with him, Jesus refused and sent him home: “tell them how much the Lord has done for you.” Elsewhere in Mark Jesus often tells those he heals to keep quiet, as he does with Jairus’ family a few verses later (Mark 5:43); here, in Gentile territory, he sends a witness, and the man “began to proclaim throughout the Decapolis how much Jesus had done for him. And everyone was amazed.”",
+      ]},
       { h: "Today", p: [
         "Several of the cities have impressive Roman ruins. Jerash in Jordan preserves colonnaded streets, temples and theaters; Beth-shean in Israel has a whole Roman and Byzantine city center, toppled by an earthquake in 749; and the hilltop city of Hippos, or Sussita, above the eastern shore of the lake, has been excavated since 2000.",
       ]},
@@ -202,6 +209,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "perea", label: "Its neighbor along the Jordan" },
       { id: "galilee", label: "Across the lake" },
       { id: "sea-of-tiberias", label: "Its cities ringed the eastern shore" },
+      { id: "gerasenes", label: "Where Legion was driven out" },
+      { id: "gerasene-demoniac", label: "Proclaimed Jesus throughout it" },
     ],
     refs: ["Matthew 4:25", "Mark 5:1–20", "Mark 7:31"],
   },
@@ -367,6 +376,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "“Jesus went throughout Galilee, teaching in their synagogues” (Matthew 4:23). Any respected man could be invited to read or speak, and Luke says it was Jesus’ “custom” to attend on the [[sabbath|Sabbath]]. In this story his first public acts happen in synagogues: at [[nazareth|Nazareth]], where he read from the [[isaiah-scroll|scroll of Isaiah]] and was driven out (Luke 4:16–30); at [[capernaum|Capernaum]], where he taught with authority and drove out an unclean spirit (Mark 1:21–28); and on another Sabbath, where he healed a man with a withered hand while the [[pharisees|Pharisees]] watched to accuse him (Mark 3:1–6).",
           "Mark notes that the people were amazed because he taught “as one who had authority, and not as the [[scribes]]” (Mark 1:22). The scribes taught by appeal to Scripture and to earlier teachers; Jesus spoke in his own name.",
         ]
+      },
+      {
+        h: "In Parables and Power",
+        p: [
+          "Synagogue people appear again and again in this story. The Jewish elders of [[capernaum|Capernaum]] pleaded for a Gentile [[centurion-capernaum|centurion]] because “he loves our nation and has built our synagogue” (Luke 7:5). [[jairus|Jairus]], “a synagogue leader,” fell at Jesus’ feet to beg him to come to his dying daughter (Mark 5:22). The leader was a respected layman who arranged the services and looked after the building, not a priest or a rabbi.",
+          "Back at [[nazareth|Nazareth]], “when the Sabbath came, He began to teach in the synagogue,” and his own neighbors took offense at him (Mark 6:1–6). Jesus also warned the Twelve that they would be flogged “in their synagogues” (Matthew 10:17), where local courts could punish offenders. A synagogue in use in Jesus’ day has been found at [[magdala|Magdala]].",
+        ]
       }
     ],
     facts: [
@@ -381,8 +397,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "capernaum", label: "Its synagogue saw Jesus’ first exorcism" },
       { id: "nazareth", label: "Rejected Jesus in its synagogue" },
       { id: "scribes", label: "Taught the Law there" },
+      { id: "jairus", label: "A synagogue leader" },
+      { id: "magdala", label: "Its first-century synagogue" },
     ],
-    refs: ["Luke 4:15–30", "Mark 1:21–28", "Mark 1:39", "Matthew 4:23", "Mark 3:1–6", "Luke 7:5", "Acts 13:14–16"],
+    refs: ["Luke 4:15–30", "Mark 1:21–28", "Mark 1:39", "Matthew 4:23", "Mark 3:1–6", "Luke 7:5", "Mark 5:22", "Mark 6:1–6", "Acts 13:14–16"],
     debated: "Scholars differ on how old the synagogue is as a building and an institution, and on what happened in first-century synagogues: some think fixed prayers and a regular cycle of readings were already in place, others that these developed after the temple fell in AD 70. Whether the basalt foundations under the later synagogue at Capernaum belong to the building of Jesus’ day is also debated.",
   },
   {
@@ -407,6 +425,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "A [[leper|leper]] knelt and said, “If You are willing, You can make me clean.” Jesus “reached out His hand and touched the man” (Mark 1:40–41). Touching a leper made a person unclean; here the cleanness flows the other way. Then Jesus sent him to “show yourself to the priest and present the offering [[moses|Moses]] prescribed,” which would restore him officially to the community and serve “as a testimony to them” (Mark 1:44).",
           "Curing leprosy was thought of as something only God could do. When [[naaman|Naaman]] came to Israel’s king, the king tore his clothes and cried, “Am I God, killing and giving life, that this man expects me to cure a man of his leprosy?” (2 Kings 5:7). Jesus recalls Naaman in his sermon at [[nazareth|Nazareth]] (Luke 4:27), and later points to cleansed lepers as a sign of who he is (Matthew 11:5).",
         ]
+      },
+      {
+        h: "In Parables and Power",
+        p: [
+          "When Jesus sent out the Twelve, he gave them his own work to do: “Heal the sick, raise the dead, cleanse the lepers, drive out demons” (Matthew 10:8). And when [[john-baptist|John the Baptist]] sent from prison to ask whether Jesus was the one to come, Jesus answered with a list of what was happening: “The blind receive sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised, and the good news is preached to the poor” (Luke 7:22). The list echoes Isaiah’s promises (Isaiah 35:5–6; 61:1), but Isaiah does not mention lepers; their cleansing recalls the prophet [[elisha|Elisha]] and Naaman. A Dead Sea Scroll (4Q521) likewise expects the Lord in the days of his Messiah to heal the wounded, give life to the dead and bring good news to the poor.",
+        ]
       }
     ],
     facts: [
@@ -422,7 +446,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "elisha", label: "Sent Naaman to wash in the Jordan" },
       { id: "nazareth", label: "Where Jesus recalled Naaman" },
     ],
-    refs: ["Mark 1:40–45", "Matthew 8:2–4", "Luke 5:12–16", "Luke 4:27", "Leviticus 13:1–46", "Leviticus 14:1–32", "2 Kings 5:1–14"],
+    refs: ["Mark 1:40–45", "Matthew 8:2–4", "Luke 5:12–16", "Luke 4:27", "Matthew 10:8", "Matthew 11:4–6", "Leviticus 13:1–46", "Leviticus 14:1–32", "2 Kings 5:1–14"],
   },
   {
     id: "galilean-house",
@@ -431,7 +455,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Houses and roofs",
     role: "Flat-roofed village homes of Galilee",
     aliases: [
-      { t: "roof", in: ["mk 2:4", "lk 5:19"] },
+      { t: "roof", in: ["mk 2:4", "lk 5:19", "mt 8:8", "lk 7:6"] },
+      { t: "housetops", in: ["mt 10:27"] },
       { t: "tiles", in: ["lk 5:19"] },
     ],
     summary: "Village houses in Galilee were built of rough stone around shared courtyards, with flat roofs of beams, branches and packed clay. When the crowd blocked the door, four men carried a paralyzed friend up to the roof, dug through it and lowered him to Jesus.",
@@ -449,6 +474,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "When Jesus was “home” in Capernaum, the crowd filled the house and blocked the door (Mark 2:1–2). Four men carrying a [[paralytic|paralyzed man]] climbed up, “uncovered the roof above Him, made an opening,” literally dug it out, and let him down on his mat (Mark 2:4). Jesus saw “their faith,” forgave the man’s sins, and then told him to pick up his mat and go home.",
           "Luke says they lowered him “through the tiles” (Luke 5:19). Fired clay roof tiles were common in Greek and Roman towns, and many interpreters think Luke described the scene in terms his readers would picture; others point out that tiles were used in the region too, and that the two accounts need not clash.",
           "After Jesus healed [[peter|Peter]]’s mother-in-law in the house he shared with his brother, Mark says, “the whole town gathered at the door” at sunset (Mark 1:29–34; Matthew 8:14–16). Peter’s house at Capernaum is the only house of the Gospels that archaeologists claim to have found.",
+        ]
+      },
+      {
+        h: "In Parables and Power",
+        p: [
+          "The centurion at Capernaum sent word, “Lord, I am not worthy to have You come under my roof” (Luke 7:6). As a Gentile he may have known that a devout Jew would hesitate to enter his house, and he spared Jesus the trouble. Later Jesus told the Twelve that what he whispered to them they must “proclaim from the housetops” (Matthew 10:27), the flat roofs from which news could be called out to the whole street.",
         ]
       }
     ],
@@ -594,7 +625,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "The Son of Man",
     role: "Jesus’ favorite way of speaking of himself",
-    aliases: [{ t: "Son of Man", in: ["mt 9", "mt 12", "mk 2", "lk 5-6", "jn 5"] }],
+    aliases: [{ t: "Son of Man", in: ["mt 9", "mt 10-13", "mk 2", "lk 5-7", "jn 5"] }],
     summary: "The title Jesus used for himself more than any other, found about eighty times in the Gospels and almost always on his own lips. In Aramaic it could simply mean “a human being,” but it also recalled the heavenly figure of Daniel 7, given everlasting dominion by God.",
     sections: [
       {
@@ -608,6 +639,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "In Mark and Luke the phrase first appears in this story, and both times it is about authority. “The Son of Man has authority on earth to forgive sins,” Jesus tells the scribes, and proves it by healing the [[paralytic|paralyzed man]] (Mark 2:10). “The Son of Man is Lord even of the Sabbath,” he tells the [[pharisees|Pharisees]] (Mark 2:28). In John 5:27, after healing at [[bethesda|Bethesda]], he says the Father has given him authority to judge “because He is the Son of Man,” the only place in John where the Greek lacks the articles, exactly as in Daniel 7:13.",
           "Later in the Gospels the title gathers two more themes: the Son of Man “must suffer many things” and be killed and rise (Mark 8:31), and he will come “in the clouds with great power and glory” (Mark 13:26). Before the high priest Jesus joins the title to Daniel 7 and Psalm 110 (Mark 14:62).",
+        ]
+      },
+      {
+        h: "In Parables and Power",
+        p: [
+          "In this story the title appears in many moods. “The Son of Man came eating and drinking,” and was called a glutton and a friend of sinners (Matthew 11:19). A word against the Son of Man can be forgiven, but not [[blasphemy-against-spirit|blasphemy against the Spirit]] (Matthew 12:32). Like Jonah in the fish, the Son of Man will be “three days and three nights in the heart of the earth” (Matthew 12:40). And in the explanation of the [[darnel|weeds]], the Son of Man is the one who sows the good seed and at the end of the age sends his angels to gather out of his kingdom everything that causes sin (Matthew 13:37–41).",
         ]
       }
     ],
@@ -623,7 +660,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "grain-fields-law", label: "“Lord even of the Sabbath”" },
       { id: "kingdom-of-heaven", label: "The kingdom given to him in Daniel" },
     ],
-    refs: ["Mark 2:10", "Mark 2:28", "John 5:27", "Daniel 7:13–14", "Psalm 8:4", "Mark 8:31", "Mark 14:62"],
+    refs: ["Mark 2:10", "Mark 2:28", "Matthew 11:19", "Matthew 12:40", "Matthew 13:37–41", "John 5:27", "Daniel 7:13–14", "Psalm 8:4", "Mark 8:31", "Mark 14:62"],
     debated: "Scholars have long argued about what Jesus meant by the phrase. Some think he used it as a modest way of saying “I” or “a man like me”; others that he deliberately took up Daniel’s figure; others that he spoke of a coming Son of Man distinct from himself and the church later identified them. In Mark 2:27–28, some take “Son of Man” to mean humanity in general.",
   },
   {

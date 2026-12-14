@@ -105,6 +105,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Much of this story happens in Capernaum. Matthew calls it Jesus’ “own town” (Matthew 9:1) and sees in his move there the light Isaiah promised to [[zebulun-naphtali|Zebulun and Naphtali]] (Matthew 4:13–16). A [[royal-official|royal official]] from Capernaum walked up to Cana to beg Jesus to heal his son, who recovered at home at the very hour Jesus spoke (John 4:46–53).",
         "Mark describes a single Sabbath there: Jesus taught in the [[synagogue]] and drove out an unclean spirit, then went to the home of Simon and Andrew and healed [[simons-mother-in-law|Simon’s mother-in-law]]; at sunset, when the Sabbath ended and carrying was allowed again, “the whole town gathered at the door” with its sick (Mark 1:21–34). Back “home” a few days later, he forgave and healed a [[paralytic|paralyzed man]] let down through the [[galilean-house|roof]] (Mark 2:1–12), and walking by the lake he called [[levi|Levi]] from his tax booth, probably a customs post on the road into Herod Antipas’s territory (Mark 2:13–14).",
       ]},
+      { h: "In Parables and Power", p: [
+        "The story opens in Capernaum. A Gentile [[centurion-capernaum|centurion]], probably an officer in Herod Antipas’s service, sent to ask Jesus to heal his servant; the Jewish elders vouched for him because “he loves our nation and has built our synagogue” (Luke 7:5). He asked Jesus only to “say the word,” and Jesus marveled that he had not found such faith in Israel (Matthew 8:5–13; Luke 7:1–10).",
+        "Yet Capernaum’s privilege made its failure worse. “And you, Capernaum, will you be lifted up to heaven? No, you will be brought down to Hades!” (Matthew 11:23). The words echo Isaiah’s taunt against the king of Babylon, who thought to climb to heaven (Isaiah 14:13–15), and Jesus adds that even [[sodom|Sodom]] would have repented at what Capernaum saw. With [[chorazin|Chorazin]] and [[bethsaida|Bethsaida]], it is one of the three towns he denounced.",
+      ]},
       { h: "Today", p: [
         "The site, called Tell Hum, was identified in the nineteenth century, and the Franciscans have owned and excavated its western part since 1894. Its best-known ruin is a white limestone synagogue, partly reconstructed, which most archaeologists date by coins found beneath its floor to the late fourth or fifth century; under it lie the black basalt foundations of an earlier building that its excavators believe was the synagogue of Jesus’ day.",
         "A few yards away, a fifth-century octagonal church was built over a house that had been honored by Christians since at least the fourth century, and pilgrims identified it as Peter’s house. A modern church, raised on pillars above the remains, was dedicated in 1990. The eastern part of the site belongs to a Greek Orthodox monastery with red-domed church.",
@@ -125,8 +129,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "tax-collectors", label: "Matthew sat at its toll booth" },
       { id: "synagogue", label: "Where Jesus taught and cast out a spirit" },
       { id: "galilean-house", label: "Its houses and the broken roof" },
+      { id: "centurion-capernaum", label: "Built its synagogue" },
+      { id: "chorazin", label: "Denounced with it" },
     ],
-    refs: ["John 2:12", "John 4:46–54", "Matthew 4:13–16", "Matthew 9:1", "Mark 1:21–34", "Mark 2:1–14", "Luke 4:31–41", "Luke 7:1–10", "John 6:59", "Matthew 11:23"],
+    refs: ["John 2:12", "John 4:46–54", "Matthew 4:13–16", "Matthew 9:1", "Mark 1:21–34", "Mark 2:1–14", "Luke 4:31–41", "Matthew 8:5–13", "Luke 7:1–10", "John 6:59", "Matthew 11:23–24"],
     debated: "The date of the limestone synagogue is still argued: the excavators’ fourth-to-fifth-century date is widely accepted, but some have held to an earlier date. Whether the basalt foundations beneath it belong to a first-century synagogue, and whether the venerated house really was Peter’s, cannot be proven, though both are plausible.",
   },
   {
@@ -351,6 +357,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "At the start of Jesus’ ministry", p: [
         "John notes that Philip “was from Bethsaida, the same town as Andrew and Peter” (John 1:44). Mark later places [[peter|Peter]] and Andrew’s home in [[capernaum|Capernaum]] (Mark 1:29), a few miles west, so the brothers may have grown up in one town and worked from the other. In Passion Week, Greeks seeking Jesus approach Philip, “who was from Bethsaida in Galilee” (John 12:21). Jesus healed a blind man at Bethsaida (Mark 8:22–26), fed the five thousand nearby (Luke 9:10), and later lamented its unbelief (Matthew 11:21).",
       ]},
+      { h: "In Parables and Power", p: [
+        "“Woe to you, Chorazin! Woe to you, Bethsaida!” (Matthew 11:21). The hometown of three of the Twelve is named with [[chorazin|Chorazin]] among the towns where most of Jesus’ miracles had been done, and which had not repented. Jesus says that the pagan ports of [[tyre-sidon|Tyre and Sidon]] would have repented “long ago in sackcloth and ashes” if they had seen the same.",
+      ]},
       { h: "Today", p: [
         "Two sites compete. Et-Tell, a mound about 1.5 miles (2.5 km) from the present shore, has been excavated since 1987 and has an impressive Iron Age city and some Roman-era remains. El-Araj, right by the lake, has been excavated since 2016, and its excavators report a Roman-period settlement and a Byzantine church that they suggest may be the Church of the Apostles that pilgrims linked with Peter and Andrew’s house.",
       ]},
@@ -365,6 +374,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "peter", label: "His hometown" },
       { id: "philip-tetrarch", label: "Rebuilt it as Julias" },
       { id: "capernaum", label: "Neighboring lakeside town" },
+      { id: "chorazin", label: "Denounced with it" },
     ],
     refs: ["John 1:44", "John 12:21", "Mark 8:22–26", "Luke 9:10–17", "Matthew 11:21"],
     debated: "Whether Bethsaida was at et-Tell or el-Araj, or both were parts of one settlement, is actively argued. The lake shore has shifted since antiquity, which complicates the question.",
@@ -1008,8 +1018,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "The kingdom of heaven",
     role: "God’s reign, announced by John and Jesus",
     aliases: [
-      { t: "kingdom of heaven", in: ["mt 3-4", "mt 5-7"] },
-      { t: "kingdom of God", in: ["jn 3", "mk 1:15", "lk 4:43", "mt 6:33", "lk 6:20"] },
+      { t: "kingdom of heaven", in: ["mt 3-4", "mt 5-7", "mt 8:11", "mt 10:7", "mt 11:11-12", "mt 13"] },
+      { t: "kingdom of God", in: ["jn 3", "mk 1:15", "lk 4:43", "mt 6:33", "lk 6:20", "mt 12:28", "mk 4", "lk 7:28", "lk 8:1", "lk 8:10", "lk 9:2"] },
       { t: "gospel of the kingdom", in: ["mt 4:23"] },
     ],
     summary: "God’s rule breaking into the world, the central theme of Jesus’ preaching. Matthew usually says “kingdom of heaven,” following the Jewish habit of speaking reverently of God by saying “heaven”; the other Gospels say “kingdom of God.” The meaning is the same.",
@@ -1032,6 +1042,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Mark sums up Jesus’ preaching in Galilee in one sentence: “The time is fulfilled, and the kingdom of God is near. Repent and believe in the gospel!” (Mark 1:15). The waiting is over; God’s reign has come close in Jesus himself. Matthew calls his message “the gospel of the kingdom” (Matthew 4:23), and in Luke Jesus says, “I must preach the good news of the kingdom of God to the other towns as well, because that is why I was sent” (Luke 4:43).",
           "The healings and exorcisms that crowd these chapters are signs of the kingdom at work: unclean spirits obey, the sick are made whole, lepers are cleansed, and sins are forgiven. Jesus later says, “if I drive out demons by the Spirit of God, then the kingdom of God has come upon you” (Matthew 12:28).",
         ]
+      },
+      {
+        h: "In Parables and Power",
+        p: [
+          "This story is where Jesus explains the kingdom most fully, and he does it in [[parable|parables]]. It is like seed scattered on different soils ([[sowing]]), like seed that grows while the farmer sleeps, like a [[mustard-seed|mustard seed]] and like [[leaven]]: hidden and small at first, certain and vast in the end. It is like a [[darnel|field sown with weeds]] or a [[dragnet|net]] full of good and bad fish, with the sorting left to the end of the age; and it is like [[hidden-treasure|treasure and a pearl]] worth selling everything to gain. To the disciples, Jesus says, “the mystery of the kingdom of God has been given” (Mark 4:11).",
+          "The kingdom is also something done. The Twelve are sent to preach “The kingdom of heaven is near” and to heal (Matthew 10:7), and Jesus says that the least in the kingdom is greater than [[john-baptist|John the Baptist]] (Matthew 11:11). At Capernaum he promises that many will come “from the east and the west” to feast with Abraham, Isaac and Jacob in the kingdom of heaven (Matthew 8:11).",
+        ]
       }
     ],
     facts: [
@@ -1042,8 +1059,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "john-baptist", label: "Announced it was near" },
       { id: "nicodemus", label: "Told how to enter it" },
       { id: "born-again", label: "The way in" },
+      { id: "parable", label: "How Jesus explained it" },
+      { id: "mustard-seed", label: "Small beginnings, great end" },
     ],
-    refs: ["Matthew 3:2", "Matthew 4:17", "Matthew 4:23", "Mark 1:15", "Luke 4:43", "John 3:3–5", "Daniel 2:44", "Daniel 7:13–14"],
+    refs: ["Matthew 3:2", "Matthew 4:17", "Matthew 4:23", "Mark 1:15", "Luke 4:43", "John 3:3–5", "Mark 4:11", "Matthew 13:24–52", "Matthew 10:7", "Daniel 2:44", "Daniel 7:13–14"],
   },
   {
     id: "fasting",

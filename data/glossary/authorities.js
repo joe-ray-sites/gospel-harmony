@@ -119,7 +119,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Herod Antipas",
     role: "Ruler of Galilee and Perea, 4 BC–AD 39",
-    aliases: ["Herod the tetrarch", { t: "Herod", in: ["lk 3", "lk 23"] }],
+    aliases: ["Herod the tetrarch", { t: "Herod", in: ["lk 3", "lk 23", "mt 14", "mk 6:14-22", "lk 8:3", "lk 9:7-9"] }, { t: "King Herod", in: ["mk 6:14"] }],
     summary: "A son of Herod the Great who ruled Galilee, Jesus’ home region, under Rome, and who had executed John the Baptist. Pilate sent Jesus to him; Herod mocked Jesus and sent him back, and that day he and Pilate became friends.",
     sections: [
       { h: "Who he was", p: [
@@ -129,6 +129,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Forerunner story", p: [
         "Luke lists “Herod tetrarch of Galilee” among the rulers when John began to preach, beside his half-brother [[philip-tetrarch|Philip]]. Perea, east of the Jordan, was also his, so much of John’s ministry by the river may have taken place within Antipas’s territory. Luke then tells John’s fate ahead of time, before the baptism of Jesus: John rebuked Herod “regarding his brother’s wife Herodias and all the evils he had done,” and Herod “added this to them all: He locked John up in prison.”",
         "Josephus says John was held and killed at Machaerus, Antipas’s fortress east of the Dead Sea, because Herod feared his influence over the crowds. Mark’s fuller account shows a ruler torn between fear of John, fascination with him, and fear of losing face before his guests. When Jesus heard John had been arrested, He withdrew to Galilee – into Antipas’s own territory – and began His public preaching there."
+      ] },
+      { h: "In the Parables story", p: [
+        "By now reports of Jesus had reached the court. Mark says that “King Herod” – the courtesy title Galileans gave him – heard people calling Jesus John raised from the dead, or [[elijah|Elijah]], or one of the prophets, and that his own conscience settled the question: “John, whom I beheaded, has risen from the dead!” Luke’s Herod is more puzzled than terrified – “I beheaded John, but who is this man I hear such things about?” – and he kept trying to see Jesus, a wish granted only on the day of the trial.",
+        "Mark and Matthew then go back to tell how John died. Herod had arrested him on account of Herodias, the wife of his brother [[herod-philip|Philip]], yet he feared John as “a righteous and holy man,” protected him, and liked to listen to him, though John’s words left him greatly perplexed. At his birthday banquet for his nobles, his commanders and “the leading men of Galilee,” [[herodias-daughter|Herodias’ daughter]] danced, and Herod swore to give her anything she asked. Trapped by his oath and by his guests’ eyes, he sent the executioner. Matthew adds that he had wanted to kill John but feared the people, who held John to be a prophet.",
+        "The Gospels draw a weak man rather than a monster: curious about holy men, moved by them, and yet ruled by his wife’s grudge, his pride and his fear of losing face. Meanwhile Jesus had followers inside his own household: [[joanna]], the wife of his manager [[chuza|Chuza]], was helping to pay for Jesus’ travels (Luke 8:3)."
       ] },
       { h: "In the Passion story", p: [
         "Antipas was in Jerusalem for Passover. When Pilate learned Jesus was a Galilean, he sent him to Herod: a courtesy, and perhaps a way to share or shed responsibility. Herod was delighted, hoping to see a miracle, and questioned Jesus at length, but Jesus said nothing. As the [[chief-priests]] and [[scribes]] accused him, Herod and his soldiers mocked Jesus, dressed him in a fine robe, and sent him back. Only Luke tells this episode."
@@ -152,6 +157,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "philip-tetrarch", label: "His half-brother, ruler of the lands to the northeast" },
       { id: "herodians", label: "Partisans of his dynasty" },
       { id: "joanna", label: "Wife of his steward; a follower of Jesus" },
+      { id: "chuza", label: "Manager of his household, Joanna’s husband" },
+      { id: "herodias-daughter", label: "Danced at his birthday banquet and asked for John’s head" },
+      { id: "herod-philip", label: "His half-brother, Herodias’ first husband" },
       { id: "chief-priests", label: "Accused Jesus before him" },
       { id: "scribes", label: "Accused Jesus before him" },
       { id: "caesar", label: "Tiberius, his patron in Rome" },
@@ -160,7 +168,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "herod-great", label: "His father, king at Jesus’ birth" },
       { id: "archelaus", label: "His full brother, ruler of Judea" }
     ],
-    refs: ["Luke 3:1", "Luke 3:19–20", "Matthew 4:12", "Mark 6:14–29", "Luke 9:7–9", "Luke 13:31–33", "Luke 23:6–12", "Luke 23:15", "Acts 4:27"],
+    refs: ["Luke 3:1", "Luke 3:19–20", "Matthew 4:12", "Mark 6:14–29", "Matthew 14:1–12", "Luke 8:3", "Luke 9:7–9", "Luke 13:31–33", "Luke 23:6–12", "Luke 23:15", "Acts 4:27"],
     debated: "Luke never explains the earlier enmity between Herod and Pilate; suggestions include Pilate’s killing of Galileans (Luke 13:1) or a quarrel over gilded shields Pilate hung in Jerusalem, which Herod’s sons protested, but none is certain."
   },
   {
@@ -394,7 +402,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "sanhedrin", label: "One of its three groups" },
       { id: "scribes", label: "Fellow council members" },
       { id: "barabbas", label: "Persuaded the crowd to ask for him" },
-      { id: "joseph-arimathea", label: "Possibly one of their number" }
+      { id: "joseph-arimathea", label: "Possibly one of their number" },
+      { id: "capernaum-elders", label: "Village elders of a humbler kind, in Capernaum" }
     ],
     refs: ["Matthew 21:23", "Matthew 26:3–5", "Matthew 27:1–3", "Matthew 27:20", "Matthew 28:11–15", "Mark 8:31"]
   },
@@ -404,7 +413,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Scribes",
     role: "Experts in the Law of Moses",
-    aliases: ["scribes", "scribe", "teachers of the law"],
+    aliases: ["scribes", "scribe", "teachers of the law", "experts in the law"],
     summary: "Professional scholars of the Jewish law who copied, taught, and interpreted the Scriptures. Many were Pharisees, and some sat on the Sanhedrin. They joined the chief priests against Jesus, though one scribe in Mark earns his praise.",
     sections: [
       { h: "Who they were", p: [
@@ -415,6 +424,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ] },
       { h: "In the Galilee story", p: [
         "In the synagogue at [[capernaum]] the people were astonished that Jesus taught “as one who had authority, and not as the scribes,” who taught by citing earlier teachers. Scribes were the first to object to Him: when He told a [[paralytic|paralyzed man]] his sins were forgiven, they thought, “He is blaspheming! Who can forgive sins but God alone?” Mark’s “scribes who were Pharisees” then questioned why He ate at [[levi]]’s table with tax collectors, and in Luke they joined the Pharisees in watching to see if He would heal on the Sabbath. Luke also calls them “teachers of the law.”"
+      ] },
+      { h: "In the Parables story", p: [
+        "Mark says that the scribes who accused Jesus of being possessed by Beelzebul “had come down from Jerusalem” – a delegation, it seems, sent to look into the Galilean healer. They did not deny His exorcisms; they explained them: “By the prince of the demons He drives out demons.” Jesus answered with parables of a divided kingdom and a bound strong man (see [[satan]]), and warned that [[blasphemy-against-spirit|blasphemy against the Holy Spirit]] would never be forgiven, “because they were saying, ‘He has an unclean spirit.’” In Matthew some scribes then joined the [[pharisees]] in demanding a sign, and were offered only the sign of [[jonah|Jonah]].",
+        "Luke’s “experts in the law” (nomikoi) were legal scholars of the same kind; with the Pharisees, he says, they had refused John’s baptism and so “rejected God’s purpose for themselves.” Yet Jesus could speak well of a scribe. At the end of His parables He describes “every scribe who has been discipled in the kingdom of heaven” as a homeowner who brings out of his storeroom “new treasures as well as old” (Matthew 13:52)."
       ] }
     ],
     facts: [
@@ -427,9 +440,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "elders", label: "Fellow council members" },
       { id: "moses", label: "Interpreters of his Law" },
       { id: "paralytic", label: "Charged Jesus with blasphemy for forgiving him" },
-      { id: "levi", label: "Objected to Jesus eating at his house" }
+      { id: "levi", label: "Objected to Jesus eating at his house" },
+      { id: "satan", label: "Said Jesus drove out demons by Beelzebul" },
+      { id: "jesus-brothers", label: "Jesus’ family came for Him while the scribes accused Him" },
+      { id: "jonah", label: "Asked for a sign and were given his" }
     ],
-    refs: ["Mark 12:28–34", "Mark 12:38–40", "Matthew 23:1–36", "Mark 14:1", "Mark 15:31", "Mark 1:22", "Mark 2:6–7", "Mark 2:16", "Luke 5:17–21", "Luke 6:7"]
+    refs: ["Mark 12:28–34", "Mark 12:38–40", "Matthew 23:1–36", "Mark 14:1", "Mark 15:31", "Mark 1:22", "Mark 2:6–7", "Mark 2:16", "Luke 5:17–21", "Luke 6:7", "Mark 3:22–30", "Matthew 12:38–42", "Luke 7:30", "Matthew 13:52"]
   },
   {
     id: "pharisees",
@@ -437,7 +453,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Pharisees",
     role: "Popular lay movement devoted to the Law",
-    aliases: ["Pharisees", "Pharisee"],
+    aliases: ["Pharisees", { t: "Pharisee", not: ["lk 7:36-39"] }],
     summary: "A respected lay movement devoted to keeping God’s law in daily life (purity, tithing, Sabbath), guided by the traditions of the elders. Jesus’ sharpest debates were with them, though some Pharisees, like Nicodemus, were drawn to him.",
     sections: [
       { h: "Who they were", p: [
@@ -458,6 +474,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Galilee story", p: [
         "In Galilee the conflict begins. Pharisees and teachers of the law came “from every village of Galilee and Judea and from Jerusalem” to hear Jesus at Capernaum. Then came a series of objections, each sharper than the last: He claimed to forgive sins; He ate with tax collectors and sinners at [[levi]]’s house; His disciples did not fast; they picked grain on the [[sabbath|Sabbath]]; and He healed a man’s withered hand on the Sabbath in the synagogue.",
         "The Law allowed a hungry traveler to pick grain from a neighbor’s field by hand (Deuteronomy 23:25); the Pharisees’ objection was to doing it on the Sabbath, since picking could count as reaping. Jesus answered from Scripture – [[david|David]] and the consecrated bread, and, in Matthew, Hosea 6:6: “I desire mercy, not sacrifice.” After the withered hand, Mark says, the Pharisees went out and began plotting with the [[herodians]] how they might kill Him – the first mention of a plot in Mark."
+      ] },
+      { h: "In the Parables story", p: [
+        "Opposition hardens. In Matthew it is the Pharisees who say that Jesus drives out demons by Beelzebul, “the prince of demons” – first after He heals a mute man, then again when He heals a blind and mute man and the crowds begin to ask, “Could this be the Son of David?” With some [[scribes]] they demand a sign, and are told they will get only the sign of [[jonah|Jonah]]. Luke adds that the Pharisees and the experts in the law had refused John’s baptism and so “rejected God’s purpose for themselves.”",
+        "Yet in the same chapter of Luke a Pharisee, [[simon-pharisee|Simon]], invites Jesus to dinner. The scene that follows – a [[sinful-woman|sinful woman]] at Jesus’ feet and a host silently judging – shows what divided Jesus from many Pharisees. It was not whether God’s Law mattered, but whether holiness meant keeping sinners at a distance or welcoming them to forgiveness."
       ] }
     ],
     facts: [
@@ -477,9 +497,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "pilate", label: "Asked him for a guard at the tomb" },
       { id: "phylacteries", label: "Prayer boxes Jesus said they broadened" },
       { id: "levi", label: "Objected to Jesus eating with his guests" },
-      { id: "abiathar", label: "Jesus cited his day against their Sabbath charge" }
+      { id: "abiathar", label: "Jesus cited his day against their Sabbath charge" },
+      { id: "simon-pharisee", label: "A Pharisee who hosted Jesus at dinner" },
+      { id: "jonah", label: "They asked for a sign and were given his" },
+      { id: "two-blind-men", label: "Called the next healing the work of the prince of demons" }
     ],
-    refs: ["Matthew 3:7–10", "John 1:24–25", "John 3:1–2", "John 4:1–3", "Matthew 22:15–22", "Matthew 22:34–46", "Matthew 23:1–36", "John 11:47–57", "John 12:42", "Matthew 27:62–66", "Mark 2:16", "Mark 2:18", "Mark 2:23–28", "Mark 3:1–6", "Luke 5:17"],
+    refs: ["Matthew 3:7–10", "John 1:24–25", "John 3:1–2", "John 4:1–3", "Matthew 22:15–22", "Matthew 22:34–46", "Matthew 23:1–36", "John 11:47–57", "John 12:42", "Matthew 27:62–66", "Mark 2:16", "Mark 2:18", "Mark 2:23–28", "Mark 3:1–6", "Luke 5:17", "Matthew 9:34", "Matthew 12:22–42", "Luke 7:30", "Luke 7:36–50"],
     debated: "Scholars debate how far the Gospels’ harsh portrait reflects Jesus’ own conflicts and how far it reflects later tension between church and synagogue after AD 70."
   },
   {
@@ -596,7 +619,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "The centurion",
     role: "Roman officer in charge at the cross",
-    aliases: ["centurion"],
+    aliases: [{ t: "centurion", not: ["mt 8", "lk 7"] }],
     summary: "The Roman officer in charge at the crucifixion. Seeing how Jesus died, he declared him the Son of God (Matthew, Mark) or a righteous man (Luke), and he later confirmed Jesus’ death for Pilate.",
     sections: [
       { h: "Who he was", p: [
@@ -606,13 +629,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     ],
     facts: [
       "Later tradition named him Longinus, sometimes merging him with the soldier who pierced Jesus’ side.",
-      "Centurions are portrayed favorably in the Gospels and Acts, from the officer at Capernaum to Cornelius (Acts 10)."
+      "Centurions are portrayed favorably in the Gospels and Acts, from [[centurion-capernaum|the officer at Capernaum]] to Cornelius (Acts 10)."
     ],
     connections: [
       { id: "roman-soldiers", label: "The squad he commanded" },
       { id: "pilate", label: "Confirmed Jesus’ death to him" },
       { id: "joseph-arimathea", label: "His report allowed the body’s release" },
-      { id: "golgotha", label: "Where he kept watch" }
+      { id: "golgotha", label: "Where he kept watch" },
+      { id: "centurion-capernaum", label: "Another centurion, whose faith Jesus praised" }
     ],
     refs: ["Matthew 27:54", "Mark 15:39", "Luke 23:47", "Mark 15:44–45"]
   },
@@ -653,7 +677,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Judas Iscariot",
     role: "The disciple who betrayed Jesus",
-    aliases: [{ t: "Judas", not: ["jn 14"] }, "Judas Iscariot"],
+    aliases: [{ t: "Judas", not: ["jn 14", "mt 13:55", "mk 6:3"] }, "Judas Iscariot"],
     summary: "One of the Twelve and keeper of the group’s money, who went to the chief priests and agreed to hand Jesus over for thirty pieces of silver. He led the arrest party to Gethsemane, identified Jesus with a kiss, and then died in despair.",
     sections: [
       { h: "Who he was", p: [
@@ -688,7 +712,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "roman-soldiers", label: "Guided the cohort to the garden (John)" },
       { id: "gethsemane", label: "Where he betrayed Jesus with a kiss" },
       { id: "upper-room", label: "Left the Last Supper to betray Jesus" },
-      { id: "thaddaeus", label: "The other Judas among the Twelve, “not Iscariot”" }
+      { id: "thaddaeus", label: "The other Judas among the Twelve, “not Iscariot”" },
+      { id: "jesus-brothers", label: "Another Judas: one of Jesus’ brothers" }
     ],
     refs: ["Matthew 26:14–16", "Matthew 26:20–25", "Matthew 26:47–50", "Matthew 27:3–10", "John 12:4–6", "John 13:21–30", "Luke 22:3–6", "Acts 1:16–20", "Mark 3:19", "Luke 6:16"],
     debated: "The meaning of “Iscariot” is uncertain: “man of Kerioth” is the most common view, but others connect it with the sicarii (“dagger-men”) or an Aramaic word for “false one.”"

@@ -55,7 +55,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Satan, the devil",
     role: "The adversary who tempted Jesus in the wilderness",
-    aliases: ["Satan", "the devil", "tempter", { t: "evil one", in: ["mt 5:37", "mt 6:13", "jn 17:15"] }],
+    aliases: ["Satan", "the devil", "tempter", { t: "evil one", in: ["mt 5:37", "mt 6:13", "jn 17:15", "mt 13:19", "mt 13:38"] }, "Beelzebul", "prince of demons", "prince of the demons"],
     summary: "The spiritual adversary of God and His people, called Satan (“adversary”) in Hebrew and the devil (“slanderer”) in Greek. After Jesus’ baptism he tested Him for forty days in the wilderness and was refused three times with words of Scripture; Luke says he left Jesus “until an opportune time.”",
     sections: [
       {
@@ -73,6 +73,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         ],
       },
       {
+        h: "In the Parables story",
+        p: [
+          "In Galilee the conflict came into the open. The [[scribes]] from Jerusalem explained Jesus’ exorcisms by saying, “He is possessed by Beelzebul,” and “By the prince of the demons He drives out demons”; in Matthew the [[pharisees]] say the same. Beelzebul seems to be a form of Baal-zebub, “lord of flies,” the god of Ekron in 2 Kings 1:2 – perhaps a Jewish mockery of Baal-zebul, “Baal the prince” – and by Jesus’ day it had become a name for the ruler of the demons.",
+          "Jesus answered in parables. “How can Satan drive out Satan?” A kingdom or house divided against itself cannot stand. No one can plunder a strong man’s house unless he first ties up the strong man: Satan is the strong man, and Jesus is binding him and taking back what he held. To call the Spirit’s work Satan’s was the one sin Jesus said would [[blasphemy-against-spirit|never be forgiven]].",
+          "Satan appears in the parables too. In the parable of the sower he is like the birds that snatch the seed from the path – “the evil one comes and snatches away what was sown in his heart.” In the parable of the weeds “the enemy who sows them is the devil,” and the weeds are “the sons of the evil one.”",
+        ],
+      },
+      {
         h: "In the Passion story",
         p: [
           "Luke’s “until an opportune time” points ahead. Luke and John both say that Satan entered [[judas]] before the betrayal, and John adds that the devil had already put the idea into his heart. At the supper Jesus warns [[peter]], “Simon, Simon, Satan has asked to sift all of you like wheat,” but says He has prayed for him. In His teaching on the Mount of Olives, Jesus speaks of eternal fire “prepared for the devil and his angels.”",
@@ -84,6 +92,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "When Peter tries to talk Jesus out of the cross, Jesus answers him with the same words He used in the wilderness: “Get behind Me, Satan!” (Matthew 16:23).",
       "A traditional site of the temptation is the Mount of Temptation above Jericho, where the Greek Orthodox Monastery of the Temptation clings to the cliff; the Gospels do not name the place.",
       "The forty days echo Moses’ forty days on Sinai (Exodus 34:28), Elijah’s forty-day journey to Horeb (1 Kings 19:8), and Israel’s forty years in the wilderness.",
+      "The King James Version’s “Beelzebub” follows the Latin Bible and the Old Testament spelling; the Greek manuscripts of the Gospels read Beelzeboul.",
     ],
     connections: [
       { id: "angels", label: "Ministered to Jesus when the devil left" },
@@ -94,8 +103,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "wilderness", label: "Where he tested Jesus" },
       { id: "fasting", label: "Jesus’ forty-day fast before the temptation" },
       { id: "temple", label: "Set Jesus on its pinnacle" },
+      { id: "scribes", label: "Said Jesus drove out demons by his power" },
+      { id: "unclean-spirits", label: "The demons he rules" },
+      { id: "gerasene-demoniac", label: "Freed from a legion of his demons" },
     ],
-    refs: ["Matthew 4:1–11", "Mark 1:12–13", "Luke 4:1–13", "Luke 22:3", "Luke 22:31–32", "John 13:2", "John 13:27", "Matthew 25:41", "Job 1:6–12", "Deuteronomy 8:2–3"],
+    refs: ["Matthew 4:1–11", "Mark 1:12–13", "Luke 4:1–13", "Luke 22:3", "Luke 22:31–32", "John 13:2", "John 13:27", "Matthew 25:41", "Job 1:6–12", "Deuteronomy 8:2–3", "Mark 3:22–30", "Matthew 12:22–32", "Matthew 13:19", "Matthew 13:37–39", "2 Kings 1:2"],
     debated: "Scholars differ over how Jewish ideas of Satan developed: some see Persian dualism behind the growth of a personal evil power after the exile, while others trace it within Israel’s own Scriptures and apocalyptic writings. Interpreters also disagree whether the temptation, with its view of “all the kingdoms of the world in an instant,” describes physical journeys, a visionary experience, or an inner struggle told in pictures.",
   },
   {
@@ -208,7 +220,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "Followers of John the Baptist",
     aliases: [
       "John’s disciples",
-      { t: "his disciples", in: ["jn 1:35"] },
+      { t: "his disciples", in: ["jn 1:35", "mt 11:2", "lk 7:19"] },
       { t: "the two disciples", in: ["jn 1:37"] },
     ],
     summary: "The circle of followers who gathered around John the Baptist, learning his way of prayer and fasting. Some of Jesus’ first disciples came from among them; others stayed with John to the end, and groups who knew only “John’s baptism” were still found decades later.",
@@ -290,7 +302,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     facts: [
       "His coins were the first of any Jewish ruler to carry human portraits – Augustus, Tiberius, and even Philip himself – which his mostly non-Jewish subjects would not have minded.",
       "Jesus several times withdrew into Philip’s territory, perhaps partly to be beyond the reach of Antipas, who had killed John the Baptist.",
-      "He is a different man from the apostle [[philip]], and probably also from the “Philip” whom Mark 6:17 names as Herodias’s first husband.",
+      "He is a different man from the apostle [[philip]], and probably also from [[herod-philip|the “Philip”]] whom Mark 6:17 names as Herodias’s first husband.",
     ],
     connections: [
       { id: "herod-antipas", label: "His half-brother, tetrarch of Galilee" },
@@ -300,6 +312,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "caesar", label: "Tiberius, whose portrait he put on his coins" },
       { id: "lysanias", label: "Neighboring tetrarch named beside him in Luke 3:1" },
       { id: "philip", label: "The apostle – a different Philip, from Bethsaida" },
+      { id: "herod-philip", label: "His half-brother, Herodias’ first husband" },
+      { id: "herodias-daughter", label: "Salome, who became his wife" },
       { id: "bethsaida", label: "The town he rebuilt as Julias" },
     ],
     refs: ["Luke 3:1", "Matthew 16:13", "Mark 8:27", "Luke 9:10"],
@@ -317,7 +331,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       {
         h: "Who she was",
         p: [
-          "Herodias was the daughter of Aristobulus, one of the sons whom [[herod-great|Herod the Great]] had executed in 7 BC, and the sister of Agrippa I. She married within the family: first her half-uncle Herod, a son of Herod the Great by Mariamne II who lived as a private citizen, with whom she had a daughter, Salome. Then, according to Josephus, she left him for another half-uncle, [[herod-antipas|Antipas]], who divorced his own wife, a Nabatean princess, to marry her.",
+          "Herodias was the daughter of Aristobulus, one of the sons whom [[herod-great|Herod the Great]] had executed in 7 BC, and the sister of Agrippa I. She married within the family: first her half-uncle [[herod-philip|Herod]], a son of Herod the Great by Mariamne II who lived as a private citizen, with whom she had a daughter, Salome. Then, according to Josephus, she left him for another half-uncle, [[herod-antipas|Antipas]], who divorced his own wife, a Nabatean princess, to marry her.",
           "Josephus says Herodias “confounded the laws of our country” by divorcing a living husband. The Law forbade a man to marry his brother’s wife (Leviticus 18:16; 20:21), and John told Antipas plainly, “It is not lawful for you to have her” (Mark 6:18).",
         ],
       },
@@ -325,6 +339,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "In the story",
         p: [
           "Luke names her as the cause of John’s arrest: John rebuked Herod “regarding his brother’s wife Herodias and all the evils he had done,” and Herod “added this to them all: he locked John up in prison.” Mark tells the rest. Herodias wanted John dead, but Herod feared him as a righteous man and liked to listen to him. Her chance came at Herod’s birthday banquet, when her daughter danced and Herod rashly promised her anything; prompted by her mother, she asked for “the head of [[john-baptist|John the Baptist]] on a platter.”",
+        ],
+      },
+      {
+        h: "How she worked with others",
+        p: [
+          "Mark draws her as the will behind the deed. Herod hesitated, held back by fear and fascination; Herodias waited for her “opportunity,” and when it came she used her daughter to seize it. Matthew’s shorter account gives the wish to kill John to Herod himself, held back only by fear of the people, and makes Herodias the one who prompted her daughter’s request. Taken together the two accounts show a household where each could blame another – a ruler bound by an oath, a mother who did not ask in person, and a [[herodias-daughter|daughter]] who only did as she was told.",
         ],
       },
       {
@@ -345,6 +365,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "philip-tetrarch", label: "Her half-uncle and later her son-in-law" },
       { id: "herod-great", label: "Her grandfather" },
       { id: "salome", label: "A different Salome from her daughter" },
+      { id: "herodias-daughter", label: "Her daughter, who asked for John’s head at her prompting" },
+      { id: "herod-philip", label: "Her first husband" },
     ],
     refs: ["Luke 3:19–20", "Mark 6:17–29", "Matthew 14:3–12", "Leviticus 18:16"],
     debated: "Mark 6:17 and Matthew 14:3 call her first husband Philip, while Josephus calls him Herod and says it was Salome who married Philip the Tetrarch. Some think the first husband bore both names (“Herod Philip”); others think the Gospels confused two of the brothers.",
@@ -436,6 +458,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     ],
     connections: [
       { id: "abraham", label: "His grandfather" },
+      { id: "isaac", label: "His father" },
       { id: "rachel", label: "His beloved wife" },
       { id: "nathanael", label: "Jesus’ words to him recall Jacob" },
       { id: "samaritan-woman", label: "Called him “our father Jacob”" },
@@ -443,6 +466,6 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "levites", label: "Descendants of his son Levi" },
       { id: "jacobs-well", label: "The well tradition says he dug" },
     ],
-    refs: ["John 1:47–51", "John 4:5–12", "Genesis 28:10–17", "Genesis 32:22–30", "Genesis 33:18–20", "Matthew 1:2", "Luke 3:34"],
+    refs: ["John 1:47–51", "John 4:5–12", "Genesis 28:10–17", "Genesis 32:22–30", "Genesis 33:18–20", "Matthew 1:2", "Luke 3:34", "Matthew 8:11"],
   },
 ]);
