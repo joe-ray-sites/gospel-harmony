@@ -58,7 +58,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     summary: "After the raising of Lazarus, when the council resolved that Jesus must die, he “withdrew to a town called Ephraim in an area near the wilderness” and stayed there with his disciples (John 11:54). It is usually identified with the hilltop village of et-Taiyibeh, about 13 miles (20 km) north-northeast of Jerusalem, though the identification is not certain.",
     sections: [
       { h: "Then", p: [
-        "The town is probably the Ophrah of Benjamin in the Old Testament (Joshua 18:23; 1 Samuel 13:17), called Ephron or Ephrain in 2 Chronicles 13:19, and perhaps the Aphairema that was transferred from Samaria to Judea in the 140s BC (1 Maccabees 11:34). Josephus says Vespasian captured “Bethel and Ephraim” in AD 69 on his way to Jerusalem (Jewish War 4.551). In the early 300s Eusebius described a large village called Ephraim about five Roman miles east of Bethel, which fits et-Taiyibeh well.",
+        "The town is probably the Ophrah of Benjamin in the Old Testament (Joshua 18:23; 1 Samuel 13:17), called Ephron or Ephrain in 2 Chronicles 13:19, and perhaps the Aphairema that was transferred from Samaria to Judea in the 140s BC (1 Maccabees 11:34). Josephus says Vespasian captured “Bethel and Ephraim” in AD 69 on his way to Jerusalem (Jewish War 4.551). In the early 300s Eusebius, under Ophrah, placed a village of that name five Roman miles east of Bethel, which fits et-Taiyibeh well; in another entry he describes a very large village called Ephraim twenty miles north of Jerusalem.",
         "Et-Taiyibeh stands on a high hill, about 2,800 feet (850 m) above sea level, on the edge of the settled hill country. To the east the ground drops away through bare slopes toward the Jordan valley: the [[wilderness]] that John mentions. A town there was off the main roads, out of sight of Jerusalem, yet within a day’s walk of it and of the Jordan.",
       ]},
       { h: "In “The Road to Jerusalem”", p: [
@@ -71,7 +71,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     ],
     facts: [
       "John 11:54 is the only place the town is named in the New Testament.",
-      "The sixth-century Madaba mosaic map marks an “Ephron, also called Ephraea, where the Lord went,” which shows that the Gospel town was remembered and sought by Byzantine pilgrims.",
+      "The sixth-century Madaba mosaic map marks “Ephron, which is also Ephraea, where the Lord went,” which shows that the Gospel town was remembered and sought by Byzantine pilgrims.",
       "Ephraim is also the name of one of the tribes of Israel, whose territory lay just to the north; the town is a different thing.",
     ],
     connections: [
@@ -102,7 +102,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "The scene at the tomb is the climax of John’s account of Jesus’ public signs. Jesus wept, was “deeply moved,” and prayed aloud “for the benefit of the people standing here” (John 11:35–42). The raising sent some of the witnesses to the Pharisees and led to the council meeting at which Caiaphas spoke (John 11:46–53). John later sets Jesus’ own grave, also closed with a stone and left with its grave cloths, beside this one: but where Lazarus came out still bound, Jesus’ cloths were left behind (John 20:5–7).",
       ]},
       { h: "Today", p: [
-        "The Bordeaux Pilgrim, in AD 333, was shown “the crypt where Lazarus was laid” at Bethany, and the pilgrim Egeria describes services there in the late 300s. Churches stood over the tomb from the Byzantine period on. After the site came to lie within a mosque, a new entrance was cut from the street in the early modern period, and visitors now go down a steep, narrow stairway of about two dozen steps to a small vestibule and the burial chamber below. Whether this is Lazarus’s tomb cannot be proved, but it is one of the oldest continuously remembered sites connected with the Gospels.",
+        "The Bordeaux Pilgrim, in AD 333, was shown “the crypt where Lazarus was laid” at Bethany, and the pilgrim Egeria describes services there in the late 300s. Churches stood over the tomb from the Byzantine period on. After the site came to lie within a mosque, the Franciscans were allowed to cut a new entrance from the street in the later 1500s, and visitors now go down a steep, narrow stairway of about two dozen steps to a small vestibule and the burial chamber below. Whether this is Lazarus’s tomb cannot be proved, but it is one of the oldest continuously remembered sites connected with the Gospels.",
       ]},
     ],
     facts: [
@@ -294,7 +294,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     facts: [
       "In Luke each servant receives the same sum, one mina; in Matthew’s parable of the talents the sums differ “according to his own ability” (Matthew 25:15).",
       "The first servant’s mina grew tenfold, the second’s fivefold.",
-      "The wicked servant kept the money “in a piece of cloth”; the Babylonian Talmud later held that the only safe way to guard entrusted money was to bury it, so a man who merely wrapped it in a cloth was liable if it was lost (Bava Metzia 42a).",
+      "The wicked servant kept the money “in a piece of cloth”; the Mishnah later made a man who tied entrusted money in a cloth and slung it over his back liable if it was lost, and the Babylonian Talmud held that money could be safely guarded only in the ground (Bava Metzia 3:10; 42a).",
     ],
     connections: [
       { id: "talent", label: "Sixty minas made a talent" },

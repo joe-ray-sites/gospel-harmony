@@ -179,7 +179,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "In “The Road to Jerusalem”",
         p: [
           "“One Sabbath, Jesus went to eat in the home of a leading Pharisee, and those in attendance were watching Him closely.” In front of him was a [[man-with-dropsy|man with dropsy]]. Jesus asked the lawyers and Pharisees, “Is it lawful to heal on the Sabbath or not?” They said nothing; he healed the man and asked, “Which of you whose son or ox falls into a pit on the Sabbath day will not immediately pull him out?” (Luke 14:1–5). Sabbath meals were often the week’s best, prepared the day before, and the [[banquet]] sayings that follow belong to the same dinner.",
-          "Jesus’ question assumes that most of his hearers would rescue a child or an animal. Opinion was not unanimous: the Damascus Document, found among the Dead Sea Scrolls, forbids lifting an animal out of a pit on the Sabbath (CD 11.13–14), though it allows a human being to be helped out of water.",
+          "Jesus’ question assumes that most of his hearers would rescue a child or an animal. Opinion was not unanimous: the Damascus Document, found among the Dead Sea Scrolls, forbids lifting an animal out of a pit on the Sabbath (CD 11:13–14); its next rule, on a person who falls into water, is read by some scholars as allowing a rescue and by others as forbidding even a ladder or rope.",
         ]
       },
     ],

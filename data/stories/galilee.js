@@ -11,8 +11,8 @@ window.STORIES = (window.STORIES || []).concat([{
   act: "ministry",
   order: 30,
   sub: "From the synagogue at Nazareth to the twelve on the mountain.",
-  blurb: "Rejected in His hometown, Jesus makes Capernaum His base. He calls fishermen, heals the sick, touches a leper, forgives a paralyzed man, eats with tax collectors, and clashes with the Pharisees over the Sabbath — then chooses twelve to be with Him.",
-  lede: "Back in Galilee, Jesus announces that the kingdom of God has come near, and for a season everything happens at once. Mark tells it at full speed — “immediately” is his favorite word — and Matthew and Luke follow much of his order, so this is where the first three Gospels run most closely side by side. John adds a visit to Jerusalem and a healing at the pool of Bethesda. By the end, the crowds come from every direction, the religious leaders are plotting, and Jesus has chosen the Twelve.",
+  blurb: "A hometown sermon in Nazareth, fishermen by the lake, and a kingdom that has come near.",
+  lede: "Back in the towns and fishing villages of Galilee, a carpenter’s son stands up to read in His hometown synagogue, and nothing there will be the same again.",
   colophon: "Section divisions follow A. T. Robertson's <i>Harmony of the Gospels</i> (sections 37–53), checked against Kurt Aland's <i>Synopsis of the Four Gospels</i>. The order follows Mark, which Luke largely shares. Matthew gathers many of these events into his chapters 8–9 and 12, arranged by theme around the Sermon on the Mount, so his parallels jump about; the notes point these out.",
   start: "fishers-of-men",
   range: {

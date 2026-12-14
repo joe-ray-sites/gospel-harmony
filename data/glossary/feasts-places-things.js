@@ -56,7 +56,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     summary: "The covered colonnade, or porch, along the eastern edge of the temple’s outer court, looking out over the Kidron Valley. Jesus was walking there at the Feast of Dedication in winter when he was challenged, “If You are the Christ, tell us plainly.” After the resurrection the first believers gathered in the same place.",
     sections: [
       { h: "Then", p: [
-        "Herod the Great surrounded the vast outer court of the [[temple]] with porticoes: rows of tall stone columns carrying a roof of cedar, open toward the court and backed by the outer wall (Josephus, Jewish War 5.190). They gave shade in summer and shelter from rain and wind in winter, and teachers and their listeners gathered under them.",
+        "Herod the Great surrounded the vast outer court of the [[temple]] with porticoes: rows of tall stone columns carrying a roof of cedar, open toward the court and backed by the outer wall (Josephus, Jewish War 5.190–192). They gave shade in summer and shelter from rain and wind in winter, and teachers and their listeners gathered under them.",
         "The portico on the east side carried Solomon’s name. Josephus says that when the temple work ended under Agrippa II, people asked him to rebuild this eastern portico, “the work of King Solomon,” standing above a deep valley; he refused, because of the cost (Antiquities 20.220–222). It was probably older than Herod’s other porticoes, or stood on older foundations, and popular memory attached it to the builder of the first temple. Solomon’s own temple had been destroyed by the Babylonians in 586 BC.",
       ]},
       { h: "In “At the Feasts in Jerusalem”", p: [
@@ -96,7 +96,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     sections: [
       { h: "Then", p: [
         "Luke’s word is pandocheion, a house that “receives all”: a commercial inn where travelers paid for a bed, food and care for their animals. It is a different word from the kataluma of Luke 2:7 (see [[inn]]). Inns in the Roman world often had a poor reputation, and travelers who could stay with relatives or friends usually did.",
-        "The road “down from Jerusalem to [[jericho|Jericho]]” drops more than 3,300 feet (1,000 m) in about 17 miles (27 km), from the hill country to below sea level, through the Judean [[wilderness]]. Part of it climbs the Ascent of Adummim, “the red ascent” of Joshua 15:7, named for the reddish rock. Jerome, writing around AD 400, explained Adummim as a place “of blood” because of the robbers there.",
+        "The road “down from Jerusalem to [[jericho|Jericho]]” drops more than 3,300 feet (1,000 m) in about 17 miles (27 km), from the hill country to below sea level, through the Judean [[wilderness]]. Part of it climbs the Ascent of Adummim, “the red ascent” of Joshua 15:7, named for the reddish rock. Jerome, in a letter of AD 404, explained Adummim as a place “of blood” because of the robbers there (Letter 108.12).",
       ]},
       { h: "In “At the Feasts in Jerusalem”", p: [
         "A priest and a Levite passed by on the other side; a [[samaritans|Samaritan]] stopped. He bandaged the man’s wounds, poured on [[oil]] and wine (oil to soothe, wine to clean), put him on his own animal, brought him to an inn and took care of him. The next day he gave the innkeeper two [[denarius|denarii]] and promised to repay any further expense on his return (Luke 10:33–35). The [[good-samaritan|Samaritan]]’s care runs past the roadside rescue into the cost of the man’s recovery.",
@@ -172,14 +172,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Light was an old image for God’s presence and help: the pillar of fire that led Israel through the [[wilderness]] (Exodus 13:21), “The LORD is my light and my salvation” (Psalm 27:1), and the servant made “a light for the nations” (Isaiah 49:6). Zechariah’s vision of the last day, which ends with all nations coming up to keep the Feast of Tabernacles, promises light even when evening comes (Zechariah 14:7).",
       ]},
       { h: "In “At the Feasts in Jerusalem”", p: [
-        "Jesus said it “while teaching in the temple courts, near the [[treasury]]” (John 8:20). The Mishnah places the offering chests in the Court of the Women, where the great lamps stood. Against the lamps that lit up one city for one feast, Jesus claims to be light for the whole world, and not for a festival week but for life.",
+        "Jesus said it “while teaching in the temple courts, near the [[treasury]]” (John 8:20). The Mishnah’s offering chests are usually placed in the Court of the Women, where the great lamps stood. Against the lamps that lit up one city for one feast, Jesus claims to be light for the whole world, and not for a festival week but for life.",
         "“While I am in the world, I am the light of the world,” he said again, and then gave sight to the [[man-born-blind|man born blind]] (John 9:5–7). The chapter ends with the irony that the man who could not see came to see, while some who claimed to see were blind (John 9:39–41). John had announced the theme at the start: “The true Light who gives light to every man was coming into the world” (John 1:9).",
         "In the Sermon on the Mount Jesus said to his disciples, “You are the light of the world” (Matthew 5:14; see [[lamp]]). The disciples shine with a light that is first his.",
       ]},
     ],
     facts: [
       "“I am the light of the world” is one of seven “I am” sayings in John with a picture attached (see [[i-am]]).",
-      "The lamps of the Mishnah’s account were said to be 50 cubits (about 75 feet, 23 m) high, reached by ladders; the figure may be exaggerated.",
+      "The lamps of the Mishnah’s account were reached by ladders; a teaching in the Talmud makes them 50 cubits (about 75 feet, 23 m) high (Sukkah 52b), a figure that may be exaggerated.",
       "William Holman Hunt’s painting The Light of the World (1851–1853), showing Christ with a lantern knocking at a door, became one of the most reproduced religious pictures of the nineteenth century.",
     ],
     connections: [

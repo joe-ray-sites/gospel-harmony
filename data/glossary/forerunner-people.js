@@ -335,7 +335,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       {
         h: "In “Who Do You Say I Am?”",
         p: [
-          "Much of this story takes place in Philip’s lands or just beside them. Luke places the feeding of the five thousand near his city of [[bethsaida]]; Mark sets the healing of a [[blind-man-bethsaida|blind man]] there; and it was “in the villages around [[caesarea-philippi|Caesarea Philippi]],” the capital Philip had built at the springs of the Jordan and named for the emperor and himself, that Jesus asked, “Who do you say I am?” [[herod-great|Herod the Great]] had already built a white marble temple to Augustus there, beside the cave-shrine of the god Pan (Josephus, Antiquities 15.363); among shrines to a nature god and a deified emperor, Peter confessed Jesus as the Christ.",
+          "Much of this story takes place in Philip’s lands or just beside them. Luke places the feeding of the five thousand near his city of [[bethsaida]]; Mark sets the healing of a [[blind-man-bethsaida|blind man]] there; and it was “in the villages around [[caesarea-philippi|Caesarea Philippi]],” the capital Philip had built at the springs of the Jordan and named for the emperor and himself, that Jesus asked, “Who do you say I am?” [[herod-great|Herod the Great]] had already built a white marble temple to Augustus there, near the cave-shrine of the god Pan (Josephus, Antiquities 15.363); among shrines to a nature god and a deified emperor, Peter confessed Jesus as the Christ.",
         ],
       },
       {

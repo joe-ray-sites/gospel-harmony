@@ -11,8 +11,8 @@ window.STORIES = (window.STORIES || []).concat([{
   act: "ministry",
   order: 60,
   sub: "Bread in the wilderness, Peter's confession, and the mountain of glory.",
-  blurb: "Five thousand are fed and Jesus walks on the sea. Then He withdraws with the Twelve beyond Galilee, and at Caesarea Philippi asks the question at the heart of the Gospels: “Who do you say I am?” Peter answers, the Transfiguration follows, and Jesus sets His face toward Jerusalem.",
-  lede: "This is the only miracle all four Gospels tell: five thousand fed from five loaves and two fish. The crowd wants to make Jesus king by force, and He refuses. From here He spends less time with the crowds and more with the Twelve, often outside Herod's Galilee — in the region of Tyre and Sidon, in the Decapolis, and at Caesarea Philippi near the source of the Jordan. There He asks who people say He is, and then, “But who do you say I am?” Peter's answer, “You are the Christ,” is the turning point of the first three Gospels. At once Jesus begins to teach that He must suffer, die and rise again. A week later three disciples see Him transfigured on a mountain, and the story ends as He resolutely sets out for Jerusalem.",
+  blurb: "Bread in a lonely place, and a question Jesus puts to His closest friends.",
+  lede: "A hungry crowd follows Him into a lonely place by the lake, and before long Jesus will turn to His closest friends and ask the question at the heart of it all.",
   colophon: "Section divisions follow A. T. Robertson's <i>Harmony of the Gospels</i> (sections 72–95), checked against Kurt Aland's <i>Synopsis of the Four Gospels</i>. Mark's order is followed; Luke omits Mark 6:45–8:26 (sometimes called Luke's “great omission”), going straight from the feeding of the five thousand to Peter's confession. John joins the story for the feeding, the walking on the water, and the discourse on the bread of life.",
   start: "peters-confession",
   range: {

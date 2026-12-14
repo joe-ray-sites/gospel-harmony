@@ -695,7 +695,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     facts: [
       "Abraham is traditionally dated to about 2000–1800 BC, though there is no record of him outside the Bible.",
       "The book of Jubilees (second century BC) says Abraham was the first to keep the Feast of Tabernacles, building booths and celebrating it “with joy” (Jubilees 16:20–31) – a striking background to Jesus’ words at that feast that Abraham “rejoiced” to see His day.",
-      "Irenaeus, in the second century, took “You are not yet fifty years old” to mean that Jesus was well past forty during His ministry (Against Heresies 2.22.6); most readers take it as a round figure for a man not yet old.",
+      "Irenaeus, in the second century, took “You are not yet fifty years old” to mean that Jesus was already past forty during His ministry (Against Heresies 2.22.5–6); most readers take it as a round figure for a man not yet old.",
       "In Passion Week Jesus answers the Sadducees by quoting “the God of Abraham, the God of Isaac, and the God of Jacob” (Mark 12:26).",
       "Marveling at a Gentile centurion’s faith, Jesus foresaw many coming “from the east and the west to share the banquet with Abraham, Isaac, and Jacob in the kingdom of heaven” (Matthew 8:11) – children of Abraham by faith, not by birth.",
     ],

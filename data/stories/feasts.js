@@ -11,8 +11,8 @@ window.STORIES = (window.STORIES || []).concat([{
   act: "ministry",
   order: 70,
   sub: "From the Feast of Tabernacles to the Feast of Dedication.",
-  blurb: "At the Feast of Tabernacles Jesus calls Himself living water and the light of the world, heals a man born blind, and names Himself the good shepherd. In the months before the winter Feast of Dedication He sends out the seventy-two, tells of a good Samaritan, teaches His disciples to pray, and warns the crowds to be ready.",
-  lede: "Jesus goes up to Jerusalem for the Feast of Tabernacles quietly, but by the middle of the week He is teaching openly in the temple courts, and the city is divided about Him. Is He a good man or a deceiver, a prophet or the Christ? John follows Him from that autumn feast to the Feast of Dedication in winter, through arguments that twice end with stones in hand. Luke fills the months between with teaching found in no other Gospel: the good Samaritan, Martha and Mary, a friend at midnight, a rich fool. Woven together, they show Jesus in Judea, pressing the question of who He is ever closer to Jerusalem.",
+  blurb: "Pilgrims crowd Jerusalem for the autumn feast, and the whole city is asking: will He come?",
+  lede: "The pilgrims are streaming up to Jerusalem for the autumn feast, and the whole city is whispering one question: will He come?",
   colophon: "Section divisions follow A. T. Robertson's <i>Harmony of the Gospels</i> (sections 96–111), checked against Kurt Aland's <i>Synopsis of the Four Gospels</i>. John supplies the frame: the Feast of Tabernacles (autumn) and the Feast of Dedication (winter). Following Robertson, Luke 10:1–13:21 is set in the months between, as a ministry in Judea; but Luke himself places it only “on the way” to Jerusalem (9:51), with few markers of place or time, and Aland prints Luke's long travel section in Luke's own order without fixing it to John's calendar. Other harmonies place these chapters in Galilee, Samaria or Perea. The story of the woman caught in adultery (John 7:53–8:11) is printed in this Bible text and is kept here where it stands, as Robertson does; it is missing from the earliest manuscripts, and its note explains.",
   start: "good-samaritan",
   range: {
@@ -167,7 +167,7 @@ window.STORIES = (window.STORIES || []).concat([{
       lk: "10:25-37",
       notes: [
         "The lawyer joins Deuteronomy 6:5 (love God) with Leviticus 19:18 (love your neighbor). In Mark 12:28–34 and Matthew 22:34–40, in Jesus' last week, it is Jesus who joins the same two commandments in answer to a scribe. Aland prints the passages side by side; Robertson and many others count two occasions.",
-        "The road from Jerusalem down to Jericho drops about 1,000 m (3,300 ft) in some 27 km (17 miles) through the Judean wilderness. It was notorious for robbers; Jerome, around AD 400, said the Ascent of Adummim (“the red ascent,” Joshua 15:7) on this road took its name from the blood shed there.",
+        "The road from Jerusalem down to Jericho drops about 1,000 m (3,300 ft) in some 27 km (17 miles) through the Judean wilderness. It was notorious for robbers; Jerome, in a letter of AD 404 (Letter 108.12), said the Ascent of Adummim (“the red ascent,” Joshua 15:7) on this road took its name from the blood shed there.",
         "A priest who touched a corpse became unclean (Leviticus 21:1–3; Numbers 19:11), and a man left “half dead” might look dead. Jesus does not give the priest's or the Levite's reasons.",
         "Jews and Samaritans had been bitter enemies for centuries; Luke has just told how a Samaritan village refused to receive Jesus (9:52–56). Two denarii was about two days' wages for a laborer (Matthew 20:2). Jesus turns the question from “Who is my neighbor?” to “Who acted as a neighbor?”",
       ],
@@ -295,7 +295,7 @@ window.STORIES = (window.STORIES || []).concat([{
       lk: "13:10-17",
       notes: [
         "This is the last time Luke shows Jesus teaching in a synagogue. Luke does not say where it was.",
-        "The synagogue leader does not dare rebuke Jesus directly and speaks to the crowd instead. Jesus answers from everyday practice: animals were led to water on the Sabbath, and the Mishnah discusses enclosures around wells for watering cattle on that day (Eruvin 2:1–4).",
+        "The synagogue leader does not dare rebuke Jesus directly and speaks to the crowd instead. Jesus answers from everyday practice: animals were led to water on the Sabbath, and the Mishnah discusses enclosures set up around wells on that day, sized so that a cow could stand inside and drink (Eruvin 2:1–4).",
         "“A daughter of Abraham” is a rare title, matched by Zacchaeus, “a son of Abraham” (19:9). Satan had bound her, as one might tie an ox; on the Sabbath of all days she should be untied.",
         "Luke tells two more Sabbath healings: the withered hand (6:6–11) and a man with dropsy (14:1–6).",
       ],

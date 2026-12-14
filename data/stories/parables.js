@@ -11,8 +11,8 @@ window.STORIES = (window.STORIES || []).concat([{
   act: "ministry",
   order: 50,
   sub: "Seeds and storms, a dead girl raised, and the Twelve sent out.",
-  blurb: "Jesus teaches in parables from a boat — the sower, the mustard seed, the hidden treasure — then shows His power over a storm, a legion of demons, sickness and death. His family thinks He is out of His mind, the scribes say He works for Beelzebul, and Herod has John beheaded.",
-  lede: "Jesus is now famous across Galilee, and opinion about Him divides. A Roman centurion trusts Him completely; His own family comes to take Him home; scribes from Jerusalem say His power comes from the prince of demons; and in prison John the Baptist sends to ask, “Are You the One who was to come?” Jesus answers in two ways. He tells parables, stories that reveal the kingdom to those with ears to hear and hide it from those without. And He acts: He calms a storm, frees a man possessed by a legion, heals a woman by her touch, and raises a girl from the dead. The story ends as He sends the Twelve to do the same, and Herod, hearing of it, fears that John has come back to life.",
+  blurb: "As His fame spreads around the lake, everyone must decide who this man really is.",
+  lede: "His name is now known in every village around the lake, and everyone, from Roman officers to His own family, has begun to decide what they make of Him.",
   colophon: "Section divisions follow A. T. Robertson's <i>Harmony of the Gospels</i> (sections 55–71), checked against Kurt Aland's <i>Synopsis of the Four Gospels</i>. Mark's order is followed from the Beelzebul controversy onward. Matthew places the storm, the Gerasene demoniac and Jairus' daughter in his chapters 8–9, before the parables, as part of his collection of ten miracles; the notes point these out.",
   start: "sower",
   range: {

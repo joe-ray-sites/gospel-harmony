@@ -228,7 +228,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Sitting opposite the treasury, Jesus watched rich people give large sums and a poor widow put in two small copper coins, “all she had to live on” (Mark 12:41–44). Days later, Judas flung his [[thirty-silver|thirty pieces of silver]] into the temple, and the [[chief-priests|chief priests]] ruled that blood money could not go into the treasury, buying the [[field-of-blood|potter’s field]] instead (Matthew 27:6–7).",
       ]},
       { h: "In “At the Feasts in Jerusalem”", p: [
-        "At the Feast of [[tabernacles|Tabernacles]] Jesus spoke “while teaching in the temple courts, near the treasury. Yet no one seized Him, because His hour had not yet come” (John 8:20). If the offering chests stood in the Court of the Women, as the Mishnah implies, this was the busy court where women as well as men could gather, and where the feast’s great golden lamps were lit at night, just after Jesus had said, “I am the light of the world” (John 8:12; see [[light-of-the-world]]).",
+        "At the Feast of [[tabernacles|Tabernacles]] Jesus spoke “while teaching in the temple courts, near the treasury. Yet no one seized Him, because His hour had not yet come” (John 8:20). If the offering chests stood in the Court of the Women, as is usually thought, this was the busy court where women as well as men could gather, and where the feast’s great golden lamps were lit at night, just after Jesus had said, “I am the light of the world” (John 8:12; see [[light-of-the-world]]).",
       ]},
     ],
     facts: [

@@ -11,8 +11,8 @@ window.STORIES = (window.STORIES || []).concat([{
   act: "ministry",
   order: 20,
   sub: "From the voice in the wilderness to the well in Samaria.",
-  blurb: "John the Baptist prepares the way. Jesus is baptized and tempted, gathers His first disciples, turns water into wine, and meets Nicodemus by night and a Samaritan woman at noon. Much of this year is told only by John.",
-  lede: "All four Gospels begin the public story with John the Baptist at the Jordan. Then they part ways: Matthew, Mark, and Luke move quickly to Galilee, while John lingers over a year the others pass by — the first disciples, the wedding at Cana, a Passover in Jerusalem, a conversation by night and another at a well. Woven together, they run from the wilderness to Jesus' return to Galilee, where His great ministry there begins.",
+  blurb: "A voice in the wilderness calls Israel to get ready for someone greater still to come.",
+  lede: "Before Jesus says a word in public, a voice is already crying out in the wilderness by the Jordan, telling Israel to get ready.",
   colophon: "Section divisions follow A. T. Robertson's <i>Harmony of the Gospels</i> (sections 20–36), checked against Kurt Aland's <i>Synopsis of the Four Gospels</i>. The first three Gospels pass straight from the temptation to Galilee; John's account of the months between is placed, as in most harmonies, before Jesus' return north. Dates are approximate: Luke dates John's preaching to “the fifteenth year of Tiberius,” about AD 28, and John says the temple had then been under construction for 46 years.",
   start: "baptism",
   range: {
