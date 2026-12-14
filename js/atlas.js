@@ -31,6 +31,7 @@
     golgotha: { map: "city", lat: 31.7786, lng: 35.2296, name: "Golgotha", term: "golgotha", lab: "l" },
     tomb: { map: "city", lat: 31.7781, lng: 35.2293, name: "The Tomb", term: "tomb", lab: "b", minor: true },
     "field-of-blood": { map: "city", lat: 31.7683, lng: 35.2330, name: "Field of Blood", sub: "Akeldama", term: "field-of-blood", lab: "b" },
+    bethesda: { map: "city", lat: 31.7814, lng: 35.2357, name: "Pool of Bethesda", term: "bethesda", lab: "t", minor: true },
     siloam: { map: "city", lat: 31.7705, lng: 35.2353, name: "Pool of Siloam", lab: "r", minor: true },
     bethphage: { map: "city", lat: 31.7801, lng: 35.2515, name: "Bethphage", term: "bethphage", lab: "t" },
     bethany: { map: "city", lat: 31.7712, lng: 35.2614, name: "Bethany", term: "bethany", lab: "b" },
@@ -53,12 +54,13 @@
     "great-sea": { map: "region", lat: 32.15, lng: 34.62, name: "Mediterranean Sea", kind: "label", rot: -72 },
 
     // The Forerunner (first year of the ministry)
-    "bethany-beyond": { map: "region", lat: 31.837, lng: 35.551, name: "Bethany beyond the Jordan", sub: "traditional baptism site", term: "bethany-beyond", lab: "l" },
-    temptation: { map: "region", lat: 31.700, lng: 35.360, name: "Wilderness", sub: "the temptation", term: "wilderness", lab: "b" },
+    "bethany-beyond": { map: "region", lat: 31.837, lng: 35.551, name: "Bethany beyond the Jordan", sub: "traditional baptism site", term: "bethany-beyond", lab: "l", minor: true },
+    temptation: { map: "region", lat: 31.700, lng: 35.360, name: "Wilderness", sub: "the temptation", term: "wilderness", lab: "b", minor: true },
     cana: { map: "region", lat: 32.746, lng: 35.342, name: "Cana", term: "cana", lab: "r" },
     capernaum: { map: "region", lat: 32.881, lng: 35.575, name: "Capernaum", term: "capernaum", lab: "l" },
+    "mount-beatitudes": { map: "region", lat: 32.882, lng: 35.556, name: "Mount of Beatitudes", sub: "traditional site", term: "mount-beatitudes", lab: "b" },
     bethsaida: { map: "region", lat: 32.910, lng: 35.630, name: "Bethsaida", term: "bethsaida", lab: "r", minor: true },
-    "jacobs-well": { map: "region", lat: 32.209, lng: 35.285, name: "Jacob’s Well", sub: "Sychar", term: "jacobs-well", lab: "r" },
+    "jacobs-well": { map: "region", lat: 32.209, lng: 35.285, name: "Jacob’s Well", sub: "Sychar", term: "jacobs-well", lab: "r", minor: true },
     gerizim: { map: "region", lat: 32.199, lng: 35.273, name: "Mount Gerizim", term: "mount-gerizim", lab: "l", minor: true },
     aenon: { map: "region", lat: 32.380, lng: 35.530, name: "Aenon near Salim", sub: "one proposed site", term: "aenon", lab: "l", minor: true },
 
@@ -143,6 +145,16 @@
       { from: "jacobs-well", to: "cana", via: [[32.45, 35.30]], label: "On to Galilee, where the Galileans welcome Him", scene: "welcomed-in-galilee" },
     ],
   };
+  journeys.galilee = {
+    map: "region", name: "The great Galilean ministry begins",
+    steps: [
+      { from: "capernaum", to: "cana", via: [[32.82, 35.45]], label: "A royal official walks from Capernaum to Cana to beg Jesus to heal his son", scene: "officials-son" },
+      { from: "cana", to: "nazareth", via: [], label: "Jesus reads Isaiah in the synagogue at Nazareth, and is driven out", scene: "nazareth-rejection" },
+      { from: "nazareth", to: "capernaum", via: [[32.76, 35.40], [32.84, 35.50]], label: "He goes down to Capernaum and makes it His home", scene: "capernaum-home" },
+      { from: "capernaum", to: "jerusalem", via: [[32.62, 35.565], [32.10, 35.555], [31.90, 35.48], [31.83, 35.36]], label: "Up to Jerusalem for a feast; a lame man healed at Bethesda", scene: "bethesda" },
+      { from: "jerusalem", to: "capernaum", via: [[32.05, 35.25], [32.45, 35.30], [32.75, 35.47]], label: "Back in Galilee, the Sabbath controversies and the choice of the Twelve", scene: "grain-fields" },
+    ],
+  };
   journeys.magi = {
     map: "levant", name: "The magi", alt: true,
     steps: [
@@ -220,6 +232,10 @@
     nathanael: { map: "region", points: ["cana", "bethany-beyond", "bethsaida", "nazareth"], journeys: ["forerunner"], steps: [F(2)] },
     "samaritan-woman": { map: "region", points: ["jacobs-well", "gerizim", "samaria"], journeys: ["forerunner"], steps: [F(5)] },
     "money-changers": { map: "city", points: ["temple", "antonia", "treasury"], journeys: [] },
+
+    // The Kingdom Comes to Galilee
+    bethesda: { map: "city", points: ["bethesda", "temple", "antonia"], journeys: [] },
+    gennesaret: { map: "region", points: ["capernaum", "tiberias", "sea-of-tiberias", "bethsaida"], journeys: [] },
 
     // The birth and childhood story
     bethlehem: { map: "levant", points: ["bethlehem", "jerusalem-l", "herodium", "rachel-tomb"], journeys: ["birth", "magi"], steps: [B(1), B(2), B(3)] },
@@ -426,7 +442,7 @@
       const r = (isF ? 6.5 : 4.5) * u;
       const off = 10 * u;
       let tx = x, ty = y, anchor = "middle";
-      let lab = p.lab;
+      let lab = (opts.labs && opts.labs[k]) || p.lab; // a map may move a crowded label
       const estW = p.name.length * fs * 0.64 + 6 * u; // keep labels inside the frame
       if (lab === "l" && x - off - estW < vx) lab = "r";
       else if (lab === "r" && x + off + estW > vx + vw) lab = "l";

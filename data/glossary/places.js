@@ -19,6 +19,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the birth story", p: [
         "Jerusalem shadows the story of Jesus’ birth too. When the [[magi|Magi]] arrive asking for the newborn king, [[herod-great|Herod]] “was disturbed, and all Jerusalem with him” (Matthew 2:3), and the city’s experts point the way to [[bethlehem|Bethlehem]] without going themselves. In Luke the city is a place of welcome: [[simeon|Simeon]] and [[anna|Anna]] greet the child in the [[temple]], among those “waiting for the redemption of Jerusalem” (Luke 2:38). Every year Jesus’ family made the Passover pilgrimage there, and at twelve he stayed behind (Luke 2:41–51).",
       ]},
+      { h: "At the start of Jesus’ ministry", p: [
+        "Crowds went out “from Jerusalem and all Judea” to be baptized by [[john-baptist|John]] in the Jordan (Matthew 3:5), and the city’s authorities sent priests and [[levites|Levites]] to ask him who he was (John 1:19). In the temptation, the devil takes Jesus to “the holy city” and sets him on the pinnacle of the [[temple]] (Matthew 4:5; Luke 4:9).",
+        "John’s Gospel brings Jesus up to Jerusalem early, for the [[passover|Passover]], where he clears the temple courts, works signs that many see, and talks by night with [[nicodemus|Nicodemus]] (John 2:13–3:21). Soon afterward, at [[jacobs-well|Jacob’s well]], the Samaritan woman sets Jerusalem against her own [[mount-gerizim|holy mountain]], and Jesus answers that true worship will be bound to neither place (John 4:20–24). Galileans who had been at the feast welcomed him home because of what they had seen him do in Jerusalem (John 4:45).",
+      ]},
+      { h: "In the Galilean ministry", p: [
+        "Even while Jesus worked in Galilee, Jerusalem was not far from view. John says he went up for “a feast of the Jews” and healed a man at the Pool of [[bethesda|Bethesda]], near the [[sheep-gate|Sheep Gate]] (John 5:1–9); the healing on the Sabbath led the Jerusalem authorities to seek his death. Back in Galilee, crowds came “from Jerusalem” to hear him (Mark 3:8), and Luke notes that Pharisees and teachers of the law from Jerusalem sat watching while he taught and forgave a paralyzed man (Luke 5:17).",
+      ]},
       { h: "Today", p: [
         "Jesus’ warnings came true in AD 70, when Roman armies under Titus burned the Temple and much of the city; Josephus, an eyewitness, describes the siege in grim detail. After a second revolt, Hadrian refounded it around AD 135 as a Roman colony, Aelia Capitolina, and the street plan of today’s Old City still partly follows his.",
         "The walls a visitor sees now were built by the Ottoman sultan Suleiman the Magnificent between 1537 and 1541. They enclose a smaller area than the first-century city: the original City of David and much of the southwestern hill (“Mount Zion”) now lie outside them. Excavations around the Old City reveal Herodian streets, houses, and the great stones of the Temple platform.",
@@ -34,8 +41,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "pilate", label: "Roman governor who came up for the festival" },
       { id: "caiaphas", label: "High priest who led its ruling council" },
       { id: "david", label: "King who made it his capital" },
+      { id: "mount-gerizim", label: "The Samaritans’ rival holy place" },
     ],
-    refs: ["Matthew 2:1–12", "Luke 2:22–51", "Matthew 21:10–11", "Matthew 23:37–39", "Luke 19:41–44", "Luke 21:20–24", "Luke 24:47–53"],
+    refs: ["Matthew 2:1–12", "Luke 2:22–51", "Matthew 4:5–7", "John 2:13–25", "John 4:20–24", "Matthew 21:10–11", "Matthew 23:37–39", "Luke 19:41–44", "Luke 21:20–24", "Luke 24:47–53"],
   },
   {
     id: "bethany",
@@ -63,12 +71,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "The Arabic name al-Eizariya preserves the memory of Lazarus.",
       "Fifteen stadia is roughly 2.8 kilometers, an easy walk of under an hour.",
       "Luke places the Ascension near Bethany; Acts 1:12 speaks more broadly of the Mount of Olives.",
+      "This is not the “Bethany beyond the Jordan” where John the Baptist was baptizing (John 1:28); that was a different place, east of the river, and John adds “beyond the Jordan” to keep the two apart.",
     ],
     connections: [
       { id: "lazarus", label: "Lived here; raised from his tomb" },
       { id: "martha", label: "Lived here and served at the dinner" },
       { id: "mary-bethany", label: "Lived here; anointed Jesus’ feet" },
       { id: "simon-leper", label: "Hosted Jesus at his house here" },
+      { id: "bethany-beyond", label: "A different Bethany, by the Jordan" },
     ],
     refs: ["John 11:1–44", "John 12:1–11", "Matthew 21:17", "Mark 14:3–9", "Luke 24:50–51"],
   },
@@ -138,7 +148,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "The Temple",
     role: "God’s house in Jerusalem, rebuilt by Herod",
-    aliases: ["temple courts", "temple", { t: "My Father’s house", in: ["lk 2:49"] }],
+    aliases: ["temple courts", "temple", { t: "My Father’s house", in: ["lk 2:49", "jn 2:16"] }],
     summary: "The vast Temple complex rebuilt by Herod the Great, the center of Jewish worship and national life. Jesus taught in its courts all week, overturned the money changers’ tables, and foretold its destruction.",
     sections: [
       { h: "Then", p: [
@@ -152,6 +162,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the birth story", p: [
         "Luke’s Gospel also begins here, while Herod’s rebuilding was still under way. The priest [[zechariah|Zechariah]], on duty with his [[priestly-division|division]], enters the sanctuary to burn [[incense]], and [[gabriel|Gabriel]] meets him beside the altar (Luke 1:8–22). Some weeks after Jesus’ birth, Mary and Joseph bring him to the temple courts to complete the mother’s [[purification]] and present their [[firstborn]] to the Lord; there the aged [[simeon|Simeon]] takes him in his arms, and the prophetess [[anna|Anna]] speaks of him to all who are waiting (Luke 2:22–38).",
         "At twelve, after the Passover, Jesus stays behind. His parents find him after three days in the temple courts, “sitting among the teachers, listening to them and asking them questions,” and he answers, “Did you not know that I had to be in My Father’s house?” (Luke 2:46–49). These are the first words of Jesus recorded in any Gospel.",
+      ]},
+      { h: "At the start of Jesus’ ministry", p: [
+        "In the second (Luke: third) temptation, the devil sets Jesus “on the pinnacle of the temple” and invites him to throw himself down, quoting Psalm 91’s promise that angels would catch him (Matthew 4:5–6; Luke 4:9–11). The Greek word means a “little wing” or edge, and its location is not known. Many have thought of the southeast corner of the platform, which towered over the Kidron Valley, or the end of the Royal Stoa along the south side, whose height above the valley Josephus says made onlookers dizzy. According to the second-century writer Hegesippus, James the brother of Jesus was later thrown from the same “pinnacle.”",
+        "John places a clearing of the temple at the beginning of Jesus’ ministry, at his first Passover in Jerusalem (John 2:13–22). Jesus drives out the animal sellers and [[money-changers|money changers]] with a whip of cords, saying, “How dare you turn My Father’s house into a marketplace!” Challenged for a sign, he answers, “Destroy this temple, and in three days I will raise it up again.” His hearers reply that the temple had taken forty-six years to build; John explains that he meant his body, and that the disciples understood only after the resurrection. Counting from the start of Herod’s work around 20/19 BC, forty-six years points to a Passover around AD 27 or 28, though the reckoning is not exact.",
+      ]},
+      { h: "In the Galilean ministry", p: [
+        "When the [[pharisees|Pharisees]] accused his disciples of breaking the Sabbath, Jesus pointed out that “on the Sabbath the priests in the temple break the Sabbath and yet are innocent,” since the Law required extra offerings that day (Numbers 28:9–10), and added, “One greater than the temple is here” (Matthew 12:5–6). He also recalled the [[consecrated-bread|consecrated bread]] that David ate, bread kept for the priests on the sanctuary table.",
+        "The temple stood in the background of other healings too. Jesus sent the cleansed leper to the priest with the offering the Law required (Mark 1:44), offerings made at the temple, and after the healing at [[bethesda|Bethesda]] he found the man “at the temple” (John 5:14).",
       ]},
       { h: "Today", p: [
         "The Romans destroyed the Temple in AD 70, about forty years after Jesus’ prophecy. Herod’s platform survives as the Temple Mount (in Arabic, the Haram al-Sharif), now crowned by the Dome of the Rock (completed 691/692) and al-Aqsa Mosque. Its retaining walls still stand, most famously the Western Wall, a place of Jewish prayer.",
@@ -170,9 +188,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "high-priest", label: "Its chief officiant" },
       { id: "zechariah", label: "Saw Gabriel in its sanctuary" },
       { id: "simeon", label: "Held the infant Jesus in its courts" },
+      { id: "money-changers", label: "Traded in its courts until Jesus drove them out" },
     ],
-    refs: ["Luke 1:8–22", "Luke 2:22–38", "Luke 2:41–51", "Matthew 21:12–16", "Mark 13:1–2", "Luke 21:5–6", "Mark 14:58", "Matthew 27:51", "Luke 24:53"],
-    debated: "Most scholars place the sanctuary itself where the Dome of the Rock now stands, but its precise position on the platform is still debated.",
+    refs: ["Luke 1:8–22", "Luke 2:22–38", "Luke 2:41–51", "Matthew 4:5–7", "Luke 4:9–12", "John 2:13–22", "Matthew 21:12–16", "Mark 13:1–2", "Luke 21:5–6", "Mark 14:58", "Matthew 27:51", "Luke 24:53"],
+    debated: "Most scholars place the sanctuary itself where the Dome of the Rock now stands, but its precise position on the platform is still debated. Scholars also differ over whether Jesus cleared the temple once, with John moving the event to the start of his Gospel, or twice, at the beginning and end of his ministry.",
   },
   {
     id: "treasury",
@@ -554,7 +573,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Galilee",
     role: "Northern region and Jesus’ home",
-    aliases: ["Galilee", "Galilean"],
+    aliases: ["Galilee", "Galilean", "Galileans"],
     summary: "The fertile northern region where Jesus grew up and spent most of his ministry, about 65 miles north of Jerusalem. Most of his disciples were Galileans, and the risen Jesus promised to meet them there.",
     sections: [
       { h: "Then", p: [
@@ -563,17 +582,29 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Passion story", p: [
         "The crowds hailed Jesus as “the prophet from Nazareth in Galilee” (Matthew 21:11). Women who had followed him from Galilee watched the crucifixion and burial. Jesus promised, “after I have risen, I will go ahead of you into Galilee” (Matthew 26:32), and Matthew ends there, on a mountain, with the Great Commission. John 21 records an appearance by the lake.",
       ]},
+      { h: "At the start of Jesus’ ministry", p: [
+        "Jesus came “from Nazareth in Galilee” to be baptized (Mark 1:9), and Luke dates John’s ministry partly by “Herod tetrarch of Galilee” (Luke 3:1). In John’s Gospel Jesus goes back north with his first disciples to a wedding at [[cana|Cana in Galilee]] and stays a few days in [[capernaum|Capernaum]] (John 2:1–12). After John the Baptist’s arrest, the first three Gospels have Jesus withdraw to Galilee and begin preaching there (Matthew 4:12; Mark 1:14; Luke 4:14). John has him return through [[samaria|Samaria]], and “the Galileans welcomed Him,” having seen what he did at the feast in Jerusalem (John 4:45).",
+        "Herod Antipas, who imprisoned John, also ruled Galilee, so Jesus’ “withdrawal” there was not a retreat to safety. Matthew sees it as the dawn foretold by Isaiah for “Galilee of the Gentiles,” where people living in darkness would see a great light (Matthew 4:13–16; Isaiah 9:1–2).",
+      ]},
+      { h: "In the Galilean ministry", p: [
+        "For a season Galilee was the stage for nearly everything. Jesus “went throughout Galilee, teaching in their [[synagogue|synagogues]], preaching the gospel of the kingdom, and healing every disease” (Matthew 4:23), walking from village to village, since that, he said, “is why I have come” (Mark 1:38). News spread “through the whole region of Galilee” (Mark 1:28) and beyond, until crowds came from [[judea|Judea]], [[jerusalem|Jerusalem]], [[idumea|Idumea]], the land [[perea|beyond the Jordan]] and the coast of [[tyre-sidon|Tyre and Sidon]] (Mark 3:7–8).",
+        "Galilee was also where opposition gathered. After the healing of the withered hand, the [[pharisees|Pharisees]] began plotting with the [[herodians|Herodians]], supporters of Galilee’s ruler [[herod-antipas|Herod Antipas]], how they might kill Jesus (Mark 3:6).",
+      ]},
     ],
     facts: [
       "Nazareth lies roughly 65 miles (105 km) north of Jerusalem as the crow flies.",
+      "Isaiah’s phrase “Galilee of the Gentiles” reflects the region’s mixed history; by Jesus’ day its villages were largely Jewish, with Gentile cities nearby.",
     ],
     connections: [
       { id: "herod-antipas", label: "Its ruler" },
       { id: "nazareth", label: "Jesus’ hometown in Galilee" },
+      { id: "cana", label: "Village of Jesus’ first sign" },
+      { id: "capernaum", label: "Lakeside town that became his base" },
       { id: "peter", label: "Galilean fisherman, betrayed by his accent" },
       { id: "mary-magdalene", label: "Followed Jesus from Galilee" },
+      { id: "zebulun-naphtali", label: "Its old tribal lands" },
     ],
-    refs: ["Matthew 26:32", "Matthew 28:7–10", "Matthew 28:16–20", "Luke 23:5–7", "Luke 23:49–55"],
+    refs: ["Mark 1:9", "Mark 1:14–15", "Matthew 4:23–25", "Mark 1:39", "Mark 3:7–8", "Matthew 4:12–16", "Luke 4:14", "John 2:1–12", "John 4:43–45", "Matthew 26:32", "Matthew 28:7–10", "Matthew 28:16–20", "Luke 23:5–7", "Luke 23:49–55"],
   },
   {
     id: "sea-of-tiberias",
@@ -581,7 +612,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Sea of Tiberias",
     role: "John’s name for the Sea of Galilee",
-    aliases: ["Sea of Tiberias"],
+    aliases: ["Sea of Tiberias", "Sea of Galilee", { t: "the sea", in: ["mt 4:13", "mt 4:18", "mk 1:16", "mk 2:13", "mk 3:7"] }],
     summary: "The freshwater lake of Galilee, named by John after the city of Tiberias on its western shore. Here the risen Jesus met seven disciples, filled their nets, and restored Peter.",
     sections: [
       { h: "Then", p: [
@@ -590,16 +621,23 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Passion story", p: [
         "After a fruitless night of fishing, seven disciples saw a stranger on the shore who told them to cast on the right side; the catch was 153 large fish. Breakfast waited on a charcoal fire, and there Jesus asked [[peter|Peter]] three times, “Do you love Me?” — undoing his three denials beside another charcoal fire (John 21). Today, the Church of the Primacy of St. Peter at Tabgha remembers the scene.",
       ]},
+      { h: "In the Galilean ministry", p: [
+        "Matthew and Mark call it “the Sea of Galilee,” and Luke “the [[gennesaret|Lake of Gennesaret]].” Walking along its shore, Jesus saw [[peter|Simon]] and [[andrew|Andrew]] throwing a circular cast net into the water, and farther on [[james-zebedee|James]] and [[john-apostle|John]] in a boat with their father [[zebedee|Zebedee]] and hired men, mending their nets; Zebedee’s family ran a business big enough to employ workers. “Come, follow Me,” Jesus said, “and I will make you fishers of men” (Mark 1:16–20).",
+        "The shore was his classroom too. He taught the crowds “beside the sea” (Mark 2:13), and when they grew so large that people pressed forward to touch him, he had a boat kept ready so he could speak from the water (Mark 3:9). [[capernaum|Capernaum]], his base, stood on the north shore.",
+      ]},
     ],
     facts: [
       "In 1986, during a drought, a fishing boat from around the time of Jesus was found in the mud near Ginosar; it is displayed nearby.",
+      "Mark’s Greek describes Simon and Andrew “casting around,” the motion of throwing a round cast net weighted at its edges.",
     ],
     connections: [
       { id: "peter", label: "Restored by Jesus on its shore" },
       { id: "thomas", label: "One of the seven fishing that night" },
       { id: "galilee", label: "The region around it" },
+      { id: "gennesaret", label: "Luke’s name for it" },
+      { id: "capernaum", label: "Jesus’ base on its north shore" },
     ],
-    refs: ["John 21:1–23"],
+    refs: ["John 21:1–23", "Matthew 4:18–22", "Mark 1:16–20", "Mark 2:13", "Mark 3:7–9", "John 6:1"],
   },
   {
     id: "nazareth",
@@ -618,9 +656,17 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "Luke and Matthew bring Jesus to Nazareth differently. In Luke, [[mary-mother|Mary]] and [[joseph|Joseph]] already live there; [[gabriel|Gabriel]] visits Mary in “a town in Galilee called Nazareth” (Luke 1:26), and after the birth and the presentation in the [[temple]] the family returns “to their own town” (Luke 2:39). In Matthew, Joseph comes back from [[egypt|Egypt]] intending to settle in Judea, but fear of [[archelaus|Archelaus]] and a warning dream send him north to Nazareth (Matthew 2:22–23). There Jesus “grew in wisdom and stature” (Luke 2:52), and the Gospels fall silent for some eighteen years.",
         "Matthew adds, “So was fulfilled what was spoken through the prophets: ‘He will be called a Nazarene’” (Matthew 2:23). No Old Testament verse says this. The most popular explanation is a wordplay on the Hebrew netzer, “branch,” from Isaiah 11:1: “a Branch from his roots will bear fruit,” a messianic title for David’s heir. Others think of the Nazirite, a man set apart to God like Samson (Judges 13:5), or of the theme that the Messiah would be despised, as Nazareth was. Matthew’s plural, “the prophets,” suggests a theme rather than a single quotation.",
       ]},
+      { h: "At the start of Jesus’ ministry", p: [
+        "Mark’s first mention of Jesus has him come “from Nazareth in Galilee” to be baptized by John in the Jordan (Mark 1:9). In John’s Gospel [[philip|Philip]] tells [[nathanael|Nathanael]] that they have found the one Moses and the prophets wrote about, “Jesus of Nazareth, the son of Joseph.” Nathanael’s reply, “Can anything good come from Nazareth?”, may reflect a neighboring village’s scorn (he came from [[cana|Cana]], a few miles away) or simply that Scripture said nothing of Nazareth. Philip’s answer is the Gospel’s invitation: “Come and see” (John 1:45–46).",
+        "Matthew says that after John’s arrest Jesus left Nazareth and settled in [[capernaum|Capernaum]] (Matthew 4:13). Luke follows Jesus’ return to Galilee with his rejection in the Nazareth synagogue, where he says that “no prophet is accepted in his hometown” (Luke 4:16–30); John quotes a similar saying as Jesus heads back to Galilee (John 4:44).",
+      ]},
+      { h: "In the Galilean ministry", p: [
+        "Luke makes the scene at Nazareth the opening of Jesus’ public work (Luke 4:16–30). On the Sabbath, “as was His custom,” he went to the [[synagogue]] where he had grown up, read from the [[isaiah-scroll|scroll of Isaiah]] about the Spirit-anointed bringer of good news, and announced, “Today this Scripture is fulfilled in your hearing.” The first reaction was admiration mixed with doubt: “Isn’t this the son of Joseph?” When Jesus answered that “no prophet is accepted in his hometown,” and pointed to God’s mercy on a widow of Sidon and on [[naaman|Naaman the Syrian]], admiration turned to fury. They drove him out and took him to “the brow of the hill on which the town was built,” to throw him off, “but Jesus passed through the crowd and went on His way.”",
+        "Matthew simply says that Jesus left Nazareth and went to live in [[capernaum|Capernaum]] (Matthew 4:13).",
+      ]},
       { h: "Today", p: [
         "Nazareth is now a large city, home to many Arab Christians and Muslims. The Basilica of the Annunciation (1969) stands over earlier churches and ancient village remains. In 2009 archaeologists uncovered the remains of a modest first-century house nearby. The town’s identification is not in doubt.",
-        "Excavations under and around the Basilica, led by the Franciscan Bellarmino Bagatti from 1955, found the traces of a farming village: grottoes, cisterns, grain silos, and wine and oil presses cut into the rock, with pottery from the Roman period. Beneath the nearby Sisters of Nazareth convent, the archaeologist Ken Dark has studied a first-century house partly cut into the hillside that Byzantine Christians seem to have venerated as the home where Jesus was raised. Such a link cannot be proven, but the remains show what Jesus’ village was like: small, poor, and Jewish, with stone vessels used for ritual purity. Greek Orthodox Christians remember the annunciation at the village spring, now Mary’s Well, beside the Church of St. Gabriel.",
+        "Since the Middle Ages, a steep hill about 2 miles (3 km) southeast of the old town, called the Mount of Precipice (Jebel Qafzeh), has been shown as the cliff of Luke 4:29, though cliffs closer to the ancient village fit Luke’s words better. Excavations under and around the Basilica, led by the Franciscan Bellarmino Bagatti from 1955, found the traces of a farming village: grottoes, cisterns, grain silos, and wine and oil presses cut into the rock, with pottery from the Roman period. Beneath the nearby Sisters of Nazareth convent, the archaeologist Ken Dark has studied a first-century house partly cut into the hillside that Byzantine Christians seem to have venerated as the home where Jesus was raised. Such a link cannot be proven, but the remains show what Jesus’ village was like: small, poor, and Jewish, with stone vessels used for ritual purity. Greek Orthodox Christians remember the annunciation at the village spring, now Mary’s Well, beside the Church of St. Gabriel.",
       ]},
     ],
     facts: [
@@ -632,9 +678,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "joseph", label: "Settled the family here" },
       { id: "gabriel", label: "Brought Mary the news here" },
       { id: "archelaus", label: "Fear of him sent the family north" },
+      { id: "synagogue", label: "Rejected Jesus in its synagogue" },
+      { id: "isaiah-scroll", label: "Read by Jesus in its synagogue" },
     ],
-    refs: ["Luke 1:26–38", "Luke 2:39–40", "Luke 2:51–52", "Matthew 2:22–23", "Isaiah 11:1", "Matthew 21:11", "Mark 14:67", "Mark 16:6", "John 18:5–7", "Luke 24:19"],
-    debated: "Where Matthew’s “He will be called a Nazarene” comes from is unresolved: the netzer (branch) wordplay, the Nazirite vow, or a general prophetic theme. Scholars also differ over how Luke’s Nazareth-to-Bethlehem account and Matthew’s Bethlehem-to-Nazareth account fit together.",
+    refs: ["Luke 1:26–38", "Luke 2:39–40", "Luke 2:51–52", "Matthew 2:22–23", "Isaiah 11:1", "Mark 1:9", "John 1:45–46", "Matthew 4:13", "Luke 4:16–30", "Matthew 21:11", "Mark 14:67", "Mark 16:6", "John 18:5–7", "Luke 24:19"],
+    debated: "Where Matthew’s “He will be called a Nazarene” comes from is unresolved: the netzer (branch) wordplay, the Nazirite vow, or a general prophetic theme. Scholars also differ over how Luke’s Nazareth-to-Bethlehem account and Matthew’s Bethlehem-to-Nazareth account fit together. Mark and Matthew describe a rejection at Nazareth later in the ministry (Mark 6:1–6; Matthew 13:53–58); many think Luke moved that event forward to open his account, while others think Jesus was rejected there twice.",
   },
   {
     id: "judea",
@@ -654,15 +702,24 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the birth story", p: [
         "Matthew and Luke both stress that Jesus was born in “Bethlehem in Judea,” David’s tribal homeland, in the days of “Herod king of Judea” (Luke 1:5). After Herod’s death in 4 BC his kingdom was divided, and Judea went to [[archelaus|Archelaus]], whose brutality was notorious; Matthew says Joseph was afraid to settle there and went to Galilee instead (Matthew 2:22).",
       ]},
+      { h: "At the start of Jesus’ ministry", p: [
+        "Luke dates the start of John’s preaching to the time when “Pontius Pilate was governor of Judea” (Luke 3:1), which began in AD 26. John preached in “the [[wilderness|wilderness of Judea]]” (Matthew 3:1), and people came out to him from “all Judea” (Matthew 3:5; Mark 1:5). In John’s Gospel, after the Passover, Jesus and his disciples spent time “in the Judean countryside,” baptizing, while John baptized nearby (John 3:22–23). When the [[pharisees|Pharisees]] heard that Jesus was gaining more disciples than John, he “left Judea and returned to Galilee” through [[samaria|Samaria]] (John 4:1–4).",
+      ]},
+      { h: "In the Galilean ministry", p: [
+        "People came to Jesus in Galilee from Judea (Mark 3:7; Luke 5:17), and the royal official went to him when he heard that Jesus “had come from Judea to Galilee” (John 4:47). Luke 4:44 says that Jesus “continued to preach in the synagogues of Judea,” though the scenes around it are in Galilee. Luke probably uses “Judea” in its broad sense, for the whole land of the Jews; some manuscripts read “Galilee” instead, likely a scribe’s correction.",
+      ]},
     ],
     facts: [
       "Joseph of Arimathea came from a “Judean town” (Luke 23:51).",
+      "Samaria, between Judea and Galilee, was governed by the same Roman prefect as Judea.",
     ],
     connections: [
       { id: "pilate", label: "Its Roman governor" },
       { id: "jerusalem", label: "Its chief city" },
       { id: "galilee", label: "Northern region under separate rule" },
+      { id: "wilderness", label: "Its desert, where John preached" },
+      { id: "samaria", label: "Neighboring region to the north" },
     ],
-    refs: ["Matthew 2:1–6", "Matthew 2:22", "Luke 1:5", "Luke 2:4", "Luke 23:5", "Matthew 24:15–21", "John 11:7–8"],
+    refs: ["Matthew 2:1–6", "Matthew 2:22", "Luke 1:5", "Luke 2:4", "Matthew 3:1–5", "Luke 3:1", "John 3:22", "John 4:1–4", "Luke 23:5", "Matthew 24:15–21", "John 11:7–8"],
   },
 ]);

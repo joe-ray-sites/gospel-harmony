@@ -9,7 +9,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "Simon Peter",
       "Peter",
       "Simon son of John",
-      { t: "Simon", in: ["mk 14:37", "lk 22:31", "lk 22:32", "lk 24:34"] },
+      { t: "Simon", in: ["jn 1:41", "mk 14:37", "lk 22:31", "lk 22:32", "lk 24:34", "mt 4:18", "mk 1:16", "mk 1:29-36", "lk 4:38", "lk 5:3-10", "mk 3:16", "lk 6:14"] },
+      { t: "Cephas", in: ["jn 1:42"] },
     ],
     summary: "A Galilean fisherman whom Jesus renamed “Rock,” Peter was the spokesman of the Twelve. In Passion Week he swore he would never fall away, denied Jesus three times that same night, and was afterward restored by the risen Lord.",
     sections: [
@@ -18,6 +19,20 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "Simon son of John was a fisherman from Bethsaida who lived in Capernaum on the Sea of Galilee, where he worked alongside his brother [[andrew]] and in partnership with Zebedee’s sons, [[james-zebedee|James]] and [[john-apostle|John]]. He was married; Jesus once healed his mother-in-law. Jesus gave him the nickname Cephas in Aramaic, Petros in Greek – both meaning “rock.”",
           "In every list of [[the-twelve]] his name comes first. With James and John he formed an inner circle that Jesus took with Him at key moments: the raising of Jairus’s daughter, the Transfiguration, and the night in [[gethsemane]].",
+        ],
+      },
+      {
+        h: "In the Forerunner story",
+        p: [
+          "John’s Gospel tells how Simon first met Jesus, not by the lake but in Judea, at [[bethany-beyond|Bethany beyond the Jordan]]. His brother Andrew, a disciple of [[john-baptist|John the Baptist]], had spent a day with Jesus and came to find him: “We have found the [[messiah|Messiah]].” Jesus looked at him and, before Simon had said a word, gave him a new name: “You are Simon son of John. You will be called Cephas.”",
+          "Peter then drops out of the scene; he is presumably among the disciples at the wedding in [[cana]], in [[capernaum]], at the Passover in Jerusalem, and in Samaria. The call to leave his nets, which Matthew, Mark and Luke tell, comes later in Galilee; most harmonies take John’s scene as the first meeting and the lakeside call as the summons to follow full-time.",
+        ],
+      },
+      {
+        h: "In the Galilee story",
+        p: [
+          "Back in Galilee, Jesus found Simon and [[andrew|Andrew]] casting their nets in the lake and called them: “Come, follow Me, and I will make you fishers of men.” Luke tells the same call through a story. Jesus borrowed Simon’s boat to teach from, then told him to put out into deep water. Simon objected – “we have worked hard all night without catching anything” – but obeyed, and the nets began to tear. He fell at Jesus’ knees: “Go away from me, Lord, for I am a sinful man.” Jesus answered, “Do not be afraid. From now on you will catch men.”",
+          "Simon’s house in [[capernaum]], which he shared with Andrew, became Jesus’ base. There Jesus healed [[simons-mother-in-law|his mother-in-law]], and the whole town gathered at the door. The next morning it was Simon who led the search for Jesus, who had gone out before dawn to pray: “Everyone is looking for You!” When Jesus chose [[the-twelve|the Twelve]] on the mountain, Simon’s name came first, with the note that Jesus had named him Peter.",
         ],
       },
       {
@@ -49,14 +64,17 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     ],
     connections: [
       { id: "andrew", label: "His brother, who first brought him to Jesus" },
+      { id: "philip", label: "From the same town, Bethsaida; one of the first five disciples" },
       { id: "john-apostle", label: "Inner-circle companion; prepared the Passover and ran to the tomb with him" },
       { id: "james-zebedee", label: "Inner-circle companion and fishing partner" },
       { id: "the-twelve", label: "Their spokesman, always listed first" },
       { id: "malchus", label: "The servant whose ear he cut off" },
       { id: "judas", label: "Fellow apostle; both failed Jesus that night, with very different endings" },
       { id: "mary-magdalene", label: "Brought him the news of the empty tomb" },
+      { id: "zebedee", label: "Father of his fishing partners James and John" },
+      { id: "simons-mother-in-law", label: "His mother-in-law, healed in his house" },
     ],
-    refs: ["Matthew 26:31–35", "Mark 14:66–72", "Luke 22:31–34", "Luke 22:54–62", "John 13:6–9", "John 18:10–11", "John 20:2–10", "John 21:15–19"],
+    refs: ["John 1:40–42", "Matthew 26:31–35", "Mark 14:66–72", "Luke 22:31–34", "Luke 22:54–62", "John 13:6–9", "John 18:10–11", "John 20:2–10", "John 21:15–19", "Matthew 4:18–20", "Mark 1:16–18", "Mark 1:29–37", "Luke 5:1–11", "Mark 3:16"],
   },
   {
     id: "john-apostle",
@@ -65,7 +83,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "John the Apostle",
     role: "Son of Zebedee; inner-circle disciple",
     aliases: [
-      { t: "John", in: ["mk 13", "mk 14", "lk 22"] },
+      { t: "John", in: ["mk 13", "mk 14", "lk 22", "mt 4:21", "mk 1:19", "mk 1:29", "mk 3:17", "lk 5:10", "lk 6:14"] },
       "the disciple whom He loved",
       "the disciple whom Jesus loved",
       "the one whom Jesus loved",
@@ -78,6 +96,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "John and his brother [[james-zebedee|James]] were sons of Zebedee, fishermen who left their father in the boat to follow Jesus. Their family seems to have been fairly well off – Mark mentions hired men. Jesus nicknamed the brothers “Boanerges,” Sons of Thunder, perhaps for their fiery temper: once they offered to call down fire on a Samaritan village that turned Jesus away.",
           "With [[peter]] and James, John was one of the three Jesus kept closest. The Synoptic Gospels name him with Peter preparing the [[passover]] meal and with the inner three in [[gethsemane]].",
+        ],
+      },
+      {
+        h: "In the Galilee story",
+        p: [
+          "Jesus found John and his brother in their father [[zebedee|Zebedee]]’s boat mending nets and called them; they left their father with the hired men and followed. Luke adds that the brothers were partners of Simon and were there for the great catch of fish. John was with Jesus at the house of Simon and Andrew in Capernaum, and on the mountain he was named among the Twelve, where Mark records the brothers’ nickname: Boanerges, “Sons of Thunder.”",
         ],
       },
       {
@@ -98,6 +122,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "The rumor that the beloved disciple would never die spread so widely that John’s Gospel stops to correct it (John 21:23).",
       "John 18:15–16 mentions “another disciple” known to the high priest who got Peter into the courtyard; many think it was the beloved disciple.",
       "John is the only one of the Twelve the Gospels place at the foot of the cross – if he is indeed the beloved disciple.",
+      "Many readers have identified him with the unnamed disciple of John the Baptist who followed Jesus with Andrew (John 1:35–40), which would make him one of Jesus’ very first followers; the Gospel never says so.",
     ],
     connections: [
       { id: "james-zebedee", label: "His brother; together the “Sons of Thunder”" },
@@ -107,8 +132,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "andrew", label: "Fellow Galilean fisherman" },
       { id: "lazarus", label: "An alternative candidate for the beloved disciple" },
       { id: "the-twelve", label: "One of the inner three" },
+      { id: "zebedee", label: "His father, left in the boat when he followed Jesus" },
     ],
-    refs: ["Mark 13:3", "Mark 14:33", "Luke 22:8", "John 13:23–25", "John 19:25–27", "John 20:2–8", "John 21:7", "John 21:20–24"],
+    refs: ["John 1:35–40", "Mark 13:3", "Mark 14:33", "Luke 22:8", "John 13:23–25", "John 19:25–27", "John 20:2–8", "John 21:7", "John 21:20–24", "Mark 1:19–20", "Luke 5:10", "Mark 3:17"],
     debated: "Whether the beloved disciple is John son of Zebedee is debated: tradition says yes, but some scholars propose Lazarus, a Jerusalem disciple known as John the Elder, or an unnamed follower.",
   },
   {
@@ -118,7 +144,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "James son of Zebedee",
     role: "Inner-circle apostle; brother of John",
     aliases: [
-      { t: "James", in: ["mk 13", "mk 14"] },
+      "James son of Zebedee",
+      { t: "James", in: ["mk 13", "mk 14", "mk 1:29", "lk 5:10", "lk 6:14"] },
       "sons of Zebedee",
     ],
     summary: "A fisherman and brother of John (probably the elder), James was one of the three disciples closest to Jesus. He was with Him on the Mount of Olives and in Gethsemane, and later became the first of the Twelve to die for his faith.",
@@ -128,6 +155,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "James and [[john-apostle|John]], “the sons of Zebedee,” left their father’s fishing business on the Sea of Galilee to follow Jesus. With [[peter]] they formed the inner circle, and in Passion Week James is among those who ask Jesus privately about the temple’s fate and whom Jesus takes deeper into [[gethsemane]] to keep watch. Their mother – possibly [[salome]] – once asked Jesus to seat her sons at His right and left in His kingdom.",
           "He should not be confused with “James the younger,” son of [[mary-james|another Mary]], or with James the brother of Jesus. Around AD 44 Herod Agrippa I had him put to death with the sword (Acts 12:2).",
+        ],
+      },
+      {
+        h: "In the Galilee story",
+        p: [
+          "Jesus called James and his brother from their father’s boat on the shore of Galilee, and they left [[zebedee|Zebedee]] with the hired men. Mark always names James first, which is why he is usually thought the elder. When the Twelve were chosen, Jesus named the two brothers Boanerges, “Sons of Thunder” – perhaps for the temper they showed when they wanted to call down fire on a Samaritan village (Luke 9:54).",
         ],
       },
     ],
@@ -140,8 +173,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "salome", label: "Possibly his mother" },
       { id: "mary-james", label: "Mother of a different James, “the younger”" },
       { id: "the-twelve", label: "One of the inner three" },
+      { id: "zebedee", label: "His father" },
+      { id: "james-alphaeus", label: "The other James among the Twelve" },
     ],
-    refs: ["Matthew 26:37", "Mark 13:3", "Mark 14:33", "John 21:2", "Acts 12:1–2"],
+    refs: ["Matthew 26:37", "Mark 13:3", "Mark 14:33", "John 21:2", "Acts 12:1–2", "Matthew 4:21–22", "Mark 1:19–20", "Luke 5:10", "Mark 3:17"],
     debated: "The identification of Zebedee’s wife with Salome rests on comparing Matthew 27:56 with Mark 15:40 and is likely but not certain.",
   },
   {
@@ -157,7 +192,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         h: "Who he was",
         p: [
           "Andrew was among the first to follow Jesus: John’s Gospel says he had been a disciple of [[john-baptist]], went after Jesus, and then fetched his brother [[peter]]. Later he brought Jesus the boy with five loaves and two fish.",
+          "In the Forerunner story, Andrew is one of the [[john-disciples|two disciples]] standing with John at [[bethany-beyond|Bethany beyond the Jordan]] when John points to Jesus: “Look, the [[lamb-of-god|Lamb of God]]!” The two follow Jesus, ask where He is staying, and spend the rest of the day with Him from “about the tenth hour.” Andrew’s first act afterward is to find his brother with the news, “We have found the [[messiah|Messiah]],” and bring him to Jesus. In Greek tradition he is called the Protokletos, “the first-called.”",
           "In Passion Week Andrew joins Peter, James and John in asking Jesus privately about the temple’s destruction (Mark 13:3). When some [[greeks]] approach [[philip]] asking to see Jesus, Philip tells Andrew, and together they bring the request to Jesus.",
+        ],
+      },
+      {
+        h: "In the Galilee story",
+        p: [
+          "In Galilee Andrew is called with his brother as they cast their nets into the lake, and he shares the house in [[capernaum]] where Jesus heals [[simons-mother-in-law|Peter’s mother-in-law]]; Mark calls it “the home of Simon and Andrew.” In Matthew and Luke he is listed second among the Twelve, beside his brother; in Mark he comes fourth, after Peter, James and John – the three Jesus took aside most often.",
         ],
       },
     ],
@@ -168,10 +210,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "peter", label: "His brother, whom he brought to Jesus" },
       { id: "philip", label: "Fellow townsman from Bethsaida; brought the Greeks to Jesus together" },
       { id: "john-baptist", label: "His first teacher" },
+      { id: "john-disciples", label: "The circle he belonged to before following Jesus" },
+      { id: "bethsaida", label: "His home town" },
       { id: "greeks", label: "Helped bring their request to Jesus" },
       { id: "the-twelve", label: "One of the first called" },
     ],
-    refs: ["Mark 13:3", "John 1:35–42", "John 12:20–22"],
+    refs: ["John 1:35–42", "John 1:44", "Mark 13:3", "John 6:8–9", "John 12:20–22", "Mark 1:16–18", "Mark 1:29", "Mark 3:18"],
   },
   {
     id: "thomas",
@@ -192,11 +236,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     ],
     facts: [
       "A strong ancient tradition says Thomas took the gospel to India; the St. Thomas Christians of Kerala trace their church to him.",
+      "In the lists of the Twelve in Mark and Luke he is paired with Matthew; Matthew’s own list reverses the order, “Thomas and Matthew the tax collector.” Only John’s Gospel gives Thomas any words.",
     ],
     connections: [
       { id: "the-twelve", label: "One of the Twelve" },
       { id: "peter", label: "Went fishing with him after the resurrection" },
       { id: "lazarus", label: "Was ready to die going to his village" },
+      { id: "levi", label: "Paired with him in the lists of the Twelve" },
     ],
     refs: ["John 11:16", "John 14:5", "John 20:24–29", "John 21:2"],
   },
@@ -206,27 +252,39 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Philip",
     role: "Apostle from Bethsaida",
-    aliases: ["Philip"],
+    aliases: [{ t: "Philip", not: ["lk 3:1"] }],
     summary: "One of the Twelve, from the same Galilean town as Peter and Andrew. In Passion Week some Greeks come to him asking to see Jesus, and at the supper he asks, “Lord, show us the Father.”",
     sections: [
       {
         h: "Who he was",
         p: [
           "Philip came from Bethsaida, on the north shore of the Sea of Galilee. He bore a Greek name, which may be why visiting [[greeks]] approached him first; he passed their request to [[andrew]], and the two brought it to Jesus. At the Last Supper his plain request – “Lord, show us the Father, and that will be enough for us” – draws Jesus’ answer: “Anyone who has seen Me has seen the Father.”",
-          "He is not the same person as Philip the evangelist of Acts 6 and 8, one of the seven chosen to serve the Jerusalem church.",
+          "He is not the same person as Philip the evangelist of Acts 6 and 8, one of the seven chosen to serve the Jerusalem church, nor as [[philip-tetrarch|Philip the Tetrarch]], the son of Herod who had rebuilt Bethsaida as a city.",
+        ],
+      },
+      {
+        h: "In the Forerunner story",
+        p: [
+          "Philip is the first person in John’s Gospel whom Jesus Himself seeks out and calls with the words “Follow Me.” He responds by doing what [[andrew]] had done the day before: he goes to find someone else. He tells [[nathanael]], “We have found the One [[moses|Moses]] wrote about in the Law, the One the prophets foretold – Jesus of Nazareth, the son of Joseph.” Met with scorn for Nazareth, he does not argue but borrows Jesus’ own invitation: “Come and see.”",
+          "His careful, literal habit of mind shows later too: faced with five thousand hungry people, he calculates that two hundred denarii of bread would not be enough (John 6:7).",
         ],
       },
     ],
     facts: [
       "Philip and Andrew are the only two of the Twelve with purely Greek names.",
+      "In every list of the Twelve Philip heads the second group of four names, and in all three Synoptic lists he comes just before [[bartholomew|Bartholomew]] – one reason Bartholomew is often identified with Philip’s friend Nathanael.",
     ],
     connections: [
       { id: "andrew", label: "Fellow townsman and partner in bringing the Greeks" },
+      { id: "nathanael", label: "His friend, whom he brought to Jesus" },
       { id: "peter", label: "From the same town, Bethsaida" },
+      { id: "philip-tetrarch", label: "A different Philip, ruler of the region round Bethsaida" },
+      { id: "bethsaida", label: "His home town" },
       { id: "greeks", label: "They came to him asking to see Jesus" },
       { id: "the-twelve", label: "One of the Twelve" },
+      { id: "bartholomew", label: "Always listed beside him" },
     ],
-    refs: ["John 1:43–46", "John 12:20–22", "John 14:8–11"],
+    refs: ["John 1:43–48", "John 6:5–7", "John 12:20–22", "John 14:8–11"],
   },
   {
     id: "the-twelve",
@@ -241,14 +299,23 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "the eleven disciples",
       "His apostles",
       "the apostles",
+      { t: "twelve of them", in: ["mk 3:14", "lk 6:13"] },
+      { t: "the twelve", in: ["mk 3:16"] },
     ],
     summary: "The twelve men Jesus chose to be with Him and to send out as His messengers. This week they share His last meal, fail Him at His arrest, and – minus Judas, as “the Eleven” – become the first witnesses commissioned to carry His message.",
     sections: [
       {
         h: "Who they were",
         p: [
-          "The Gospels list them as Simon [[peter]] and his brother [[andrew]]; [[james-zebedee|James]] and [[john-apostle|John]], sons of Zebedee; [[philip]], Bartholomew, [[thomas]], Matthew the tax collector, James son of Alphaeus, Thaddaeus, Simon the Zealot, and [[judas]] Iscariot. They included fishermen, a tax collector who had worked for the system, and a Zealot who may once have opposed it.",
+          "The Gospels list them as Simon [[peter]] and his brother [[andrew]]; [[james-zebedee|James]] and [[john-apostle|John]], sons of Zebedee; [[philip]], [[bartholomew|Bartholomew]], [[thomas]], [[levi|Matthew]] the tax collector, [[james-alphaeus|James son of Alphaeus]], [[thaddaeus|Thaddaeus]], [[simon-zealot|Simon the Zealot]], and [[judas]] Iscariot. They included fishermen, a tax collector who had worked for the system, and a Zealot who may once have opposed it.",
           "Twelve was a deliberate number, echoing the twelve tribes of Israel; at the supper Jesus promises they will sit on thrones judging those tribes. They were also called apostles, from the Greek for “ones sent out.”",
+        ],
+      },
+      {
+        h: "In the Galilee story",
+        p: [
+          "The Twelve are chosen at the end of a season of growing crowds and growing opposition. Luke says Jesus went out to a mountain and “spent the night in prayer to God”; at daylight He called His disciples and chose twelve of them, “whom He also designated as apostles.” Mark gives the purpose: “to accompany Him, to be sent out to preach, and to have authority to drive out demons.” Being with Him came first.",
+          "Several had already been called by name: the fishermen [[peter|Simon]], [[andrew|Andrew]], [[james-zebedee|James]] and [[john-apostle|John]] from their boats, and [[levi]] from his tax booth. The rest appear here for the first time in the first three Gospels, and some never appear again. Already the list ends with a warning: “Judas Iscariot, who betrayed Jesus.”",
         ],
       },
       {
@@ -269,6 +336,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "The lists differ slightly: Luke and Acts have “Judas son of James” where Matthew and Mark have Thaddaeus – usually understood as two names for the same man.",
       "All four Gospels report that women, not the Twelve, were the first to find the tomb empty.",
       "Revelation 21:14 pictures the names of the twelve apostles on the foundations of the new Jerusalem.",
+      "All four lists (Matthew 10, Mark 3, Luke 6, Acts 1) fall into three groups of four, and each group always begins with the same name: Peter, then Philip, then James son of Alphaeus.",
     ],
     connections: [
       { id: "peter", label: "Their spokesman and leader" },
@@ -279,8 +347,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "philip", label: "One of their number" },
       { id: "judas", label: "The one of the Twelve who betrayed Jesus" },
       { id: "mary-magdalene", label: "Brought them the news of the resurrection" },
+      { id: "levi", label: "The tax collector among them" },
+      { id: "simon-zealot", label: "The Zealot among them" },
+      { id: "bartholomew", label: "One of their number" },
+      { id: "james-alphaeus", label: "One of their number" },
+      { id: "thaddaeus", label: "The other Judas among them" },
+      { id: "unclean-spirits", label: "Given authority to drive them out" },
     ],
-    refs: ["Matthew 26:20–25", "Matthew 26:56", "Matthew 28:16–20", "Mark 14:17–21", "Luke 22:14–30", "Luke 24:9–11", "Luke 24:33–49", "John 20:24"],
+    refs: ["Matthew 26:20–25", "Matthew 26:56", "Matthew 28:16–20", "Mark 14:17–21", "Luke 22:14–30", "Luke 24:9–11", "Luke 24:33–49", "John 20:24", "Mark 3:13–19", "Luke 6:12–16", "Matthew 10:1–4", "Acts 1:13"],
   },
   {
     id: "mary-magdalene",
@@ -454,7 +528,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     role: "Jesus’ mother, from the annunciation to the cross",
     aliases: [
       { t: "Mary", in: ["mt 1-2", "lk 1-2"] },
-      { t: "His mother", in: ["mt 1-2", "lk 2", "jn 19"] },
+      { t: "His mother", in: ["mt 1-2", "lk 2", "jn 2", "jn 19"] },
+      { t: "Jesus’ mother", in: ["jn 2"] },
       { t: "the mother of my Lord", in: ["lk 1:43"] },
     ],
     summary: "A young woman of Nazareth, betrothed to Joseph, who said yes to Gabriel’s announcement and gave birth to Jesus in Bethlehem; Luke tells the birth story largely from her side. In the Passion story she appears only in John: standing near the cross, where her dying son entrusts her to the beloved disciple. Acts later shows her praying with the apostles in Jerusalem.",
@@ -481,6 +556,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         ],
       },
       {
+        h: "In the Forerunner story",
+        p: [
+          "Mary’s one scene in Jesus’ first year comes at a [[wedding]] in [[cana]], where she is a guest before Jesus and His new disciples arrive. When the wine runs out – a real embarrassment for the host family – she tells her son simply, “They have no more wine.” His answer sounds like a refusal: “Woman, what is that to you and to Me? My hour has not yet come.” Yet she turns to the servants and says, “Do whatever He tells you.” Jesus has the six stone [[water-jars|water jars]] filled, and the water becomes wine – “the first of His signs.”",
+          "Afterward she goes down with Jesus, His brothers and His disciples to [[capernaum]] for a few days. The scene shows her as a woman of practical concern and quiet confidence: she states the need, leaves the answer to Him, and tells others to obey Him – her last recorded words in the Gospels.",
+        ],
+      },
+      {
         h: "In the Passion story",
         p: [
           "The Synoptic Gospels do not mention her at the crucifixion, but John places her “near the cross of Jesus” with her sister, Mary the wife of Clopas, and [[mary-magdalene]]. Seeing her with the disciple He loved, Jesus said, “Woman, here is your son,” and to the disciple, “Here is your mother.” From that hour the disciple took her into his home.",
@@ -495,7 +577,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       },
     ],
     facts: [
-      "John never uses her name; he calls her only “the mother of Jesus” or “His mother.”",
+      "John never uses her name; he calls her only “the mother of Jesus” or “His mother.” He places her at just two scenes, Cana and the cross, and in both Jesus calls her “Woman” and speaks of His “hour.”",
       "Jesus’ address “Woman” sounds cold in English but was a courteous form; He also uses it with Mary Magdalene at the tomb.",
       "Her name is the Greek form of Miriam, the name of Moses’ sister and one of the most common Jewish women’s names of the time.",
       "Girls were usually betrothed in their early or mid teens, so Mary was probably young, though the Gospels give no age.",
@@ -516,8 +598,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "magi", label: "Found the child with her" },
       { id: "nazareth", label: "Her home town" },
       { id: "bethlehem", label: "Where she gave birth" },
+      { id: "cana", label: "Where she prompted Jesus’ first sign" },
+      { id: "wedding", label: "The feast where the wine ran out" },
     ],
-    refs: ["Luke 1:26–56", "Luke 2:1–20", "Luke 2:22–52", "Matthew 1:18–25", "Matthew 2:11–21", "John 19:25–27", "Luke 2:34–35", "Mark 6:3", "Acts 1:14"],
+    refs: ["Luke 1:26–56", "Luke 2:1–20", "Luke 2:22–52", "Matthew 1:18–25", "Matthew 2:11–21", "John 2:1–12", "John 19:25–27", "Luke 2:34–35", "Mark 6:3", "Acts 1:14"],
     debated: "Christians differ over Jesus’ “brothers”: Protestants generally see them as Mary’s younger children, Catholics as cousins, and Orthodox as Joseph’s children by an earlier marriage. Whether Mary was herself of David’s line is also debated: Luke 1:27 can be read either way, and the view that Luke’s genealogy traces her ancestry is an old proposal that the text does not state.",
   },
   {
@@ -552,6 +636,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "joanna", label: "Fellow witness at the tomb (Luke)" },
       { id: "joseph-arimathea", label: "Watched him lay Jesus in the tomb" },
       { id: "james-zebedee", label: "Not her son – a different James" },
+      { id: "james-alphaeus", label: "Possibly her son, if he is “James the younger”" },
     ],
     refs: ["Matthew 27:56–61", "Matthew 28:1–10", "Mark 15:40–47", "Mark 16:1", "Luke 24:10"],
     debated: "Some identify her with “Mary the wife of Clopas” at the cross in John 19:25, and her son James with the apostle James son of Alphaeus, but neither link can be proven.",
@@ -646,15 +731,17 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
   {
     id: "john-baptist",
     type: "person",
-    major: false,
+    major: true,
     name: "John the Baptist",
     role: "Prophet who prepared the way for Jesus",
     aliases: [
-      { t: "John", in: ["lk 1", "jn 1", "mt 21", "mk 11", "lk 20"] },
+      "John the Baptist",
+      { t: "John son of Zechariah", in: ["lk 3:2"] },
+      { t: "John", in: ["lk 1", "lk 3", "jn 1", "jn 3", "jn 4:1", "mt 3", "mt 4:12", "mk 1:1-14", "mt 21", "mk 11", "lk 20", "jn 5:33-36"] },
       { t: "the baby", in: ["lk 1:41-44"] },
       { t: "prophet of the Most High", in: ["lk 1:76"] },
     ],
-    summary: "Son of the priest Zechariah and Elizabeth, born about six months before Jesus, John became the fiery desert prophet who baptized Jesus and was later executed by Herod Antipas. In Passion Week, Jesus turns the authorities’ challenge back on them with a question about John’s baptism.",
+    summary: "Son of the priest Zechariah and Elizabeth, born about six months before Jesus, John became the desert prophet who called Israel to repent, baptized crowds in the Jordan – Jesus among them – and pointed his own disciples to Jesus as “the Lamb of God.” Herod Antipas imprisoned him for condemning his marriage to Herodias and later had him beheaded. In Passion Week, Jesus turns the authorities’ challenge back on them with a question about John’s baptism.",
     sections: [
       {
         h: "Who he was",
@@ -662,26 +749,92 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "John preached repentance in the Judean wilderness and baptized crowds in the Jordan, including Jesus. Luke says his mother Elizabeth was a relative of Mary. Josephus also describes John as a good man who urged righteousness, and says [[herod-antipas]] executed him at the fortress of Machaerus, fearing his influence.",
           "His birth was itself a sign. [[gabriel]] announced it to his father [[zechariah]] in the [[temple]]: the child of an old, barren couple, he would drink no wine, be filled with the Holy Spirit from the womb, and go before the Lord “in the spirit and power of Elijah.” When [[mary-mother|Mary]], newly pregnant, greeted [[elizabeth]], the unborn John leaped for joy. At his [[circumcision]] his mother insisted on the name the angel had given – John, “the LORD has been gracious” – and his father, mute for months, confirmed it in writing and burst into prophecy over him: “And you, child, will be called a prophet of the Most High.” Luke then sums up some thirty years in a sentence: he grew strong in spirit and lived in the wilderness.",
           "John’s Gospel tells no birth story, but brings John into its prologue as the man “sent from God” to testify about the Light: “He himself was not the Light.” There John says of Jesus, “He who comes after me has surpassed me because He was before me” – though, as Luke shows, John was the elder by six months.",
+        ],
+      },
+      {
+        h: "The voice in the wilderness",
+        p: [
+          "Luke dates the moment like the call of an Old Testament prophet: in the fifteenth year of [[caesar|Tiberius Caesar]], c. AD 28, “the word of God came to John son of Zechariah in the wilderness.” All four Gospels introduce him with [[isaiah|Isaiah]] 40:3 – “A voice of one calling in the [[wilderness]], ‘Prepare the way for the Lord’” – and John applies the words to himself.",
+          "He looked and lived the part. His garment of camel’s hair and leather belt recalled [[elijah|Elijah]], “a hairy man with a leather belt around his waist” (2 Kings 1:8), and he ate [[locusts-honey|locusts and wild honey]], the food of the desert. People went out to him from [[jerusalem]], all [[judea]] and the whole Jordan valley, confessed their sins, and were baptized by him in the [[jordan-river|Jordan]] – a [[baptism]] “of repentance for the forgiveness of sins.”",
+        ],
+      },
+      {
+        h: "His message",
+        p: [
+          "John’s preaching was blunt. To the crowds – and in Matthew to the [[pharisees]] and [[sadducees]] who came – he said, “You brood of vipers, who warned you to flee from the coming wrath?” Descent from [[abraham|Abraham]] would not save them; God could raise up children for Abraham from stones. “The axe lies ready at the root of the trees.”",
+          "Asked what repentance looked like, he gave practical answers that Luke alone records: whoever has two tunics should share with one who has none; [[tax-collectors]] should collect no more than they are authorized; soldiers should not extort money or bring false charges, and should be content with their wages. He did not tell them to leave their jobs, only to do them honestly.",
+          "Above all he pointed beyond himself. When people wondered whether he was the Christ, he said that One more powerful was coming, whose sandal straps he was not worthy to untie – a slave’s task. John baptized with water; the Coming One would baptize with the Holy Spirit and with fire, with His [[winnowing-fork|winnowing fork]] in His hand to separate wheat from chaff.",
+        ],
+      },
+      {
+        h: "Baptizing Jesus",
+        p: [
+          "When Jesus came from Galilee to be baptized, Matthew says John tried to stop Him: “I need to be baptized by You, and do You come to me?” Jesus answered that it was fitting “to fulfill all righteousness,” and John consented. As Jesus came up out of the water the heavens opened, the Spirit descended like a dove, and a voice said, “This is My beloved Son.”",
+          "In John’s Gospel the Baptist tells of that moment as his own witness: he had not known who the Coming One was until the One who sent him gave him a sign – the man on whom the Spirit descends and remains – and he saw it happen. “I have seen and testified that this is the Son of God.”",
+        ],
+      },
+      {
+        h: "His witness to Jesus",
+        p: [
+          "John’s Gospel shows him almost entirely as a witness. When priests and [[levites]] came from Jerusalem to ask who he was, he denied being the Christ, [[elijah|Elijah]] or [[the-prophet|the Prophet]]: he was only “a voice.” The next day, at [[bethany-beyond|Bethany beyond the Jordan]], he saw Jesus and cried, “Look, the [[lamb-of-god|Lamb of God]], who takes away the sin of the world!” The day after, he said it again in front of two of [[john-disciples|his own disciples]], and they left him to follow Jesus – [[andrew]] was one of them. John let them go.",
+          "Later, baptizing at [[aenon]] near Salim, he heard his disciples complain that everyone was now going to Jesus. His answer is his finest saying: he was only the friend of the bridegroom, glad to hear the bridegroom’s voice. “That joy is mine, and it is now complete. He must increase; I must decrease.”",
+        ],
+      },
+      {
+        h: "Arrest and death",
+        p: [
+          "John’s preaching reached the palace. Luke says he rebuked Herod Antipas over [[herodias]], his brother’s wife, “and all the evils he had done,” and Herod locked him up. Matthew and Mark mark Jesus’ return to Galilee from the moment John was arrested; John’s Gospel adds that for a time the two had baptized side by side, since “John had not yet been thrown into prison.”",
+          "Mark 6 tells how Herodias nursed a grudge while Herod, who feared John as a righteous and holy man, kept him safe and listened to him gladly though perplexed. At Herod’s birthday banquet her daughter danced, Herod rashly promised her anything, and at her mother’s prompting she asked for John’s head on a platter. John’s disciples buried his body and went and told Jesus. Josephus (Antiquities 18.116–119) gives a different, political reason – Herod feared John’s hold on the crowds might lead to revolt – and adds that many Jews saw Herod’s later defeat by King Aretas as God’s punishment for killing him.",
+        ],
+      },
+      {
+        h: "In the Galilee story",
+        p: [
+          "With John in prison, his followers kept up his discipline of fasting, and they came to ask why Jesus’ disciples did not. Jesus answered with the image John himself had used: the guests of the bridegroom cannot mourn while the bridegroom is with them (compare John 3:29).",
+          "In Jerusalem, defending His healing at Bethesda, Jesus called John as a witness: “You have sent to John, and he has testified to the truth.” He gave John a lasting tribute – “John was a lamp that burned and gave light, and you were willing for a season to bask in his light” – but said His own works were greater testimony. The past tense suggests that John’s public work was already over.",
+        ],
+      },
+      {
+        h: "In the Passion story",
+        p: [
           "When the [[chief-priests]] and [[elders]] demand by what authority Jesus acts, He asks whether John’s baptism was “from heaven or from men.” Trapped – the people regarded John as a prophet – they answer, “We do not know.” Matthew adds Jesus’ sharp comment that tax collectors and prostitutes believed John when they did not.",
+        ],
+      },
+      {
+        h: "What kind of man he was",
+        p: [
+          "John was fearless, austere and utterly without self-promotion. He told crowds and religious leaders alike that they were in danger, and told a ruler to his face that his marriage was wrong. Yet his whole ministry pointed away from himself: he sent his followers to Jesus and rejoiced when they went. From prison, Matthew and Luke say, he sent disciples to ask Jesus, “Are You the One who was to come?” – a moment of doubt or impatience that Jesus answered gently, before saying that no one born of women was greater than John.",
         ],
       },
     ],
     facts: [
-      "Jesus identified John with the [[elijah|Elijah]] whom Malachi promised would come before the day of the Lord (Matthew 11:14; 17:12–13).",
-      "Gabriel’s words in Luke 1:17, “to turn the hearts of the fathers to their children,” quote Malachi 4:6, the last prophecy of the Old Testament.",
-      "Because he “lived in the wilderness” (Luke 1:80), some scholars have wondered whether John had contact with the community at Qumran near the Dead Sea; there is no direct evidence.",
+      "Jesus identified John with the [[elijah|Elijah]] whom Malachi promised would come before the day of the Lord (Matthew 11:14; 17:12–13), though John himself denied being Elijah (John 1:21).",
+      "Gabriel’s words in Luke 1:17, “to turn the hearts of the fathers to their children,” quote Malachi 4:6, the last prophecy of the Old Testament; Mark’s opening quotation joins Malachi 3:1 to Isaiah 40:3.",
+      "Because he “lived in the wilderness” (Luke 1:80), some scholars have wondered whether John had contact with the community at Qumran near the Dead Sea, which also used Isaiah 40:3 of itself and practiced ritual washings; there is no direct evidence.",
+      "Josephus calls him “John, who was called the Baptist” and stresses that his baptism was not to win pardon for sins but to purify the body of those whose souls were already cleansed by righteousness.",
+      "The Mandaeans, a small baptizing religious community from Iraq and Iran, still honor John (Yahya) as their great prophet.",
+      "Churches commemorate his birth on June 24 and his beheading on August 29; he is one of very few saints whose birth is celebrated.",
     ],
     connections: [
       { id: "herod-antipas", label: "The ruler who imprisoned and beheaded him" },
+      { id: "herodias", label: "Herod’s wife, whose marriage he condemned and who sought his death" },
+      { id: "john-disciples", label: "His own followers, some of whom he sent to Jesus" },
       { id: "andrew", label: "His former disciple, who left to follow Jesus" },
+      { id: "levites", label: "Sent from Jerusalem to question him" },
+      { id: "pharisees", label: "Called them, with the Sadducees, a “brood of vipers”" },
       { id: "chief-priests", label: "Refused to say whether his baptism was from God" },
       { id: "elijah", label: "The prophet whose role Jesus said he fulfilled" },
+      { id: "isaiah", label: "Foretold “a voice of one calling in the wilderness”" },
       { id: "zechariah", label: "His father, a priest" },
       { id: "elizabeth", label: "His mother" },
       { id: "gabriel", label: "Announced his birth and gave his name" },
       { id: "mary-mother", label: "His mother’s relative; he leaped at her greeting" },
+      { id: "baptism", label: "The rite that gave him his name" },
+      { id: "jordan-river", label: "Where he baptized" },
+      { id: "lamb-of-god", label: "His title for Jesus" },
     ],
-    refs: ["Luke 1:5–25", "Luke 1:39–45", "Luke 1:57–80", "John 1:6–8", "John 1:15", "Matthew 21:23–32", "Mark 11:27–33", "Luke 20:1–8"],
+    refs: ["Luke 1:5–25", "Luke 1:39–45", "Luke 1:57–80", "John 1:6–8", "John 1:15", "Matthew 3:1–17", "Mark 1:1–11", "Luke 3:1–22", "John 1:19–37", "John 3:22–36", "Matthew 11:2–19", "Mark 6:14–29", "Matthew 21:23–32", "Mark 11:27–33", "Luke 20:1–8", "Mark 2:18–20", "John 5:33–36"],
+    debated: "The date of John’s arrest and death is uncertain. The Gospels place his arrest early in Jesus’ ministry, c. AD 28–29; but Josephus tells of John’s death in connection with Herod’s defeat by Aretas in AD 36, and some historians place it as late as the mid-30s. Scholars also weigh the Gospels’ personal reason for his arrest (his rebuke over Herodias) against Josephus’s political one, though many think both can be true.",
   },
   {
     id: "elijah",
@@ -699,6 +852,19 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Malachi 4:5 promised God would send Elijah before the great day of the Lord, so Jews expected his return. When Jesus cried out the opening of Psalm 22 in Aramaic, “Eli, Eli” (Mark: “Eloi”), some bystanders heard the prophet’s name – “He is calling Elijah” – and waited to see whether he would come to save Him.",
         ],
       },
+      {
+        h: "In the Forerunner story",
+        p: [
+          "Elijah’s shadow falls over [[john-baptist|John the Baptist]]. John’s camel-hair garment and leather belt recall Elijah, “a hairy man with a leather belt around his waist” (2 Kings 1:8), and like Elijah he lived in the wilderness and confronted a king over his wife – Ahab and Jezebel then, Herod and [[herodias|Herodias]] now.",
+          "Yet when the priests and [[levites]] asked, “Are you Elijah?” John answered flatly, “I am not.” The two statements fit together: John was not Elijah returned from heaven, but he came “in the spirit and power of Elijah” (Luke 1:17), and Jesus could say that “he is the Elijah who was to come” (Matthew 11:14). Elijah also fasted forty days on his way to Mount Horeb (1 Kings 19:8), a background many hear in Jesus’ forty days in the wilderness.",
+        ],
+      },
+      {
+        h: "In the Galilee story",
+        p: [
+          "In the synagogue at [[nazareth]], Jesus answered His townspeople’s demand for miracles with Elijah’s story. During the great famine there were many widows in Israel, but Elijah was sent to none of them – only to [[widow-of-zarephath|a widow of Zarephath in Sidon]]. Together with [[elisha|Elisha]]’s healing of [[naaman]], it made His point that God’s prophets had been sent beyond Israel, and the congregation tried to kill Him for it.",
+        ],
+      },
     ],
     facts: [
       "Elijah appeared with [[moses|Moses]] alongside Jesus at the Transfiguration, witnessed by Peter, James and John.",
@@ -706,8 +872,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     connections: [
       { id: "john-baptist", label: "Jesus said John fulfilled his role" },
       { id: "moses", label: "Appeared with him at the Transfiguration" },
+      { id: "levites", label: "Asked John whether he was Elijah" },
+      { id: "herodias", label: "Her hostility to John echoes Jezebel’s to Elijah" },
+      { id: "satan", label: "Like Jesus in the wilderness, Elijah fasted forty days" },
+      { id: "widow-of-zarephath", label: "The foreign widow who sheltered him" },
+      { id: "elisha", label: "His disciple and successor" },
     ],
-    refs: ["Matthew 27:46–49", "Mark 15:34–36", "Malachi 4:5", "2 Kings 2:11"],
+    refs: ["John 1:21", "John 1:25", "Matthew 11:14", "Matthew 27:46–49", "Mark 15:34–36", "Malachi 4:5–6", "2 Kings 1:8", "2 Kings 2:11", "1 Kings 19:8", "Luke 4:25–26", "1 Kings 17:8–24"],
   },
   {
     id: "david",
@@ -725,6 +896,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Later in the [[temple]] Jesus poses a riddle from Psalm 110, traditionally ascribed to David: if David calls the Messiah “Lord,” how can He merely be David’s son? Psalm 22, which Jesus quotes from the cross, also bears David’s name.",
         ],
       },
+      {
+        h: "In the Galilee story",
+        p: [
+          "When the [[pharisees]] objected to the disciples picking grain on the [[sabbath|Sabbath]], Jesus pointed to David. Fleeing from Saul, hungry, he went into the house of God at Nob and ate the consecrated bread, which only priests were allowed to eat, and shared it with his men (1 Samuel 21:1–6). Scripture tells the story without blame. Mark names the high priest as [[abiathar]]; Matthew adds that the priests themselves work in the temple on the Sabbath, and that “One greater than the temple is here.”",
+        ],
+      },
     ],
     facts: [
       "The Tel Dan inscription, found in northern Israel in 1993, mentions the “House of David” – the earliest known reference to him outside the Bible.",
@@ -732,8 +909,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     connections: [
       { id: "scribes", label: "Taught that the Messiah would be his son" },
       { id: "pharisees", label: "Jesus questioned them about “David’s son”" },
+      { id: "abiathar", label: "His priest, named by Jesus in the grainfield dispute" },
     ],
-    refs: ["Matthew 21:9", "Matthew 21:15", "Mark 11:10", "Matthew 22:41–46", "Mark 12:35–37", "Luke 20:41–44"],
+    refs: ["Matthew 21:9", "Matthew 21:15", "Mark 11:10", "Matthew 22:41–46", "Mark 12:35–37", "Luke 20:41–44", "Matthew 12:1–8", "Mark 2:23–28", "Luke 6:1–5", "1 Samuel 21:1–6"],
   },
   {
     id: "moses",
@@ -751,6 +929,19 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Jesus replied from the burning bush, where God calls Himself the God of Abraham, Isaac and Jacob – the God of the living. He also says the [[scribes]] and [[pharisees]] “sit in Moses’ seat,” and on the Emmaus road explains Himself “beginning with Moses.”",
         ],
       },
+      {
+        h: "In the Forerunner story",
+        p: [
+          "Moses stands behind several scenes. [[philip]] tells [[nathanael]] that they have found “the One Moses wrote about in the Law,” most likely the prophet like Moses promised in Deuteronomy 18:15–18 – the same expected figure behind the priests’ question to John, “Are you [[the-prophet|the Prophet]]?”",
+          "In the wilderness Jesus answers the devil three times with Moses’ words from Deuteronomy, spoken to Israel about its forty years of testing, and His forty days’ fast recalls Moses’ forty days on Sinai (Exodus 34:28). Talking with [[nicodemus]], Jesus compares His coming death to the [[bronze-serpent|bronze snake]] Moses lifted up in the wilderness (Numbers 21:8–9). And the [[samaritans]], who accepted only Moses’ five books, looked for a coming prophet like him.",
+        ],
+      },
+      {
+        h: "In the Galilee story",
+        p: [
+          "Jesus sent the cleansed [[leper]] to the priest with “the offering Moses prescribed” (Leviticus 14), keeping the Law that governed a leper’s return to ordinary life. And at the end of His defense after the healing at Bethesda He turned Moses against His accusers: “Your accuser is Moses, in whom you have put your hope. If you had believed Moses, you would believe Me, because he wrote about Me.”",
+        ],
+      },
     ],
     facts: [
       "Carved stone seats found in ancient synagogues such as Chorazin are often linked with the phrase “Moses’ seat.”",
@@ -759,8 +950,15 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "sadducees", label: "Cited his law to challenge the resurrection" },
       { id: "elijah", label: "Appeared with him at the Transfiguration" },
       { id: "cleopas", label: "Jesus explained the Scriptures to him “beginning with Moses”" },
+      { id: "nicodemus", label: "Heard Jesus compare Himself to Moses’ bronze snake" },
+      { id: "philip", label: "Told Nathanael they had found the One Moses wrote about" },
+      { id: "satan", label: "Jesus answered him with Moses’ words" },
+      { id: "samaritans", label: "Their Scripture was his five books alone" },
+      { id: "bronze-serpent", label: "The snake he lifted up in the wilderness" },
+      { id: "leper", label: "Jesus sent him to make Moses’ offering" },
+      { id: "the-jews", label: "Jesus said Moses would be their accuser" },
     ],
-    refs: ["Matthew 22:23–33", "Mark 12:18–27", "Luke 20:27–40", "Matthew 23:2", "Luke 24:27", "Luke 24:44"],
+    refs: ["John 1:45", "John 3:14", "Deuteronomy 18:15–18", "Numbers 21:8–9", "Matthew 22:23–33", "Mark 12:18–27", "Luke 20:27–40", "Matthew 23:2", "Luke 24:27", "Luke 24:44", "Mark 1:44", "John 5:45–47", "Leviticus 14:1–32"],
   },
   {
     id: "isaiah",
@@ -778,14 +976,29 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Isaiah’s words also echo elsewhere this week: “a house of prayer for all the nations” (Isaiah 56:7) at the temple cleansing, and “He was numbered with the transgressors” (Isaiah 53:12) at the supper.",
         ],
       },
+      {
+        h: "In the Forerunner story",
+        p: [
+          "All four Gospels introduce [[john-baptist|John the Baptist]] with Isaiah 40:3: “A voice of one calling in the wilderness, ‘Prepare the way for the Lord.’” In Isaiah the voice announces a road through the desert for God to lead His people home from exile in Babylon; the Gospels hear it fulfilled in John’s call to prepare for the Lord’s coming. Luke quotes on to “all humanity will see God’s salvation,” and in John’s Gospel the Baptist applies the words to himself: “I am a voice.”",
+        ],
+      },
+      {
+        h: "In the Galilee story",
+        p: [
+          "Isaiah frames Jesus’ work in Galilee. At [[nazareth]] Jesus was handed Isaiah’s scroll and read Isaiah 61:1–2 – “The Spirit of the Lord is on Me… to preach good news to the poor” – stopping before “the day of vengeance of our God” and adding a line from Isaiah 58:6, “to release the oppressed.” Then He said, “Today this Scripture is fulfilled in your hearing.”",
+          "Matthew adds three more fulfillments: Jesus’ move to [[capernaum]] fulfills Isaiah 9:1–2, a great light dawning on “Galilee of the Gentiles”; His healings fulfill Isaiah 53:4, “He took up our infirmities and carried our diseases”; and His refusal to make Himself known fulfills Isaiah 42:1–4, the Servant who “will not quarrel or cry out.”",
+        ],
+      },
     ],
     facts: [
       "The Great Isaiah Scroll, found among the Dead Sea Scrolls in 1947, is a complete copy of the book made more than a century before Jesus.",
+      "Mark 1:2–3 joins Malachi 3:1 (“I will send My messenger ahead of You”) to Isaiah 40:3 but credits both to Isaiah, the more famous prophet; many later manuscripts read “in the prophets” instead.",
     ],
     connections: [
       { id: "daniel", label: "Fellow prophet quoted in Passion Week" },
+      { id: "john-baptist", label: "The “voice in the wilderness” he foretold" },
     ],
-    refs: ["John 12:37–41", "Mark 11:17", "Luke 22:37"],
+    refs: ["Matthew 3:3", "Mark 1:2–3", "Luke 3:4–6", "John 1:23", "Isaiah 40:3–5", "John 12:37–41", "Mark 11:17", "Luke 22:37", "Luke 4:16–21", "Matthew 4:13–16", "Matthew 8:17", "Matthew 12:15–21"],
   },
   {
     id: "daniel",

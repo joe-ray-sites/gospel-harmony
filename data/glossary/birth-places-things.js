@@ -591,6 +591,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { t: "Law of the Lord", in: ["lk 2"] },
       { t: "Law", in: ["lk 2:27"] },
       { t: "law", in: ["jn 1:17"] },
+      { t: "Law", in: ["mt 5:18"] },
     ],
     summary: "God’s instruction given through Moses, written in the first five books of the Bible. Luke mentions it five times in a single scene to show that Jesus’ parents did everything it required, and John contrasts the law given through Moses with the grace and truth that came through Jesus.",
     sections: [

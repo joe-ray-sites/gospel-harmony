@@ -5,12 +5,15 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Pontius Pilate",
     role: "Roman governor of Judea, AD 26–36",
-    aliases: ["Pilate", { t: "governor", in: ["mt 27", "mt 28", "lk 20:20"] }],
+    aliases: ["Pontius Pilate", "Pilate", { t: "governor", in: ["mt 27", "mt 28", "lk 20:20"] }],
     summary: "The Roman prefect who governed Judea for about ten years. He judged Jesus, said he found no basis for the charges, and yet ordered him crucified under pressure from the priestly leaders and the crowd.",
     sections: [
       { h: "Who he was", p: [
         "Pilate was a Roman of the equestrian (knightly) class whom the emperor [[caesar|Tiberius]] sent to govern Judea around AD 26. His title was prefect: a stone found at Caesarea in 1961 names him “prefect of Judea.” He normally lived at Caesarea on the coast and came up to [[jerusalem]] with troops at the great festivals to keep order, which is why he was in the city at [[passover]].",
         "His job was to keep the peace, collect Rome’s taxes, and hold the power of life and death. Day-to-day affairs he left to the high priest and council, which made his relationship with [[caiaphas]] the hinge of local politics. Outside the Gospels he is named by Josephus, Philo, and the Roman historian Tacitus, who records that Christ was executed by Pilate in the reign of Tiberius."
+      ] },
+      { h: "In the Forerunner story", p: [
+        "Luke 3:1 names him, “while Pontius Pilate was governor of Judea,” among the rulers by whom he dates the word of God coming to [[john-baptist|John the Baptist]], so John’s ministry and Jesus’ began a few years into Pilate’s term."
       ] },
       { h: "In the Passion story", p: [
         "Early on Friday morning the [[sanhedrin]] brought Jesus to Pilate at the [[praetorium]], charging him with claiming to be a king. Pilate questioned him privately (“What is truth?” he asks in John), declared he found no basis for a charge, and tried several ways out: sending Jesus to [[herod-antipas]], offering to release him under a Passover custom, and having him [[flogging|flogged]] and shown to the crowd.",
@@ -44,9 +47,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "centurion", label: "Confirmed Jesus’ death for him" },
       { id: "joseph-arimathea", label: "Granted him the body of Jesus" },
       { id: "praetorium", label: "His headquarters during the trial" },
-      { id: "inscription", label: "The notice he wrote for the cross" }
+      { id: "inscription", label: "The notice he wrote for the cross" },
+      { id: "samaritans", label: "His attack on them at Mount Gerizim led to his recall" }
     ],
-    refs: ["Matthew 27:1–26", "Mark 15:1–15", "Luke 23:1–25", "John 18:28–19:22", "Mark 15:42–45", "Luke 13:1"],
+    refs: ["Luke 3:1", "Matthew 27:1–26", "Mark 15:1–15", "Luke 23:1–25", "John 18:28–19:22", "Mark 15:42–45", "Luke 13:1"],
     debated: "Some historians tie Pilate’s career to Sejanus, Tiberius’s powerful minister executed in AD 31, and read the threat “no friend of Caesar” against that background; others think the evidence for the link is too thin."
   },
   {
@@ -79,11 +83,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Caesar (Tiberius)",
     role: "Roman emperor, AD 14–37",
-    aliases: ["Caesar"],
+    aliases: ["Tiberius Caesar", "Caesar"],
     summary: "“Caesar” was Julius Caesar’s family name, which became the emperor’s title. During Jesus’ ministry the Caesar was Tiberius, whose image was on the coin Jesus asked to see and whose name the priests invoked against Pilate.",
     sections: [
       { h: "Who he was", p: [
         "Tiberius, stepson and heir of Augustus, ruled the empire from AD 14 to 37; Luke dates John the Baptist’s ministry to his fifteenth year. For much of this period he lived away from Rome on the island of Capri. To people in Judea he was a distant power felt through taxes, coins, and the governors he appointed, including [[pilate]]."
+      ] },
+      { h: "In the Forerunner story", p: [
+        "Luke opens John the Baptist’s ministry with a formal date: “In the fifteenth year of the reign of Tiberius Caesar.” Counted from the death of Augustus in August AD 14, that is AD 28–29; some scholars count from AD 12, when Tiberius began to share power with Augustus in the provinces, which gives AD 26–27. Luke then names the lesser rulers under him: [[pilate]], [[herod-antipas|Herod]], [[philip-tetrarch|Philip]] and [[lysanias]]."
       ] },
       { h: "In the Passion story", p: [
         "Caesar comes up at two decisive moments. In the [[temple]] courts, [[pharisees]] and [[herodians]] asked whether paying taxes to Caesar was lawful; Jesus asked for a [[denarius]] and answered, “Give to Caesar what is Caesar’s, and to God what is God’s.” At the trial the priests turned Caesar into a weapon: releasing a would-be king meant being “no friend of Caesar,” and at last they declared, “We have no king but Caesar.”"
@@ -100,7 +107,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "pharisees", label: "Asked Jesus about paying his tax" },
       { id: "herodians", label: "Joined the question about his tax" },
       { id: "denarius", label: "The coin bearing his image" },
-      { id: "augustus", label: "His stepfather and predecessor, emperor at Jesus’ birth" }
+      { id: "augustus", label: "His stepfather and predecessor, emperor at Jesus’ birth" },
+      { id: "philip-tetrarch", label: "Client ruler who put his portrait on coins" },
+      { id: "john-baptist", label: "Luke dates John’s call to his fifteenth year" }
     ],
     refs: ["Matthew 22:15–22", "Mark 12:13–17", "Luke 20:20–26", "Luke 23:2", "John 19:12–15", "Luke 3:1"]
   },
@@ -110,12 +119,16 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Herod Antipas",
     role: "Ruler of Galilee and Perea, 4 BC–AD 39",
-    aliases: [{ t: "Herod", in: ["lk 23"] }],
+    aliases: ["Herod the tetrarch", { t: "Herod", in: ["lk 3", "lk 23"] }],
     summary: "A son of Herod the Great who ruled Galilee, Jesus’ home region, under Rome, and who had executed John the Baptist. Pilate sent Jesus to him; Herod mocked Jesus and sent him back, and that day he and Pilate became friends.",
     sections: [
       { h: "Who he was", p: [
         "Antipas was a son of Herod the Great by his Samaritan wife Malthace. When his father died in 4 BC, Rome split the kingdom and gave Antipas [[galilee]] and Perea (east of the Jordan) with the lesser title of tetrarch, though people called him king. He ruled for over forty years, rebuilding Sepphoris near [[nazareth]] and founding Tiberias on the [[sea-of-tiberias|Sea of Galilee]], named for the emperor.",
-        "He divorced his first wife, a daughter of the Nabatean king Aretas IV, to marry Herodias, his half-brother’s wife. [[john-baptist|John the Baptist]] condemned the marriage, and Antipas imprisoned and beheaded him. Jesus called him “that fox” (Luke 13:32), and Luke says Herod had long wanted to see Jesus, troubled by reports that John had risen."
+        "He divorced his first wife, a daughter of the Nabatean king Aretas IV, to marry [[herodias|Herodias]], his half-brother’s wife. [[john-baptist|John the Baptist]] condemned the marriage, and Antipas imprisoned and beheaded him. Jesus called him “that fox” (Luke 13:32), and Luke says Herod had long wanted to see Jesus, troubled by reports that John had risen."
+      ] },
+      { h: "In the Forerunner story", p: [
+        "Luke lists “Herod tetrarch of Galilee” among the rulers when John began to preach, beside his half-brother [[philip-tetrarch|Philip]]. Perea, east of the Jordan, was also his, so much of John’s ministry by the river may have taken place within Antipas’s territory. Luke then tells John’s fate ahead of time, before the baptism of Jesus: John rebuked Herod “regarding his brother’s wife Herodias and all the evils he had done,” and Herod “added this to them all: He locked John up in prison.”",
+        "Josephus says John was held and killed at Machaerus, Antipas’s fortress east of the Dead Sea, because Herod feared his influence over the crowds. Mark’s fuller account shows a ruler torn between fear of John, fascination with him, and fear of losing face before his guests. When Jesus heard John had been arrested, He withdrew to Galilee – into Antipas’s own territory – and began His public preaching there."
       ] },
       { h: "In the Passion story", p: [
         "Antipas was in Jerusalem for Passover. When Pilate learned Jesus was a Galilean, he sent him to Herod: a courtesy, and perhaps a way to share or shed responsibility. Herod was delighted, hoping to see a miracle, and questioned Jesus at length, but Jesus said nothing. As the [[chief-priests]] and [[scribes]] accused him, Herod and his soldiers mocked Jesus, dressed him in a fine robe, and sent him back. Only Luke tells this episode."
@@ -135,6 +148,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     connections: [
       { id: "pilate", label: "Enemy who became his friend that day (Luke 23:12)" },
       { id: "john-baptist", label: "The prophet he imprisoned and beheaded" },
+      { id: "herodias", label: "His second wife, whose marriage John condemned" },
+      { id: "philip-tetrarch", label: "His half-brother, ruler of the lands to the northeast" },
       { id: "herodians", label: "Partisans of his dynasty" },
       { id: "joanna", label: "Wife of his steward; a follower of Jesus" },
       { id: "chief-priests", label: "Accused Jesus before him" },
@@ -145,7 +160,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "herod-great", label: "His father, king at Jesus’ birth" },
       { id: "archelaus", label: "His full brother, ruler of Judea" }
     ],
-    refs: ["Luke 23:6–12", "Luke 23:15", "Luke 13:31–33", "Luke 9:7–9", "Mark 6:14–29", "Acts 4:27"],
+    refs: ["Luke 3:1", "Luke 3:19–20", "Matthew 4:12", "Mark 6:14–29", "Luke 9:7–9", "Luke 13:31–33", "Luke 23:6–12", "Luke 23:15", "Acts 4:27"],
     debated: "Luke never explains the earlier enmity between Herod and Pilate; suggestions include Pilate’s killing of Galileans (Luke 13:1) or a quarrel over gilded shields Pilate hung in Jerusalem, which Herod’s sons protested, but none is certain."
   },
   {
@@ -184,9 +199,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "pilate", label: "Governor whose favor the family needed" },
       { id: "sadducees", label: "His son Ananus was a Sadducee (Josephus)" },
       { id: "peter", label: "Denied Jesus in the courtyard during his hearing" },
-      { id: "high-priest-house", label: "Where Jesus was first examined" }
+      { id: "high-priest-house", label: "Where Jesus was first examined" },
+      { id: "john-baptist", label: "Luke dates John’s call to his and Caiaphas’s high priesthood" }
     ],
-    refs: ["John 18:12–14", "John 18:19–24", "Luke 3:2", "Acts 4:5–6"],
+    refs: ["Luke 3:2", "John 18:12–14", "John 18:19–24", "Acts 4:5–6"],
     debated: "Since John also calls Caiaphas high priest, scholars disagree whether the “high priest” who questions Jesus in John 18:19–23 is Annas or Caiaphas; most read it as Annas, because verse 24 then sends Jesus on to Caiaphas."
   },
   {
@@ -200,6 +216,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     sections: [
       { h: "Who he was", p: [
         "Josephus gives his name as Joseph, called Caiaphas. He was appointed around AD 18 by the governor Valerius Gratus, who had changed high priests several times in a few years, and he then kept the office until about AD 36, through all of [[pilate]]’s term. As high priest he ran the [[temple]], its priesthood and its finances, and presided over the [[sanhedrin]]. He had married into the family of [[annas]], the dominant priestly clan."
+      ] },
+      { h: "In the Forerunner story", p: [
+        "Luke dates John the Baptist’s call to “the high priesthood of Annas and Caiaphas,” and it was Caiaphas’s temple that Jesus cleared of traders at His first Passover in John’s Gospel; the priests and [[levites]] sent from Jerusalem to question John came, presumably, with the temple leadership’s authority."
       ] },
       { h: "In the Passion story", p: [
         "After [[lazarus]] was raised, Caiaphas told an anxious council that it was better “that one man die for the people than that the whole nation perish”: a political calculation that John reads as unwitting prophecy. The plot to seize Jesus quietly was laid in his courtyard (Matthew 26:3–5). After the arrest, Jesus was brought from Annas to Caiaphas, where the council looked for testimony against him.",
@@ -228,9 +247,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "joseph-arimathea", label: "Council member who did not consent to his verdict" },
       { id: "nicodemus", label: "Council member and secret disciple" },
       { id: "lazarus", label: "Whose raising prompted his advice that Jesus die" },
-      { id: "high-priest-house", label: "His residence, scene of the night hearing" }
+      { id: "high-priest-house", label: "His residence, scene of the night hearing" },
+      { id: "john-baptist", label: "Luke dates John’s call to his high priesthood" }
     ],
-    refs: ["John 11:47–53", "Matthew 26:3–5", "Matthew 26:57–68", "Mark 14:53–65", "John 18:13–14", "John 18:24–28", "Acts 4:6"],
+    refs: ["Luke 3:2", "John 11:47–53", "Matthew 26:3–5", "Matthew 26:57–68", "Mark 14:53–65", "John 18:13–14", "John 18:24–28", "Acts 4:6"],
     debated: "Most scholars accept the 1990 ossuary as belonging to the high priest or his close family, but some question the reading of the name and whether a man of his rank would have been buried there."
   },
   {
@@ -384,7 +404,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: false,
     name: "Scribes",
     role: "Experts in the Law of Moses",
-    aliases: ["scribes", "scribe"],
+    aliases: ["scribes", "scribe", "teachers of the law"],
     summary: "Professional scholars of the Jewish law who copied, taught, and interpreted the Scriptures. Many were Pharisees, and some sat on the Sanhedrin. They joined the chief priests against Jesus, though one scribe in Mark earns his praise.",
     sections: [
       { h: "Who they were", p: [
@@ -392,6 +412,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       ] },
       { h: "In the Passion story", p: [
         "Scribes appear beside the [[chief-priests]] in the plot, the arrest party, the hearings, and the mocking at the cross. In the [[temple]] Jesus warned against scribes who love long robes and places of honor yet defraud widows of their houses, and Matthew 23 pronounces woes on them. Yet when one scribe agreed that loving God and neighbor outweighs sacrifices, Jesus told him, “You are not far from the kingdom of God.”"
+      ] },
+      { h: "In the Galilee story", p: [
+        "In the synagogue at [[capernaum]] the people were astonished that Jesus taught “as one who had authority, and not as the scribes,” who taught by citing earlier teachers. Scribes were the first to object to Him: when He told a [[paralytic|paralyzed man]] his sins were forgiven, they thought, “He is blaspheming! Who can forgive sins but God alone?” Mark’s “scribes who were Pharisees” then questioned why He ate at [[levi]]’s table with tax collectors, and in Luke they joined the Pharisees in watching to see if He would heal on the Sabbath. Luke also calls them “teachers of the law.”"
       ] }
     ],
     facts: [
@@ -402,9 +425,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "chief-priests", label: "Frequent allies against Jesus" },
       { id: "sanhedrin", label: "Some were members" },
       { id: "elders", label: "Fellow council members" },
-      { id: "moses", label: "Interpreters of his Law" }
+      { id: "moses", label: "Interpreters of his Law" },
+      { id: "paralytic", label: "Charged Jesus with blasphemy for forgiving him" },
+      { id: "levi", label: "Objected to Jesus eating at his house" }
     ],
-    refs: ["Mark 12:28–34", "Mark 12:38–40", "Matthew 23:1–36", "Mark 14:1", "Mark 15:31"]
+    refs: ["Mark 12:28–34", "Mark 12:38–40", "Matthew 23:1–36", "Mark 14:1", "Mark 15:31", "Mark 1:22", "Mark 2:6–7", "Mark 2:16", "Luke 5:17–21", "Luke 6:7"]
   },
   {
     id: "pharisees",
@@ -423,13 +448,22 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         "During Passion Week Pharisees teamed with the [[herodians]] to trap Jesus over taxes to [[caesar]], asked him about the greatest commandment, and were silenced by his question about [[david]]’s son. In Matthew 23 Jesus denounces “scribes and Pharisees” who “sit in Moses’ seat” yet burden others, and mocks their broad [[phylacteries]].",
         "In the first three Gospels they play little part in the arrest and trials, where the chief priests take the lead. In John, though, they join the [[chief-priests]] in convening the [[sanhedrin]], ordering Jesus’ arrest, and sending officers to the garden; in Matthew they go with the chief priests to ask [[pilate]] for a guard at the tomb."
       ] },
+      { h: "In the Forerunner story", p: [
+        "The Pharisees first appear watching [[john-baptist|John the Baptist]]. In Matthew, many Pharisees and [[sadducees]] come to his baptism, and John greets them as a “brood of vipers” who trust in descent from Abraham. In John’s Gospel, Pharisees are among the envoys from Jerusalem who, with priests and [[levites]], ask John why he baptizes if he is not the Christ, Elijah, or the Prophet.",
+        "Their attention soon turns to Jesus. [[nicodemus]], “a man of the Pharisees,” comes to Him by night, impressed by His signs. And when the Pharisees hear that Jesus is making and baptizing more disciples than John, Jesus leaves Judea for Galilee – the first sign in John that their interest could turn into opposition."
+      ] },
       { h: "How they worked with others", p: [
         "Pharisees and the priestly Sadducees disagreed sharply on doctrine and competed for influence, yet in John they combine against Jesus, whose popularity alarmed both. Not every Pharisee opposed him: [[nicodemus]] sought him out and later buried him; John says many leaders believed in Jesus but feared the Pharisees; and in Luke some Pharisees warned Jesus that Herod wanted to kill him. The apostle Paul was a Pharisee."
+      ] },
+      { h: "In the Galilee story", p: [
+        "In Galilee the conflict begins. Pharisees and teachers of the law came “from every village of Galilee and Judea and from Jerusalem” to hear Jesus at Capernaum. Then came a series of objections, each sharper than the last: He claimed to forgive sins; He ate with tax collectors and sinners at [[levi]]’s house; His disciples did not fast; they picked grain on the [[sabbath|Sabbath]]; and He healed a man’s withered hand on the Sabbath in the synagogue.",
+        "The Law allowed a hungry traveler to pick grain from a neighbor’s field by hand (Deuteronomy 23:25); the Pharisees’ objection was to doing it on the Sabbath, since picking could count as reaping. Jesus answered from Scripture – [[david|David]] and the consecrated bread, and, in Matthew, Hosea 6:6: “I desire mercy, not sacrifice.” After the withered hand, Mark says, the Pharisees went out and began plotting with the [[herodians]] how they might kill Him – the first mention of a plot in Mark."
       ] }
     ],
     facts: [
       "On the resurrection Jesus sided with the Pharisees against the Sadducees.",
-      "Gamaliel, a leading Pharisee on the council, urged restraint toward the apostles (Acts 5:34–39)."
+      "Gamaliel, a leading Pharisee on the council, urged restraint toward the apostles (Acts 5:34–39).",
+      "Devout Pharisees fasted twice a week (Luke 18:12); the early Christian Didache says on Mondays and Thursdays, and tells Christians to fast on Wednesdays and Fridays instead."
     ],
     connections: [
       { id: "sadducees", label: "Their main theological rivals" },
@@ -438,10 +472,14 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "herodians", label: "Unlikely partners in the tax trap" },
       { id: "sanhedrin", label: "An influential minority on the council" },
       { id: "nicodemus", label: "A Pharisee who became a secret disciple" },
+      { id: "john-baptist", label: "Called them a “brood of vipers”; they questioned his baptism" },
+      { id: "levites", label: "Fellow envoys sent to question John" },
       { id: "pilate", label: "Asked him for a guard at the tomb" },
-      { id: "phylacteries", label: "Prayer boxes Jesus said they broadened" }
+      { id: "phylacteries", label: "Prayer boxes Jesus said they broadened" },
+      { id: "levi", label: "Objected to Jesus eating with his guests" },
+      { id: "abiathar", label: "Jesus cited his day against their Sabbath charge" }
     ],
-    refs: ["Matthew 22:15–22", "Matthew 22:34–46", "Matthew 23:1–36", "John 11:47–57", "John 12:42", "Matthew 27:62–66"],
+    refs: ["Matthew 3:7–10", "John 1:24–25", "John 3:1–2", "John 4:1–3", "Matthew 22:15–22", "Matthew 22:34–46", "Matthew 23:1–36", "John 11:47–57", "John 12:42", "Matthew 27:62–66", "Mark 2:16", "Mark 2:18", "Mark 2:23–28", "Mark 3:1–6", "Luke 5:17"],
     debated: "Scholars debate how far the Gospels’ harsh portrait reflects Jesus’ own conflicts and how far it reflects later tension between church and synagogue after AD 70."
   },
   {
@@ -460,6 +498,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "In the Passion story", p: [
         "The same day the Pharisees asked about taxes, Sadducees told Jesus of a woman married in turn to seven brothers and asked whose wife she would be in the resurrection. Jesus said they knew neither the Scriptures nor God’s power: the risen do not marry, and God’s words to [[moses]], “I am the God of Abraham,” show the patriarchs live to him. Even some scribes applauded his answer."
       ] },
+      { h: "In the Forerunner story", p: [
+        "Their only appearance in this story is in Matthew 3:7, where many Pharisees and Sadducees come to [[john-baptist|John]]’s place of baptism and he calls them a “brood of vipers.” Matthew often pairs the two rival parties, as if to say that the whole religious leadership, whatever its differences, stood under the same warning. Whether they came to be baptized or only to inspect, the text leaves open."
+      ] },
       { h: "How they worked with others", p: [
         "Though they disputed the [[pharisees]] on doctrine, both parties sat on the [[sanhedrin]], and the Sadducee-leaning priestly leadership made the key decisions against Jesus. His action in the temple struck at their own sphere. After the resurrection it was the Sadducees, with the temple leadership, who were most disturbed that the apostles proclaimed resurrection through Jesus (Acts 4:1–2)."
       ] }
@@ -475,9 +516,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "caiaphas", label: "Headed the high-priestly circle linked with them" },
       { id: "high-priest", label: "The office their circle controlled" },
       { id: "sanhedrin", label: "Their main seat of power" },
-      { id: "moses", label: "Jesus answered them from Moses’ books" }
+      { id: "moses", label: "Jesus answered them from Moses’ books" },
+      { id: "john-baptist", label: "Called them a “brood of vipers” (Matthew 3:7)" }
     ],
-    refs: ["Matthew 22:23–33", "Mark 12:18–27", "Luke 20:27–40", "Acts 4:1–2", "Acts 5:17", "Acts 23:6–8"],
+    refs: ["Matthew 3:7", "Matthew 22:23–33", "Mark 12:18–27", "Luke 20:27–40", "Acts 4:1–2", "Acts 5:17", "Acts 23:6–8"],
     debated: "Early Christian writers said the Sadducees accepted only the five books of Moses, but many scholars think they simply rejected the Pharisees’ unwritten traditions while still honoring the other Scriptures."
   },
   {
@@ -492,6 +534,9 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "Who they were", p: [
         "The Herodians appear only in the Gospels, and little is known about them beyond the name: partisans or officials of [[herod-antipas]] and his dynasty, whose power rested on Rome. In Mark they first plot against Jesus with the [[pharisees]] back in Galilee (Mark 3:6).",
         "Their partnership with the Pharisees was an odd one: Herod’s supporters favored working with Rome, while many Pharisees resented Roman taxes. Together they made the trap tight. If Jesus endorsed paying [[caesar]], he would lose the crowd; if he rejected it, he could be handed over to the governor."
+      ] },
+      { h: "In the Galilee story", p: [
+        "Their first appearance is early and ominous. After Jesus healed a withered hand on the Sabbath, the [[pharisees]] “went out and began plotting with the Herodians how they might kill Jesus” (Mark 3:6). In Galilee, Herod’s own territory, a plot with his supporters carried real weight: Herod had already imprisoned [[john-baptist|John the Baptist]]."
       ] }
     ],
     facts: [
@@ -512,7 +557,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Roman soldiers",
     role: "Troops under Pilate’s command",
     aliases: [
-      { t: "soldiers", not: ["lk 23:11"] },
+      { t: "soldiers", not: ["lk 3:14", "lk 23:11"] },
       "band of soldiers",
       "whole company",
       { t: "commander", in: ["jn 18:12"] },
@@ -629,7 +674,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "Acts 1:18–19 gives a different account of his death, a fall in a field that became known as Akeldama, “Field of Blood”; interpreters have long tried to reconcile it with Matthew’s.",
       "Matthew sees the thirty pieces of silver as fulfilling Zechariah 11:12–13; thirty shekels was also the Law’s price for a slave (Exodus 21:32).",
       "The apostles chose Matthias to take his place among the Twelve (Acts 1:26).",
-      "The Gospel of Judas, a second-century Gnostic text published in 2006, recasts him as a hero, but it is far later than the New Testament."
+      "The Gospel of Judas, a second-century Gnostic text published in 2006, recasts him as a hero, but it is far later than the New Testament.",
+      "Even in the lists of the Twelve, written long after the event, he is already marked: “who betrayed Jesus” (Mark 3:19), “who became a traitor” (Luke 6:16)."
     ],
     connections: [
       { id: "the-twelve", label: "One of the Twelve" },
@@ -641,9 +687,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "peter", label: "Fellow failure; Peter repented, Judas despaired" },
       { id: "roman-soldiers", label: "Guided the cohort to the garden (John)" },
       { id: "gethsemane", label: "Where he betrayed Jesus with a kiss" },
-      { id: "upper-room", label: "Left the Last Supper to betray Jesus" }
+      { id: "upper-room", label: "Left the Last Supper to betray Jesus" },
+      { id: "thaddaeus", label: "The other Judas among the Twelve, “not Iscariot”" }
     ],
-    refs: ["Matthew 26:14–16", "Matthew 26:20–25", "Matthew 26:47–50", "Matthew 27:3–10", "John 12:4–6", "John 13:21–30", "Luke 22:3–6", "Acts 1:16–20"],
+    refs: ["Matthew 26:14–16", "Matthew 26:20–25", "Matthew 26:47–50", "Matthew 27:3–10", "John 12:4–6", "John 13:21–30", "Luke 22:3–6", "Acts 1:16–20", "Mark 3:19", "Luke 6:16"],
     debated: "The meaning of “Iscariot” is uncertain: “man of Kerioth” is the most common view, but others connect it with the sicarii (“dagger-men”) or an Aramaic word for “false one.”"
   },
   {
@@ -752,6 +799,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { h: "Who he was", p: [
         "John introduces Nicodemus as a Pharisee and a ruler of the Jews, that is, a member of the [[sanhedrin]], and Jesus calls him a teacher of Israel. He came to Jesus at night, perhaps out of caution, and heard that one must be born again, or “from above,” to see the kingdom of God. The conversation leads into John 3:16. Nicodemus leaves that scene puzzled, not yet a follower."
       ] },
+      { h: "In the Forerunner story", p: [
+        "Nicodemus came during Jesus’ first [[passover]] in Jerusalem, soon after the temple clearing, when many were believing because of His signs. He began respectfully – “Rabbi, we know that You are a teacher who has come from God” – speaking, it seems, for others like him. Jesus answered that no one can see the kingdom of God unless he is [[born-again|born again]]. The Greek word anothen means both “again” and “from above,” and Nicodemus heard only the first: “Can he enter his mother’s womb a second time?”",
+        "Jesus pressed on: birth “of water and the Spirit,” the Spirit like the wind (one Greek word, pneuma, means both), and the Son of Man lifted up like the [[bronze-serpent|bronze snake]] of [[moses|Moses]]. “You are Israel’s teacher,” He said, “and you do not understand these things?” Nicodemus’s last words in the scene are a question – “How can this be?” – and he simply fades from view as the chapter turns to “For God so loved the world.”",
+        "John sets him beside the [[samaritan-woman|Samaritan woman]] of the next chapter: a respected Jewish teacher who comes by night and leaves puzzled, and an outsider who meets Jesus at noon and runs to tell her town."
+      ] },
       { h: "In the Passion story", p: [
         "Earlier, when the [[chief-priests]] and [[pharisees]] were angry that their officers had not arrested Jesus, Nicodemus objected that the Law does not condemn a man without a hearing; they scoffed, asking whether he too was from Galilee (John 7:50–52). After the crucifixion he came with [[joseph-arimathea]], bringing about seventy-five pounds of myrrh and aloes, and helped wrap Jesus’ body in [[linen-cloths]] with the spices."
       ] },
@@ -770,9 +822,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "chief-priests", label: "Colleagues who scoffed at his defense of Jesus" },
       { id: "caiaphas", label: "Presided over the council he sat on" },
       { id: "burial-spices", label: "Brought the myrrh and aloes" },
-      { id: "tomb", label: "Helped lay Jesus there" }
+      { id: "tomb", label: "Helped lay Jesus there" },
+      { id: "samaritan-woman", label: "John’s contrasting portrait in the next chapter" },
+      { id: "moses", label: "Jesus spoke to him of Moses’ bronze snake" },
+      { id: "born-again", label: "Jesus’ teaching to him" },
+      { id: "bronze-serpent", label: "The sign Jesus used to explain His death" }
     ],
-    refs: ["John 3:1–21", "John 7:45–52", "John 19:38–42"],
+    refs: ["John 2:23–3:21", "John 7:45–52", "John 19:38–42"],
     debated: "Some have linked him with Nakdimon ben Gurion, a wealthy Jerusalemite in rabbinic stories, but the identification is uncertain."
   },
   {

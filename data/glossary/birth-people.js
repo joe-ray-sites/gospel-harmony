@@ -7,7 +7,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     name: "Joseph of Nazareth",
     role: "Mary’s husband; Jesus’ legal father",
     aliases: [
-      { t: "Joseph", in: ["mt 1-2", "lk 1-2", "lk 3:23"] },
+      { t: "Joseph", in: ["mt 1-2", "lk 1-2", "lk 3:23", "jn 1:45", "lk 4:22"] },
     ],
     summary: "A craftsman of David’s line, betrothed to Mary when she was found to be pregnant. Matthew tells the birth story through him: a righteous man guided by four dreams, who took Mary as his wife, named the child Jesus, and carried the family to Egypt and back to Nazareth.",
     sections: [
@@ -43,6 +43,8 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "Matthew records four dreams of Joseph (1:20; 2:13; 2:19; 2:22). Joseph son of Jacob in Genesis is also a dreamer whose story leads to Egypt.",
       "The idea that Joseph was an elderly widower with children comes from the second-century Protoevangelium of James, not the Gospels.",
       "Western churches honor him on March 19; in 1870 Pope Pius IX named him patron of the universal Church.",
+      "Jesus was still known by His father’s name when His ministry began: Philip introduces Him to Nathanael as “Jesus of Nazareth, the son of Joseph” (John 1:45).",
+      "At [[nazareth]] the synagogue congregation marveled at Jesus’ words but asked, “Isn’t this the son of Joseph?” (Luke 4:22) – in His hometown He was still the craftsman’s son.",
     ],
     connections: [
       { id: "mary-mother", label: "His betrothed, then his wife" },
@@ -54,7 +56,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "nazareth", label: "His home town" },
       { id: "bethlehem", label: "His ancestral town, where Jesus was born" },
     ],
-    refs: ["Matthew 1:16–25", "Matthew 2:13–23", "Luke 1:27", "Luke 2:4–7", "Luke 2:16", "Luke 2:22–39", "Luke 2:41–51", "Luke 3:23", "Matthew 13:55"],
+    refs: ["Matthew 1:16–25", "Matthew 2:13–23", "Luke 1:27", "Luke 2:4–7", "Luke 2:16", "Luke 2:22–39", "Luke 2:41–51", "Luke 3:23", "John 1:45", "Matthew 13:55", "Luke 4:22"],
     debated: "Matthew names Joseph’s father Jacob; Luke calls Joseph “son of Heli.” Explanations include that Luke traces Mary’s line, or that one list follows legal heirs and the other natural descent (perhaps through a levirate marriage, as Julius Africanus proposed around AD 220).",
   },
   {
@@ -63,7 +65,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Zechariah",
     role: "Priest; father of John the Baptist",
-    aliases: [{ t: "Zechariah", in: ["lk 1"] }],
+    aliases: [{ t: "Zechariah", in: ["lk 1", "lk 3:2"] }],
     summary: "An elderly village priest who, serving his one great turn at the incense altar, was told by Gabriel that his barren wife would bear a son. He doubted, was struck silent until the child was named John, and then broke out in the prophecy known as the Benedictus.",
     sections: [
       {
@@ -91,6 +93,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       "The people “made signs” to him (Luke 1:62), which suggests he was deaf as well as mute.",
       "He is a different man from the Zechariah son of Berechiah whom Jesus mentions in Matthew 23:35, though the Protoevangelium of James merges them, saying Herod’s men killed Zechariah in the temple.",
       "His song (Luke 1:68–79) is called the Benedictus, from its first word in Latin, and is sung daily at morning prayer in many churches.",
+      "Thirty years on, Luke still names John by his father when the word of God comes to him: “John son of Zechariah” (Luke 3:2), the way the books of the prophets often begin.",
     ],
     connections: [
       { id: "elizabeth", label: "His wife" },
@@ -102,7 +105,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "temple", label: "Where the angel appeared" },
       { id: "abraham", label: "Like him, an old man promised a son" },
     ],
-    refs: ["Luke 1:5–25", "Luke 1:39–40", "Luke 1:57–80"],
+    refs: ["Luke 1:5–25", "Luke 1:39–40", "Luke 1:57–80", "Luke 3:2"],
   },
   {
     id: "elizabeth",
@@ -458,6 +461,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { t: "angel", in: ["lk 2:9-20"] },
       { t: "angels", in: ["lk 2"] },
       { t: "heavenly host", in: ["lk 2"] },
+      { t: "angels", in: ["mt 4", "mk 1:13", "lk 4:10", "jn 1:51"] },
     ],
     summary: "The birth stories are full of angels: the “angel of the Lord” who speaks to Joseph in four dreams, the angel who announces the birth to shepherds, and the heavenly host who praise God over Bethlehem. Luke names one of them, Gabriel.",
     sections: [
@@ -480,6 +484,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "The angels never act on their own account. They bring a message, give a name or a sign, and leave. Their first word is almost always “Do not be afraid.” An army of heaven announcing peace, in the reign of [[augustus]], whose own propaganda celebrated a Roman peace, is one of Luke’s quiet contrasts.",
         ],
       },
+      {
+        h: "In the Forerunner story",
+        p: [
+          "In the wilderness the [[satan|devil]] quotes Psalm 91 to Jesus – “He will command His angels concerning You” – daring Him to leap from the temple and force God to send them. Jesus refuses to put God to the test. Then, when the devil has gone, Matthew and Mark say the angels came on their own and “ministered to Him,” perhaps bringing food after His fast, as an angel once fed [[elijah|Elijah]] in the desert (1 Kings 19:5–8).",
+          "To [[nathanael]] Jesus promises a greater sight: “you will all see heaven open and the angels of God ascending and descending on the Son of Man” – the picture of [[jacob|Jacob]]’s dream at Bethel, with Jesus Himself as the stairway between heaven and earth.",
+        ],
+      },
     ],
     facts: [
       "Luke says the heavenly host was “saying,” not singing, though Christian art and hymns have always pictured them singing.",
@@ -493,8 +504,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "zechariah", label: "Appeared to him in the temple" },
       { id: "mary-mother", label: "Greeted her in Nazareth" },
       { id: "bethlehem", label: "Praised God over its fields" },
+      { id: "satan", label: "Ministered to Jesus after the devil left" },
+      { id: "nathanael", label: "Promised he would see them ascending and descending" },
+      { id: "jacob", label: "Saw them on the stairway in his dream" },
     ],
-    refs: ["Matthew 1:20–24", "Matthew 2:13", "Matthew 2:19–20", "Luke 2:9–15", "Luke 2:20"],
+    refs: ["Matthew 1:20–24", "Matthew 2:13", "Matthew 2:19–20", "Luke 2:9–15", "Luke 2:20", "Matthew 4:6", "Matthew 4:11", "Mark 1:13", "John 1:51"],
   },
   {
     id: "augustus",
@@ -621,6 +635,12 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "His story shadows Luke’s first chapter. Like [[zechariah]] and [[elizabeth]], Abraham and Sarah were old and childless when a son was promised, and like Zechariah, Abraham found it hard to believe. When the angel tells Mary that “no word from God will ever fail,” he echoes the Lord’s question to Abraham: “Is anything too hard for the LORD?” (Genesis 18:14). Mary’s song ends with the mercy promised “to Abraham and his descendants forever,” and Zechariah’s recalls “the oath He swore to our father Abraham.”",
         ],
       },
+      {
+        h: "In the Forerunner story",
+        p: [
+          "[[john-baptist|John the Baptist]] turns Abraham’s name into a warning. “Do not presume to say to yourselves, ‘We have Abraham as our father.’ For I tell you that out of these stones God can raise up children for Abraham.” Being his descendants did not exempt anyone from repentance; God could make a new people for him from nothing. In Hebrew and Aramaic the words for “children” (banim) and “stones” (abanim) sound alike, so John may have been making a pointed pun.",
+        ],
+      },
     ],
     facts: [
       "Abraham is traditionally dated to about 2000–1800 BC, though there is no record of him outside the Bible.",
@@ -632,8 +652,10 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "elizabeth", label: "Her story echoes Sarah’s" },
       { id: "mary-mother", label: "Her song ends with God’s promise to him" },
       { id: "moses", label: "Later lawgiver of Abraham’s descendants" },
+      { id: "john-baptist", label: "Warned that descent from Abraham would not save" },
+      { id: "jacob", label: "His grandson" },
     ],
-    refs: ["Matthew 1:1–2", "Matthew 1:17", "Luke 1:55", "Luke 1:73", "Luke 3:34", "Genesis 12:1–3", "Genesis 18:9–14"],
+    refs: ["Matthew 3:9", "Luke 3:8", "Matthew 1:1–2", "Matthew 1:17", "Luke 1:55", "Luke 1:73", "Luke 3:34", "Genesis 12:1–3", "Genesis 18:9–14"],
   },
   {
     id: "jeremiah",

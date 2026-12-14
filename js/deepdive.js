@@ -368,7 +368,28 @@
       { a: "pharisees", b: "john-baptist", text: "When Pharisees and Sadducees came for his baptism, John called them a “brood of vipers” (Matthew 3:7)." },
       { a: "nicodemus", b: "pharisees", text: "Nicodemus, a Pharisee and “a ruler of the Jews,” came to Jesus by night (John 3:1–2)." },
     ];
+    const POWER_GALILEE = [
+      { key: "herod", title: "Herod’s Galilee", sub: "Ruled for Rome by a son of Herod", nodes: [
+        { id: "herod-antipas", note: "Tetrarch of Galilee & Perea, 4 BC–AD 39", key: true },
+        { arrow: "taxed through" },
+        { id: "tax-collectors", note: "Toll collectors such as Levi at Capernaum", also: ["levi"] },
+      ] },
+      { key: "temple", title: "Teachers of the Law", sub: "Popular religious leaders", nodes: [
+        { id: "pharisees", note: "A lay movement devoted to keeping the Law in daily life", key: true, also: ["scribes"] },
+        { arrow: "plotted with" },
+        { id: "herodians", note: "Supporters of Herod’s family (Mark 3:6)" },
+      ] },
+      { key: "rome", title: "Jerusalem", sub: "The temple and its leaders", nodes: [
+        { id: "sanhedrin", note: "Sent observers to Galilee (Luke 5:17); in John 5 they seek to kill Jesus", key: true, also: ["chief-priests"] },
+      ] },
+    ];
+    const LINKS_GALILEE = [
+      { a: "pharisees", b: "herodians", text: "After the healing of the withered hand, the Pharisees went out and plotted with the Herodians how to destroy Jesus (Mark 3:6) — rivals made allies." },
+      { a: "pharisees", b: "tax-collectors", text: "“Why does He eat with tax collectors and sinners?” Jesus’ table at Levi’s house scandalized those who kept themselves apart (Mark 2:16)." },
+      { a: "scribes", b: "sanhedrin", text: "Pharisees and teachers of the law came from every village of Galilee and Judea, and from Jerusalem, to hear Jesus (Luke 5:17)." },
+    ];
     const POWERS = {
+      galilee: { cols: POWER_GALILEE, links: LINKS_GALILEE },
       passion: { cols: POWER_PASSION, links: LINKS_PASSION },
       birth: { cols: POWER_BIRTH, links: LINKS_BIRTH },
       forerunner: { cols: POWER_FORERUNNER, links: LINKS_FORERUNNER },
@@ -513,6 +534,24 @@
         power: "Luke dates the moment John began to preach by naming seven rulers, from the emperor in Rome to the high priests in Jerusalem. Between them they show how the land was divided: a Roman governor in Judea, Herod’s sons in Galilee and the north, and a priestly family running the temple.",
       },
     };
+    GUIDES.galilee = {
+      lede: "Who were the fishermen Jesus called, and why did eating with tax collectors cause such offense? What was a synagogue, what counted as work on the Sabbath, and what was Capernaum like around AD 28?",
+      journeys: {
+        intro: "Galilee is small — Capernaum, Cana and Nazareth lie within a day's walk of one another — but in these months Jesus crosses it again and again, and makes one more journey to Jerusalem. The routes are approximate. Select a place to read more.",
+        map: "region", journeys: ["galilee"], points: ["capernaum", "cana", "nazareth", "jerusalem", "sea-of-tiberias"], pad: 1.25, steps: "galilee",
+        label: "Map of the start of the Galilean ministry",
+      },
+      power: "Galilee was not ruled by Rome directly but by Herod Antipas, one of Herod the Great’s sons. Daily religious life centered on the synagogue, where the Pharisees and scribes were respected teachers. As Jesus’ fame spreads, observers come from Jerusalem — and by the end of this story, the Pharisees and Herod’s supporters are plotting together.",
+    };
+    GUIDES.sermon = {
+      lede: "What did the Beatitudes mean to Galilean farmers and fishermen? Who were the scribes and Pharisees whose righteousness Jesus said His followers must surpass, and what lies behind salt that loses its taste, a lamp under a basket, moth and rust, and a house on the rock?",
+      journeys: {
+        title: "The setting",
+        intro: "Neither Gospel names the mountain. Since at least the late 4th century, Christian tradition has placed the sermon on the hills above the northwest shore of the Sea of Galilee, near Tabgha and Capernaum. The modern Church of the Beatitudes (1938) stands on the hilltop. Select a place to read more.",
+        map: "region", journeys: [], points: ["mount-beatitudes", "capernaum", "bethsaida", "tiberias", "cana", "nazareth", "sea-of-tiberias"], pad: 2.4, labs: { capernaum: "t" },
+        label: "Map of the traditional site of the Sermon on the Mount",
+      },
+    };
     function guideStandard(sid) {
       const g = GUIDES[sid];
       const fit = (n) => Math.min(n, window.innerWidth - 34);
@@ -523,24 +562,24 @@
           <h1>People, Places &amp; Things</h1>
           <p class="lede">${esc(g.lede)}
           Throughout the story, <span class="term demo">underlined words</span> open a deep dive. Here is all of it in one place.</p>
-          <nav class="g-jump">${jump(sid, [["journeys", "The journeys"], ["power", "Who held power"], ["index", "Index"]])}</nav>
+          <nav class="g-jump">${jump(sid, [j && ["journeys", j.title || "The journeys"], g.power && ["power", "Who held power"], ["index", "Index"]].filter(Boolean))}</nav>
         </section>
 
-        <section class="g-block" id="g-journeys">
-          <h2>The journeys</h2>
+        ${j ? `<section class="g-block" id="g-journeys">
+          <h2>${esc(j.title || "The journeys")}</h2>
           <p class="g-intro">${esc(j.intro)}</p>
           <div class="g-route region">
-            <div class="g-map">${A.svg(j.map, { journeys: j.journeys, points: j.points, px: fit(560), pad: j.pad, label: j.label })}
+            <div class="g-map">${A.svg(j.map, { journeys: j.journeys, points: j.points, px: fit(560), pad: j.pad, label: j.label, labs: j.labs })}
               ${j.note ? `<p class="map-note"><i class="dash"></i> ${esc(j.note)}</p>` : ""}</div>
-            ${stepsListHTML(j.steps)}
+            ${j.steps ? stepsListHTML(j.steps) : ""}
           </div>
-        </section>
+        </section>` : ""}
 
-        <section class="g-block" id="g-power">
+        ${g.power ? `<section class="g-block" id="g-power">
           <h2>Who held power</h2>
           <p class="g-intro">${esc(g.power)}</p>
           ${powerHTML(sid)}
-        </section>
+        </section>` : ""}
 
         <section class="g-block" id="g-index">
           <h2>Index</h2>

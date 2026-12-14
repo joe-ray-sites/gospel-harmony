@@ -27,6 +27,13 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
           "Passover was politically charged: a festival of liberation, packed with patriots, under Roman rule. The governor came up from Caesarea with extra troops, and Josephus tells of soldiers posted on the temple porticoes during feasts to watch for trouble. The [[chief-priests]] feared “a riot among the people” if Jesus were seized during the feast (Matthew 26:5).",
           "Matthew, Mark, and Luke present the Last Supper as a Passover meal, at which Jesus gave the bread and cup new meaning as his body and blood. John instead times Jesus’ death to the day the lambs were slaughtered (see [[preparation-day]]). Either way, the early church saw him as the true Passover lamb: “Christ, our Passover lamb, has been sacrificed” (1 Corinthians 5:7)."
         ]
+      },
+      {
+        h: "At the start of Jesus’ ministry",
+        p: [
+          "John’s Gospel marks time by the feasts, and it mentions three Passovers: the first, when Jesus clears the temple and meets [[nicodemus|Nicodemus]] (John 2:13, 23); a second, near the feeding of the five thousand (John 6:4); and the last, at his death. That is why Jesus’ public ministry is often said to have lasted two to three years; the first three Gospels, read alone, could fit into one.",
+          "At that first Passover Jesus drove the sellers of sacrificial animals and the [[money-changers|money changers]] out of the temple courts, many believed because of his signs, and Galileans who had been at the feast later welcomed him home (John 4:45). John the Baptist had already called him “the [[lamb-of-god|Lamb of God]].”"
+        ]
       }
     ],
     facts: [
@@ -38,9 +45,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
       { id: "moses", label: "Led Israel at the first Passover" },
       { id: "upper-room", label: "Where Jesus ate his last Passover meal" },
       { id: "temple", label: "Where the lambs were sacrificed" },
-      { id: "chief-priests", label: "Feared a riot during the feast" }
+      { id: "chief-priests", label: "Feared a riot during the feast" },
+      { id: "lamb-of-god", label: "John’s title for Jesus, echoing the Passover lamb" },
+      { id: "money-changers", label: "Did a brisk trade before the feast" }
     ],
-    refs: ["Exodus 12:1–28", "Mark 14:12–16", "Luke 22:7–20", "John 18:28", "1 Corinthians 5:7"],
+    refs: ["Exodus 12:1–28", "John 2:13–25", "John 6:4", "Mark 14:12–16", "Luke 22:7–20", "John 18:28", "1 Corinthians 5:7"],
     debated: "Whether the Last Supper was itself a Passover meal (as the first three Gospels present it) or took place a day earlier (as John’s timing implies) is one of the longest-running questions in Gospel study."
   },
   {
@@ -119,7 +128,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
   {
     id: "sabbath",
     type: "thing",
-    major: false,
+    major: true,
     name: "Sabbath",
     role: "Weekly day of rest, Friday to Saturday sunset",
     aliases: ["Sabbath", "High Sabbath"],
@@ -136,16 +145,30 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "The approaching Sabbath forced a hurried burial on Friday. The women “rested on the Sabbath, according to the commandment” (Luke 23:56), bought [[burial-spices]] once it ended on Saturday evening (Mark 16:1), and came to the [[tomb]] early on Sunday. John’s “High Sabbath” (19:31) was a Sabbath falling within the Passover festival, making it especially solemn."
         ]
+      },
+      {
+        h: "In the Galilean ministry",
+        p: [
+          "The Sabbath runs through this story. Jesus taught in the [[synagogue]] each Sabbath, and on one Sabbath in [[capernaum|Capernaum]] he drove out a spirit and healed Simon’s mother-in-law; the town waited until “after sunset,” when the day was over and carrying was allowed, to bring him its sick (Mark 1:21–34).",
+          "Then come the conflicts. At [[bethesda|Bethesda]] Jesus told a lame man to pick up his mat, and he was charged with carrying a load, which Jeremiah 17:21–22 forbids on the Sabbath; Jesus answered, “My Father is at His work, and I too am working” (John 5:17). His disciples picked grain as they walked through the fields, which the [[pharisees|Pharisees]] counted as reaping (see [[grain-fields-law|picking grain]]). In a synagogue he healed a man’s withered hand, asking, “Which is lawful on the Sabbath: to do good or to do evil, to save life or to destroy it?” (Mark 3:4).",
+          "Jewish teachers agreed that saving a life overrode the Sabbath; the Maccabees had decided to defend themselves when attacked on that day (1 Maccabees 2:39–41). The question was what else did. Some groups were very strict: the Damascus Document from Qumran forbids lifting an animal out of a pit on the Sabbath, while Jesus assumes his hearers would rescue a sheep (Matthew 12:11). His own principle was that “the Sabbath was made for man, not man for the Sabbath,” and that “the [[son-of-man|Son of Man]] is Lord even of the Sabbath” (Mark 2:27–28). After the withered hand was healed, the Pharisees began plotting his death (Mark 3:6).",
+        ]
       }
     ],
     facts: [
-      "Jesus told his followers to pray that their flight from Judea would not fall “on the Sabbath” (Matthew 24:20), when travel was restricted."
+      "Jesus told his followers to pray that their flight from Judea would not fall “on the Sabbath” (Matthew 24:20), when travel was restricted.",
+      "The Mishnah, compiled around AD 200, lists thirty-nine main kinds of work forbidden on the Sabbath.",
+      "Each Sabbath the [[consecrated-bread|consecrated bread]] in the sanctuary was replaced with fresh loaves.",
     ],
     connections: [
       { id: "mary-magdalene", label: "Waited until it ended to go to the tomb" },
-      { id: "pharisees", label: "Guarded its observance closely" }
+      { id: "pharisees", label: "Guarded its observance closely" },
+      { id: "synagogue", label: "Where Jews gathered on it" },
+      { id: "grain-fields-law", label: "A Sabbath dispute" },
+      { id: "bethesda", label: "A Sabbath healing" },
+      { id: "son-of-man", label: "“Lord even of the Sabbath”" }
     ],
-    refs: ["Exodus 20:8–11", "Mark 16:1–2", "Luke 23:54–56", "John 19:31"]
+    refs: ["Exodus 20:8–11", "Mark 1:21–34", "Mark 2:23–3:6", "John 5:1–18", "Jeremiah 17:21–22", "Mark 16:1–2", "Luke 23:54–56", "John 19:31"]
   },
   {
     id: "denarius",
@@ -736,7 +759,7 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     major: true,
     name: "Hours of the day",
     role: "How first-century people told time",
-    aliases: ["third hour", "sixth hour", "ninth hour"],
+    aliases: ["third hour", "sixth hour", "seventh hour", "ninth hour", "tenth hour"],
     summary: "Jews and Romans counted the hours of daylight from sunrise, so “the third hour” is about 9 a.m., “the sixth” about noon, and “the ninth” about 3 p.m. The Gospels use these markers to time the crucifixion.",
     sections: [
       {
@@ -757,6 +780,18 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
         p: [
           "John says Pilate presented Jesus “about the sixth hour” – around noon – still at the trial, while Mark has him crucified at the third. Suggestions include: John counted from midnight (evidence for this is weak); both writers rounded a mid-morning time to different markers; a copyist confused similar Greek numerals (a few manuscripts of John read “third”); or John chose noon deliberately, as the Passover lambs’ slaughter neared."
         ]
+      },
+      {
+        h: "At the start of Jesus’ ministry",
+        p: [
+          "John’s Gospel notes the hour at two early meetings. When two of John the Baptist’s disciples followed Jesus and spent the day with him, “it was about the tenth hour” (John 1:39), around 4 p.m., late enough that they probably stayed the night; one of them, [[andrew|Andrew]], never forgot the time. At [[jacobs-well|Jacob’s well]] Jesus sat down, tired, “about the sixth hour” (John 4:6), around noon, in the heat of the day, an unusual time to draw water, which may be why the woman came alone. Those who think John counted from midnight read these as 10 a.m. and 6 a.m. or p.m. instead, but most interpreters keep the usual reckoning."
+        ]
+      },
+      {
+        h: "In the Galilean ministry",
+        p: [
+          "When the [[royal-official|royal official]] from Capernaum met his servants on the road home, he asked when his son had recovered. “The fever left him yesterday at the seventh hour” (John 4:52), about 1 p.m., the very hour Jesus had said, “Your son will live.” The detail matters to John: the healing happened at a distance, at the moment of Jesus’ word. Cana lay some 15 miles (25 km) or more from Capernaum. The servants’ “yesterday” is explained either by an overnight stop on the way or by the Jewish day beginning at sunset, so that an evening meeting already fell on the next day."
+        ]
       }
     ],
     facts: [
@@ -765,9 +800,11 @@ window.GLOSSARY_PARTS = (window.GLOSSARY_PARTS || []).concat([
     ],
     connections: [
       { id: "pilate", label: "His trial’s timing is set by John’s “sixth hour”" },
-      { id: "centurion", label: "Watched at the cross through the ninth hour" }
+      { id: "centurion", label: "Watched at the cross through the ninth hour" },
+      { id: "jacobs-well", label: "Where Jesus rested at the sixth hour" },
+      { id: "royal-official", label: "His son recovered at the seventh hour" }
     ],
-    refs: ["Mark 15:25, 33–34", "Matthew 27:45–46", "Luke 23:44–46", "John 19:14", "John 11:9"],
+    refs: ["Mark 15:25, 33–34", "Matthew 27:45–46", "Luke 23:44–46", "John 19:14", "John 11:9", "John 1:39", "John 4:6", "John 4:52"],
     debated: "How to reconcile John’s “sixth hour” (19:14) with Mark’s “third hour” (15:25) has no agreed answer."
   },
   {
