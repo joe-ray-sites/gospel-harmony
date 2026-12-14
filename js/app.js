@@ -285,7 +285,7 @@
       <section class="hero">
         <div class="eyebrow">A Harmony of the Four Gospels</div>
         <h1>The Passion Week</h1>
-        <p class="sub">One story, four witnesses.</p>
+        <p class="sub">Four Gospels, one story.</p>
         <p class="lede">${lede}</p>
         <div class="legend">${GOS.map((g) => `<span class="g-${g}">${GN[g].name} <em>${P.filter((p) => p[g]).length} events</em></span>`).join("")}</div>
         ${harmonyMapHTML()}
